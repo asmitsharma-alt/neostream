@@ -124,6 +124,25 @@ function PosterFallback({ title }: { title: string }) {
   );
 }
 
+function PosterImage({ src, title }: { src?: string | null; title: string }) {
+  const [failed, setFailed] = useState(false);
+
+  if (!src || failed) {
+    return <PosterFallback title={title} />;
+  }
+
+  return (
+    <img
+      src={src}
+      alt={title}
+      className="absolute inset-0 w-full h-full object-cover"
+      referrerPolicy="no-referrer"
+      loading="lazy"
+      onError={() => setFailed(true)}
+    />
+  );
+}
+
 export default function App() {
   const [isLoading, setIsLoading] = useState(true);
   const [currentView, setCurrentView] = useState<'home' | 'series' | 'player'>(() => {
@@ -455,11 +474,7 @@ export default function App() {
                 className="bg-white border-[3px] border-[#121212] rounded-[18px] p-[10px] shadow-[5px_5px_0px_#121212] flex flex-col gap-[10px] cursor-pointer hover:-translate-y-[3px] hover:-translate-x-[3px] hover:shadow-[8px_8px_0px_#121212] transition-all group"
               >
                 <div className={`w-full aspect-[2/3] ${video.color} border-[3px] border-[#121212] rounded-[12px] relative overflow-hidden flex items-center justify-center`}>
-                  {video.poster ? (
-                    <img src={video.poster} alt={getDisplayTitle(video)} className="absolute inset-0 w-full h-full object-cover" referrerPolicy="no-referrer" />
-                  ) : (
-                    <PosterFallback title={getDisplayTitle(video)} />
-                  )}
+                  <PosterImage src={video.poster} title={getDisplayTitle(video)} />
                   <div className="absolute inset-0 bg-black/10 group-hover:bg-black/40 transition-colors flex items-center justify-center">
                     <Play className="w-9 h-9 opacity-0 group-hover:opacity-100 transition-opacity fill-white text-white" />
                   </div>
@@ -595,17 +610,7 @@ export default function App() {
                     className="bg-white border-[3px] border-[#121212] rounded-[24px] p-[15px] shadow-[6px_6px_0px_#121212] flex flex-col gap-[15px] cursor-pointer hover:-translate-y-[4px] hover:-translate-x-[4px] hover:shadow-[10px_10px_0px_#121212] transition-all group"
                   >
                     <div className={`w-full aspect-[2/3] ${series.color} border-[3px] border-[#121212] rounded-[16px] relative overflow-hidden flex items-center justify-center`}>
-                      {series.poster ? (
-                        <img src={series.poster} alt={series.title} className="absolute inset-0 w-full h-full object-cover" referrerPolicy="no-referrer" />
-                      ) : series.episodes.length > 0 ? (
-                        series.episodes[0].poster ? (
-                          <img src={series.episodes[0].poster} alt={series.title} className="absolute inset-0 w-full h-full object-cover" referrerPolicy="no-referrer" />
-                        ) : (
-                          <PosterFallback title={getDisplayTitle(series)} />
-                        )
-                      ) : (
-                        <PosterFallback title={getDisplayTitle(series)} />
-                      )}
+                      <PosterImage src={series.poster || series.episodes[0]?.poster} title={getDisplayTitle(series)} />
                       <div className="absolute inset-0 bg-black/10 group-hover:bg-black/40 transition-colors flex items-center justify-center">
                         <Play className="w-12 h-12 opacity-0 group-hover:opacity-100 transition-opacity fill-white text-white scale-50 group-hover:scale-100 duration-300" />
                       </div>
@@ -637,11 +642,7 @@ export default function App() {
                     className="bg-white border-[3px] border-[#121212] rounded-[24px] p-[15px] shadow-[6px_6px_0px_#121212] flex flex-col gap-[15px] cursor-pointer hover:-translate-y-[4px] hover:-translate-x-[4px] hover:shadow-[10px_10px_0px_#121212] transition-all group"
                   >
                     <div className={`w-full aspect-[2/3] ${video.color} border-[3px] border-[#121212] rounded-[16px] relative overflow-hidden flex items-center justify-center`}>
-                  {video.poster ? (
-                    <img src={video.poster} alt={formatVideoTitle(video.title)} className="absolute inset-0 w-full h-full object-cover" referrerPolicy="no-referrer" />
-                  ) : (
-                    <PosterFallback title={getDisplayTitle(video)} />
-                  )}
+                  <PosterImage src={video.poster} title={getDisplayTitle(video)} />
                       <div className="absolute inset-0 bg-black/10 group-hover:bg-black/40 transition-colors flex items-center justify-center">
                         <Play className="w-12 h-12 opacity-0 group-hover:opacity-100 transition-opacity fill-white text-white scale-50 group-hover:scale-100 duration-300" />
                       </div>
@@ -710,11 +711,7 @@ export default function App() {
                 className="bg-white border-[3px] border-[#121212] rounded-[24px] p-[15px] shadow-[6px_6px_0px_#121212] flex flex-col gap-[15px] cursor-pointer hover:-translate-y-[4px] hover:-translate-x-[4px] hover:shadow-[10px_10px_0px_#121212] transition-all group"
               >
                 <div className={`w-full aspect-[2/3] ${video.color} border-[3px] border-[#121212] rounded-[16px] relative overflow-hidden flex items-center justify-center`}>
-                  {video.poster ? (
-                    <img src={video.poster} alt={video.title} className="absolute inset-0 w-full h-full object-cover" referrerPolicy="no-referrer" />
-                  ) : (
-                    <PosterFallback title={getDisplayTitle(video)} />
-                  )}
+                  <PosterImage src={video.poster} title={getDisplayTitle(video)} />
                   <div className="absolute inset-0 bg-black/10 group-hover:bg-black/40 transition-colors flex items-center justify-center">
                     <Play className="w-12 h-12 opacity-0 group-hover:opacity-100 transition-opacity fill-white text-white scale-50 group-hover:scale-100 duration-300" />
                   </div>

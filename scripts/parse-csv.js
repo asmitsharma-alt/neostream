@@ -21,6 +21,7 @@ const colors = ['bg-[#90f1ef]', 'bg-[#ff70a6]', 'bg-[#ffde00]', 'bg-[#cdb4db]', 
 const TMDB_API_KEY = process.env.TMDB_API_KEY || '';
 const SKIP_TMDB_FETCH = process.env.SKIP_TMDB_FETCH === 'true';
 const TMDB_CACHE_PATH = path.join(__dirname, '..', 'tmdb-cache.json');
+const TMDB_TIMEOUT_MS = 2500;
 
 // Load cached TMDB results
 let tmdbCache = {};
@@ -72,7 +73,7 @@ async function fetchTMDBMeta(title, genre) {
     // Determine search type based on genre
     const searchType = genre === 'Movies' ? 'movie' : 'tv';
     const url = `https://api.themoviedb.org/3/search/${searchType}?api_key=${TMDB_API_KEY}&query=${encodeURIComponent(title)}&page=1`;
-    const res = await fetch(url, { signal: AbortSignal.timeout(8000) });
+    const res = await fetch(url, { signal: AbortSignal.timeout(TMDB_TIMEOUT_MS) });
     if (!res.ok) {
       console.log(`  TMDB search failed for "${title}": ${res.status}`);
       return null;
@@ -86,7 +87,7 @@ async function fetchTMDBMeta(title, genre) {
     // Fallback: try multi-search if tv/movie search yields nothing
     if (searchType !== 'multi') {
       const multiUrl = `https://api.themoviedb.org/3/search/multi?api_key=${TMDB_API_KEY}&query=${encodeURIComponent(title)}&page=1`;
-      const multiRes = await fetch(multiUrl, { signal: AbortSignal.timeout(8000) });
+        const multiRes = await fetch(multiUrl, { signal: AbortSignal.timeout(TMDB_TIMEOUT_MS) });
       if (multiRes.ok) {
         const multiData = await multiRes.json();
         if (multiData.results && multiData.results.length > 0) {
@@ -131,7 +132,7 @@ for (let i = 1; i < lines.length; i++) {
   const url = parts[2].trim();
   const fileId = parts[3].trim();
   if (/what\s+if\s+a\s+girl\s+joined\s+sasta\s+men\s+of\s+culture\s+part\s+1/i.test(name)) continue;
-  if (!fileId || type === 'Folder' || type.startsWith('audio/') || /\.(flac|mp3|m4a|aac|wav|ogg|srt|sub|vtt)$/i.test(name)) continue;
+  if (!fileId || type === 'Folder' || type.startsWith('audio/') || /\.(flac|mp3|m4a|aac|wav|ogg|srt|sub|vtt|zip|rar|7z)$/i.test(name)) continue;
   videos.push({ id: fileId, type: 'file', title: name, url, color: colors[videos.length % colors.length], poster: null });
 }
 
@@ -176,7 +177,7 @@ function cleanSeriesName(raw) {
     /\b(MoviesMod|MoviesVerse|MoviesVerse\.Org|4kHdHub|4kHDHub|NOGRP|NTb|LUMiX|PSA|VXT|YTS|RARBG|3XO)\b/gi,
     /\[.*?\]/g,
     /\(.*?\)/g,
-    /\b(Extended\s+Cut|Repack|Remastered|Uncensored|Uncut|Director\'s\s+Cut|IMAX)\b/gi,
+    /\b(Extended\s+Cut|Repack|Remastered|Uncensored|Director\'s\s+Cut|IMAX)\b/gi,
     /\b(Dub|Dubbed|Eng\s+Dub|Eng\s+Sub|Hindi\s+Audio|Audio)\b/gi,
     /\b(Srt|Srt-En|Srt-Eng|Eng-En)\b/gi,
   ];
@@ -241,12 +242,25 @@ function detectGenre(seriesTitle, episodes) {
     if (title.includes(t) || sample.includes(t)) return 'TV Series';
   }
 
-  // Heuristic: if sample has a year and no season markers → Movies
-  // More than one file under the same cleaned title is a playlist/series.
-  if (episodes.length > 1) return 'TV Series';
-
   const hasYear = sample.match(/(19\d{2}|20\d{2})/);
   const hasSeason = sample.match(/S\d+E\d+|S\d+\s*E\d+/i);
+  const normalizedEpisodeTitles = new Set(episodes.map(e =>
+    e.title
+      .replace(/\.(mkv|mp4|avi|mov)$/i, '')
+      .replace(/\b(1080p|720p|480p|2160p|4K|10Bit|x265|HEVC|H\.264|X264|WEB[-\s]?DL|BluRay)\b/gi, '')
+      .replace(/[^a-z0-9]+/gi, ' ')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .toLowerCase()
+  ));
+
+  // Multiple encodes of the same title are still one movie, not a series.
+  if (episodes.length > 1 && !hasSeason && (hasYear || normalizedEpisodeTitles.size <= 2)) return 'Movies';
+
+  // Heuristic: if sample has a year and no season markers → Movies
+  // More than one distinct season/episode file under the same cleaned title is a playlist/series.
+  if (episodes.length > 1) return 'TV Series';
+
   if (!hasSeason && hasYear) return 'Movies';
 
   // Heuristic: Japanese audio + season markers → Anime
@@ -284,29 +298,29 @@ for (const video of cleanVideos) {
 // Merge series by keyword: if a series title contains a known keyword,
 // merge it into the main series for that keyword
 const mergeRules = [
-  { keyword: 'euphoria', target: 'Euphoria' },
-  { keyword: 'daredevil', target: 'Daredevil Born Again' },
-  { keyword: 'invincible', target: 'Invincible' },
-  { keyword: 'the boys', target: 'The Boys' },
-  { keyword: '56 days', target: '56 Days' },
-  { keyword: 'from', target: 'From' },
-  { keyword: 'game of thrones', target: 'Game Of Thrones' },
-  { keyword: 'wonder man', target: 'Wonder Man' },
-  { keyword: 'a knight of', target: 'A Knight Of The Seven Kingdoms' },
-  { keyword: 'all of us are dead', target: 'All Of Us Are Dead' },
-  { keyword: 'vincenzo', target: 'Vincenzo' },
-  { keyword: 'young sherlock', target: 'Young Sherlock' },
-  { keyword: 'jujutsu kaisen', target: 'Jujutsu Kaisen' },
-  { keyword: 'one piece', target: 'One Piece' },
-  { keyword: 'orb on', target: 'Orb On The Movements Of The Earth' },
-  { keyword: 'violet evergarden', target: 'Violet Evergarden' },
-  { keyword: 'the fragrant flower', target: 'The Fragrant Flower Blooms With Dignity' },
-  { keyword: 'deadman wonderland', target: 'Deadman Wonderland' },
-  { keyword: 'overflow', target: 'Overflow Uncensored' },
-  { keyword: 'shobitch', target: 'My Girlfriend Is Shobitch' },
-  { keyword: 'adam', target: "Adam's Sweet Agony" },
-  { keyword: 'domestic girlfriend', target: 'Domestic Girlfriend' },
-  { keyword: 'more than a married', target: 'More Than A Married Couple But Not Lovers' },
+  { pattern: /\beuphoria\b/, target: 'Euphoria' },
+  { pattern: /\bdaredevil\b/, target: 'Daredevil Born Again' },
+  { pattern: /\binvincible\b/, target: 'Invincible' },
+  { pattern: /\bthe boys\b/, target: 'The Boys' },
+  { pattern: /\b56 days\b/, target: '56 Days' },
+  { pattern: /^from(?:\s|$)|\bfrom\.s\d+/i, target: 'From' },
+  { pattern: /\bgame of thrones\b/, target: 'Game Of Thrones' },
+  { pattern: /\bwonder man\b/, target: 'Wonder Man' },
+  { pattern: /\ba knight of\b/, target: 'A Knight Of The Seven Kingdoms' },
+  { pattern: /\ball of us are dead\b/, target: 'All Of Us Are Dead' },
+  { pattern: /\bvincenzo\b/, target: 'Vincenzo' },
+  { pattern: /\byoung sherlock\b/, target: 'Young Sherlock' },
+  { pattern: /\bjujutsu kaisen\b/, target: 'Jujutsu Kaisen' },
+  { pattern: /\bone piece\b/, target: 'One Piece' },
+  { pattern: /\borb on\b/, target: 'Orb On The Movements Of The Earth' },
+  { pattern: /\bviolet evergarden\b/, target: 'Violet Evergarden' },
+  { pattern: /\bthe fragrant flower\b/, target: 'The Fragrant Flower Blooms With Dignity' },
+  { pattern: /\bdeadman wonderland\b/, target: 'Deadman Wonderland' },
+  { pattern: /\boverflow\b/, target: 'Overflow Uncensored' },
+  { pattern: /\bshobitch\b/, target: 'My Girlfriend Is Shobitch' },
+  { pattern: /\badam\b/, target: "Adam's Sweet Agony" },
+  { pattern: /\bdomestic girlfriend\b/, target: 'Domestic Girlfriend' },
+  { pattern: /\bmore than a married\b/, target: 'More Than A Married Couple But Not Lovers' },
 ];
 
 const mergedGroups = new Map();
@@ -314,7 +328,7 @@ for (const [name, episodes] of seriesGroups) {
   const lower = name.toLowerCase();
   let targetName = name;
   for (const rule of mergeRules) {
-    if (lower.includes(rule.keyword)) {
+    if (rule.pattern.test(lower)) {
       targetName = rule.target;
       break;
     }
@@ -363,7 +377,7 @@ for (const [name, episodes] of mergedEntries) {
     } else {
       console.log(`  No TMDB metadata: "${name}"`);
     }
-    await sleep(300); // ~3.3 req/sec to stay under TMDB free tier limits
+    await sleep(75);
   }
 
   const series = {
