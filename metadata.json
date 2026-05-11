@@ -1,0 +1,6 @@
+{
+  "name": "SMOC Play",
+  "description": "A neo-brutalist video streaming website that streams videos directly from Google Drive links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

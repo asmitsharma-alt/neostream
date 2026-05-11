@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMOC Play</title>
+    <script>
+      (function() {
+        try {
+          // Robust fix for "Cannot set property fetch of #<Window> which has only a getter"
+          // We find where 'fetch' is actually defined in the prototype chain
+          let target = window;
+          let desc = null;
+          while (target && !desc) {
+            desc = Object.getOwnPropertyDescriptor(target, 'fetch');
+            if (!desc) {
+              target = Object.getPrototypeOf(target);
+            }
+          }
+          
+          if (desc && desc.get && !desc.set && desc.configurable) {
+            let currentFetch = desc.get.bind(window);
+            Object.defineProperty(target, 'fetch', {
+              get: () => currentFetch,
+              set: (newFetch) => { currentFetch = newFetch; },
+              configurable: true,
+              enumerable: true
+            });
+          } else if (!desc) {
+             // Fallback if not found 
+             let _fetch = window.fetch;
+             Object.defineProperty(window, 'fetch', {
+                get: () => _fetch,
+                set: (newFetch) => { _fetch = newFetch; },
+                configurable: true,
+                enumerable: true
+             });
+          }
+        } catch (e) {
+          console.error("Fetch polyfill error:", e);
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
