@@ -82,7 +82,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Love Insurance Kompany",
     "overview": "In 2040, an app premised on ensuring romance for all is used widely by the population. When the voice behind the app's AI realizes its misconception to true love, he embarks on a quest to prove that love does not come from a screen.",
     "releaseDate": "2026-04-10",
-    "rating": 5.5,
+    "rating": 5,
     "genre": "Movies"
   },
   {
@@ -5651,7 +5651,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/woos7rldBAKG99HmcbNZNpMjwNk.jpg",
     "overview": "In 2040, an app premised on ensuring romance for all is used widely by the population. When the voice behind the app's AI realizes its misconception to true love, he embarks on a quest to prove that love does not come from a screen.",
     "releaseDate": "2026-04-10",
-    "rating": 5.5,
+    "rating": 5,
     "episodes": [
       {
         "id": "1wM52nAg3HZCLrgJHAPp9ox4DJnc-W6v7",
