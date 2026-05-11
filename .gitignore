@@ -6,6 +6,12 @@ coverage/
 *.log
 .env*
 !.env.example
+*.json
+!package-lock.json
+!package.json
+!metadata.json
+!tmdb-cache.json
+!deno.lock
 
 # Local Netlify folder
 .netlify
