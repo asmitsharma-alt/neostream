@@ -222,7 +222,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Tayuan 2",
     "overview": "A charming bus conductor drawn to both men and women who feels an unexpected spark with a shy commuter. On crowded bus rides where bodies brush, desire grows and love becomes messy.",
     "releaseDate": "2026-04-17",
-    "rating": 3.7,
+    "rating": 5,
     "genre": "Movies"
   },
   {
@@ -5801,7 +5801,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/jAJYVbVR5fP0BeTQXRP1BXjW5bl.jpg",
     "overview": "A charming bus conductor drawn to both men and women who feels an unexpected spark with a shy commuter. On crowded bus rides where bodies brush, desire grows and love becomes messy.",
     "releaseDate": "2026-04-17",
-    "rating": 3.7,
+    "rating": 5,
     "episodes": [
       {
         "id": "1xW3PmQVlk-jv5oVi65YwYqNfenV5V7sU",
