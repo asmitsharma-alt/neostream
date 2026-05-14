@@ -68,7 +68,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "A Marvel Television Special Presentation - The Punisher: One Last Kill",
     "overview": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
     "releaseDate": "2026-05-12",
-    "rating": 8.5,
+    "rating": 8.7,
     "genre": "Movies"
   },
   {
@@ -180,7 +180,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "They Will Kill You",
     "overview": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult.",
     "releaseDate": "2026-03-25",
-    "rating": 6.8,
+    "rating": 6.9,
     "genre": "Movies"
   },
   {
@@ -5670,7 +5670,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg",
     "overview": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
     "releaseDate": "2026-05-12",
-    "rating": 8.5,
+    "rating": 8.7,
     "episodes": [
       {
         "id": "1V5ztPgKyCGjeOVC9tOM3pAOicBdCLlyR",
@@ -5755,7 +5755,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/qnTdOizsXBzYu3uIbfhHSfE29TE.jpg",
     "overview": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult.",
     "releaseDate": "2026-03-25",
-    "rating": 6.8,
+    "rating": 6.9,
     "episodes": [
       {
         "id": "1tJ6Gi51_g7oYW-Ow67NZx3FEVur09igX",
