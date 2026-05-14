@@ -68,7 +68,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "A Marvel Television Special Presentation - The Punisher: One Last Kill",
     "overview": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
     "releaseDate": "2026-05-12",
-    "rating": 8.7,
+    "rating": 8.6,
     "genre": "Movies"
   },
   {
@@ -5670,7 +5670,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg",
     "overview": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
     "releaseDate": "2026-05-12",
-    "rating": 8.7,
+    "rating": 8.6,
     "episodes": [
       {
         "id": "1V5ztPgKyCGjeOVC9tOM3pAOicBdCLlyR",
