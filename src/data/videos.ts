@@ -63,12 +63,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "A.Marvel.Television.Special.Presentation.--.The.Punisher.One.Last.Kill.2026.2160p.DSNP.WEB-DL.DDP5.1.Atmos.DV.HDR10P.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1V5ztPgKyCGjeOVC9tOM3pAOicBdCLlyR/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
-    "poster": "https://image.tmdb.org/t/p/w500/gOggsBCSypNXq0yApYeXe7nnopT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg",
-    "displayTitle": "A Marvel Television Special Presentation - The Punisher: One Last Kill",
-    "overview": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
-    "releaseDate": "2026-05-12",
-    "rating": 8.6,
+    "poster": null,
+    "backdrop": null,
+    "displayTitle": "A Marvel Television Special Presentation -- The Punisher One Last Kill",
+    "overview": "",
+    "releaseDate": "2026-01-01",
+    "rating": null,
     "genre": "Movies"
   },
   {
@@ -222,7 +222,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Tayuan 2",
     "overview": "A charming bus conductor drawn to both men and women who feels an unexpected spark with a shy commuter. On crowded bus rides where bodies brush, desire grows and love becomes messy.",
     "releaseDate": "2026-04-17",
-    "rating": 5.4,
+    "rating": 4.7,
     "genre": "Movies"
   },
   {
@@ -5663,14 +5663,14 @@ export const ALL_SERIES: SeriesEntry[] = [
     "id": "series-a-marvel-television-special-presentation----the-punisher-one-last-kill",
     "type": "folder",
     "title": "A Marvel Television Special Presentation -- The Punisher One Last Kill",
-    "displayTitle": "A Marvel Television Special Presentation - The Punisher: One Last Kill",
+    "displayTitle": "A Marvel Television Special Presentation -- The Punisher One Last Kill",
     "color": "bg-[#ff70a6]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/gOggsBCSypNXq0yApYeXe7nnopT.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg",
-    "overview": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
-    "releaseDate": "2026-05-12",
-    "rating": 8.6,
+    "poster": null,
+    "backdrop": null,
+    "overview": "",
+    "releaseDate": "2026-01-01",
+    "rating": null,
     "episodes": [
       {
         "id": "1V5ztPgKyCGjeOVC9tOM3pAOicBdCLlyR",
@@ -5801,7 +5801,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/jAJYVbVR5fP0BeTQXRP1BXjW5bl.jpg",
     "overview": "A charming bus conductor drawn to both men and women who feels an unexpected spark with a shy commuter. On crowded bus rides where bodies brush, desire grows and love becomes messy.",
     "releaseDate": "2026-04-17",
-    "rating": 5.4,
+    "rating": 4.7,
     "episodes": [
       {
         "id": "1xW3PmQVlk-jv5oVi65YwYqNfenV5V7sU",
