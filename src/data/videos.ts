@@ -82,7 +82,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Punisher: One Last Kill",
     "overview": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
     "releaseDate": "2026-05-12",
-    "rating": 8.6,
+    "rating": 8.5,
     "genre": "Movies"
   },
   {
@@ -138,7 +138,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Love Insurance Kompany",
     "overview": "In 2040, an app premised on ensuring romance for all is used widely by the population. When the voice behind the app's AI realizes its misconception to true love, he embarks on a quest to prove that love does not come from a screen.",
     "releaseDate": "2026-04-10",
-    "rating": 5,
+    "rating": 5.2,
     "genre": "Movies"
   },
   {
@@ -3246,7 +3246,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Eko",
     "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
     "releaseDate": "2025-11-21",
-    "rating": 7.5,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -3260,7 +3260,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Eko",
     "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
     "releaseDate": "2025-11-21",
-    "rating": 7.5,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -5692,7 +5692,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg",
     "overview": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
     "releaseDate": "2026-05-12",
-    "rating": 8.6,
+    "rating": 8.5,
     "episodes": [
       {
         "id": "1V5ztPgKyCGjeOVC9tOM3pAOicBdCLlyR",
@@ -5754,7 +5754,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/woos7rldBAKG99HmcbNZNpMjwNk.jpg",
     "overview": "In 2040, an app premised on ensuring romance for all is used widely by the population. When the voice behind the app's AI realizes its misconception to true love, he embarks on a quest to prove that love does not come from a screen.",
     "releaseDate": "2026-04-10",
-    "rating": 5,
+    "rating": 5.2,
     "episodes": [
       {
         "id": "1wM52nAg3HZCLrgJHAPp9ox4DJnc-W6v7",
@@ -7049,7 +7049,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/1NegG8bZRn3Fc1wluAbMeR19rym.jpg",
     "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
     "releaseDate": "2025-11-21",
-    "rating": 7.5,
+    "rating": 7.3,
     "episodes": [
       {
         "id": "1dJ-m2hiKbM9lUR4KJNQ4yA50ulKAToAK",
