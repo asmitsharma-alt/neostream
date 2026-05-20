@@ -1844,7 +1844,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "poster": "https://image.tmdb.org/t/p/w500/bswrtewwthpsh6nABiqKevU4UBI.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/zGsHpuMN412VyzJZZnQeq4lMdjF.jpg",
     "displayTitle": "Manjummel Boys",
-    "overview": "Manjummel Boys, based on a real story, is about a bunch of friends who set out on a trip to Kodaikanal and the events that occur there.",
+    "overview": "A carefree vacation turns into a desperate race against time when a group of lifelong friends must unite to save one of their own from a notoriously perilous, uncharted abyss deep within the Guna Caves.",
     "releaseDate": "2024-02-22",
     "rating": 7.8,
     "genre": "Movies"
@@ -1858,7 +1858,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "poster": "https://image.tmdb.org/t/p/w500/bswrtewwthpsh6nABiqKevU4UBI.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/zGsHpuMN412VyzJZZnQeq4lMdjF.jpg",
     "displayTitle": "Manjummel Boys",
-    "overview": "Manjummel Boys, based on a real story, is about a bunch of friends who set out on a trip to Kodaikanal and the events that occur there.",
+    "overview": "A carefree vacation turns into a desperate race against time when a group of lifelong friends must unite to save one of their own from a notoriously perilous, uncharted abyss deep within the Guna Caves.",
     "releaseDate": "2024-02-22",
     "rating": 7.8,
     "genre": "Movies"
@@ -6393,7 +6393,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/bswrtewwthpsh6nABiqKevU4UBI.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/zGsHpuMN412VyzJZZnQeq4lMdjF.jpg",
-    "overview": "Manjummel Boys, based on a real story, is about a bunch of friends who set out on a trip to Kodaikanal and the events that occur there.",
+    "overview": "A carefree vacation turns into a desperate race against time when a group of lifelong friends must unite to save one of their own from a notoriously perilous, uncharted abyss deep within the Guna Caves.",
     "releaseDate": "2024-02-22",
     "rating": 7.8,
     "episodes": [
