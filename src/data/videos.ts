@@ -4044,7 +4044,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "3BHK",
     "overview": "A middle-class family battles financial hurdles and personal setbacks while pursuing their dream of owning a home in the bustling city.",
     "releaseDate": "2025-07-04",
-    "rating": 7,
+    "rating": 7.2,
     "genre": "Movies"
   },
   {
@@ -4058,7 +4058,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "3BHK",
     "overview": "A middle-class family battles financial hurdles and personal setbacks while pursuing their dream of owning a home in the bustling city.",
     "releaseDate": "2025-07-04",
-    "rating": 7,
+    "rating": 7.2,
     "genre": "Movies"
   },
   {
@@ -7598,7 +7598,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/kCC8cxu23zctMenwXIS3EC2hJnn.jpg",
     "overview": "A middle-class family battles financial hurdles and personal setbacks while pursuing their dream of owning a home in the bustling city.",
     "releaseDate": "2025-07-04",
-    "rating": 7,
+    "rating": 7.2,
     "episodes": [
       {
         "id": "1pp0Gsr3mgkYZs5s2ANk1OJhwi7ypUXu1",
