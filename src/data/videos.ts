@@ -3245,7 +3245,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/fuacZLpnohQtLD0AhtCErcPVL98.jpg",
     "displayTitle": "Eternity",
     "overview": "In an afterlife where souls have one week to decide where to spend eternity, Joan is faced with the impossible choice between the man she spent her life with and her first love, who died young and has waited decades for her to arrive.",
-    "releaseDate": "2025-11-26",
+    "releaseDate": "2025-11-10",
     "rating": 7.1,
     "genre": "Movies"
   },
@@ -3259,7 +3259,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/fuacZLpnohQtLD0AhtCErcPVL98.jpg",
     "displayTitle": "Eternity",
     "overview": "In an afterlife where souls have one week to decide where to spend eternity, Joan is faced with the impossible choice between the man she spent her life with and her first love, who died young and has waited decades for her to arrive.",
-    "releaseDate": "2025-11-26",
+    "releaseDate": "2025-11-10",
     "rating": 7.1,
     "genre": "Movies"
   },
@@ -7092,7 +7092,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "poster": "https://image.tmdb.org/t/p/w500/yiwGcjfDKXD5PqQnyKUU9kspWQQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/fuacZLpnohQtLD0AhtCErcPVL98.jpg",
     "overview": "In an afterlife where souls have one week to decide where to spend eternity, Joan is faced with the impossible choice between the man she spent her life with and her first love, who died young and has waited decades for her to arrive.",
-    "releaseDate": "2025-11-26",
+    "releaseDate": "2025-11-10",
     "rating": 7.1,
     "episodes": [
       {
