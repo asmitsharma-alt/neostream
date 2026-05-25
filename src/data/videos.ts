@@ -221,7 +221,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/qnTdOizsXBzYu3uIbfhHSfE29TE.jpg",
     "displayTitle": "They Will Kill You",
     "overview": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult.",
-    "releaseDate": "2026-03-25",
+    "releaseDate": "2026-03-23",
     "rating": 6.9,
     "genre": "Movies"
   },
@@ -5851,7 +5851,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "poster": "https://image.tmdb.org/t/p/w500/6oI4oQKTWMVUlr8Ivqydp28Ruu6.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/qnTdOizsXBzYu3uIbfhHSfE29TE.jpg",
     "overview": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult.",
-    "releaseDate": "2026-03-25",
+    "releaseDate": "2026-03-23",
     "rating": 6.9,
     "episodes": [
       {
