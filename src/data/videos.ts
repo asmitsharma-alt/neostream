@@ -2154,7 +2154,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Maranamass",
     "overview": "An unlikely group of people become trapped on a bus with a man they do not realise is the serial killer terrorising their community.",
     "releaseDate": "2025-04-10",
-    "rating": 5.6,
+    "rating": 5.7,
     "genre": "Movies"
   },
   {
@@ -2168,7 +2168,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Maranamass",
     "overview": "An unlikely group of people become trapped on a bus with a man they do not realise is the serial killer terrorising their community.",
     "releaseDate": "2025-04-10",
-    "rating": 5.6,
+    "rating": 5.7,
     "genre": "Movies"
   },
   {
@@ -6938,7 +6938,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/hzUZ7MQjLhI3ucx33gPSgV9mMW1.jpg",
     "overview": "An unlikely group of people become trapped on a bus with a man they do not realise is the serial killer terrorising their community.",
     "releaseDate": "2025-04-10",
-    "rating": 5.6,
+    "rating": 5.7,
     "episodes": [
       {
         "id": "1aiBSMpHGcrL2z0JXDgARQO1P2puIiHli",
