@@ -2238,7 +2238,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Madharaasi",
     "overview": "A man with a psychological disorder overcomes trauma and confronts his nemesis in a fast-paced action film with romance and unique elements, exploring themes of resilience and redemption.",
     "releaseDate": "2025-09-04",
-    "rating": 6.7,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -2252,7 +2252,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Madharaasi",
     "overview": "A man with a psychological disorder overcomes trauma and confronts his nemesis in a fast-paced action film with romance and unique elements, exploring themes of resilience and redemption.",
     "releaseDate": "2025-09-04",
-    "rating": 6.7,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -3792,7 +3792,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhadak 2",
     "overview": "When Neelesh, an idealistic law student from a marginalised section of society, steps into a prestigious institution, he is thrust into a world that doesn't reflect his own. His friendship with Vidhi offers hope-until a wave of tragedy exposes the deep-rooted hierarchies he tried to outrun. He must confront the invisible forces that shape who we are allowed to become and who we are allowed to love.",
     "releaseDate": "2025-08-01",
-    "rating": 7,
+    "rating": 6.9,
     "genre": "Movies"
   },
   {
@@ -3806,7 +3806,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhadak 2",
     "overview": "When Neelesh, an idealistic law student from a marginalised section of society, steps into a prestigious institution, he is thrust into a world that doesn't reflect his own. His friendship with Vidhi offers hope-until a wave of tragedy exposes the deep-rooted hierarchies he tried to outrun. He must confront the invisible forces that shape who we are allowed to become and who we are allowed to love.",
     "releaseDate": "2025-08-01",
-    "rating": 7,
+    "rating": 6.9,
     "genre": "Movies"
   },
   {
@@ -3820,7 +3820,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhadak 2",
     "overview": "When Neelesh, an idealistic law student from a marginalised section of society, steps into a prestigious institution, he is thrust into a world that doesn't reflect his own. His friendship with Vidhi offers hope-until a wave of tragedy exposes the deep-rooted hierarchies he tried to outrun. He must confront the invisible forces that shape who we are allowed to become and who we are allowed to love.",
     "releaseDate": "2025-08-01",
-    "rating": 7,
+    "rating": 6.9,
     "genre": "Movies"
   },
   {
@@ -3834,7 +3834,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhadak 2",
     "overview": "When Neelesh, an idealistic law student from a marginalised section of society, steps into a prestigious institution, he is thrust into a world that doesn't reflect his own. His friendship with Vidhi offers hope-until a wave of tragedy exposes the deep-rooted hierarchies he tried to outrun. He must confront the invisible forces that shape who we are allowed to become and who we are allowed to love.",
     "releaseDate": "2025-08-01",
-    "rating": 7,
+    "rating": 6.9,
     "genre": "Movies"
   },
   {
@@ -3988,7 +3988,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Colour Photo",
     "overview": "Jayakrishna is a dark-skinned guy who falls head over heels on Deepu but keeps his feelings to himself. As time passes by, a gang in his college beats him up and this issue brings Deepu closer to him. Slowly the friendship turns into love and this does not go well with Deepu’s brother Rama Raju. The rest of the story is as to how the couple reunites after facing several problems.",
     "releaseDate": "2020-10-23",
-    "rating": 7.2,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -4002,7 +4002,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Colour Photo",
     "overview": "Jayakrishna is a dark-skinned guy who falls head over heels on Deepu but keeps his feelings to himself. As time passes by, a gang in his college beats him up and this issue brings Deepu closer to him. Slowly the friendship turns into love and this does not go well with Deepu’s brother Rama Raju. The rest of the story is as to how the couple reunites after facing several problems.",
     "releaseDate": "2020-10-23",
-    "rating": 7.2,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -7031,7 +7031,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/nmPzYjRPAd3iVOgrLXlvh6HuvRN.jpg",
     "overview": "A man with a psychological disorder overcomes trauma and confronts his nemesis in a fast-paced action film with romance and unique elements, exploring themes of resilience and redemption.",
     "releaseDate": "2025-09-04",
-    "rating": 6.7,
+    "rating": 6.8,
     "episodes": [
       {
         "id": "1A8FkaulQzTyDmectRU3Ih5Ipoi0yjC2Z",
@@ -7816,7 +7816,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/t2lCQMpEIpXKRAFksNEQzAPIF4r.jpg",
     "overview": "When Neelesh, an idealistic law student from a marginalised section of society, steps into a prestigious institution, he is thrust into a world that doesn't reflect his own. His friendship with Vidhi offers hope-until a wave of tragedy exposes the deep-rooted hierarchies he tried to outrun. He must confront the invisible forces that shape who we are allowed to become and who we are allowed to love.",
     "releaseDate": "2025-08-01",
-    "rating": 7,
+    "rating": 6.9,
     "episodes": [
       {
         "id": "1zx8x06MgmSpd4gHD1w4T0ZL7LSrTVnE2",
@@ -7863,7 +7863,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/nV0LSOcrdjPtTc4NmR1x33Wc64U.jpg",
     "overview": "Jayakrishna is a dark-skinned guy who falls head over heels on Deepu but keeps his feelings to himself. As time passes by, a gang in his college beats him up and this issue brings Deepu closer to him. Slowly the friendship turns into love and this does not go well with Deepu’s brother Rama Raju. The rest of the story is as to how the couple reunites after facing several problems.",
     "releaseDate": "2020-10-23",
-    "rating": 7.2,
+    "rating": 7.4,
     "episodes": [
       {
         "id": "17s36MEjJL79cjtPfmQUyAONuYJji7c-1",
