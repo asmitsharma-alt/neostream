@@ -3680,7 +3680,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Doraemon the Movie: Nobita's Earth Symphony",
     "overview": "When a malevolent entity intent on eradicating music from the world surfaces, Nobita and his friends must unite with supernatural companions to safeguard the planet.",
     "releaseDate": "2024-03-01",
-    "rating": 6.9,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -3694,7 +3694,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Doraemon the Movie: Nobita's Earth Symphony",
     "overview": "When a malevolent entity intent on eradicating music from the world surfaces, Nobita and his friends must unite with supernatural companions to safeguard the planet.",
     "releaseDate": "2024-03-01",
-    "rating": 6.9,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -7738,7 +7738,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/Z3mSxuPRNiFYxf1LBoGz3YrJzC.jpg",
     "overview": "When a malevolent entity intent on eradicating music from the world surfaces, Nobita and his friends must unite with supernatural companions to safeguard the planet.",
     "releaseDate": "2024-03-01",
-    "rating": 6.9,
+    "rating": 6.8,
     "episodes": [
       {
         "id": "1LC_mF4tFTz278DT9NhQ06bIRGzlasV42",
