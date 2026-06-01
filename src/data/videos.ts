@@ -3666,7 +3666,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Eko",
     "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
     "releaseDate": "2025-11-21",
-    "rating": 7.3,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -3680,7 +3680,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Eko",
     "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
     "releaseDate": "2025-11-21",
-    "rating": 7.3,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -4109,7 +4109,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Chainsaw.Man.The.Movie.Reze.Arc.2025.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/1XlTIlKyde6o7AOsXzGx0L4dXhUPw0Ego",
     "color": "bg-[#cdb4db]",
-    "poster": "https://image.tmdb.org/t/p/w500/pHyxb2RV5wLlboAwm9ZJ9qTVEDw.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/3uX6xo6kZrylBrMIyLtrOS5BR9p.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/rI4waA7VlRAynrYUUpiPScsdPm8.jpg",
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
     "overview": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
@@ -4123,7 +4123,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Chainsaw.Man.The.Movie.Reze.Arc.2025.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1POyqg7ItuaVVi1eDiA0udIJmd7itEbhJ/view?usp=drivesdk",
     "color": "bg-[#a2d2ff]",
-    "poster": "https://image.tmdb.org/t/p/w500/pHyxb2RV5wLlboAwm9ZJ9qTVEDw.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/3uX6xo6kZrylBrMIyLtrOS5BR9p.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/rI4waA7VlRAynrYUUpiPScsdPm8.jpg",
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
     "overview": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
@@ -4661,7 +4661,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
     "color": "bg-[#ffc8dd]",
     "genre": "Anime",
-    "poster": "https://image.tmdb.org/t/p/w500/pHyxb2RV5wLlboAwm9ZJ9qTVEDw.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/3uX6xo6kZrylBrMIyLtrOS5BR9p.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/rI4waA7VlRAynrYUUpiPScsdPm8.jpg",
     "overview": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
     "releaseDate": "2025-09-19",
@@ -7770,7 +7770,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/1NegG8bZRn3Fc1wluAbMeR19rym.jpg",
     "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
     "releaseDate": "2025-11-21",
-    "rating": 7.3,
+    "rating": 7.4,
     "episodes": [
       {
         "id": "1dJ-m2hiKbM9lUR4KJNQ4yA50ulKAToAK",
