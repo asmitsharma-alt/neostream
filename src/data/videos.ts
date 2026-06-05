@@ -2980,7 +2980,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Ikkis",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
-    "rating": 6,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -2994,7 +2994,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Ikkis",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
-    "rating": 6,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -7496,7 +7496,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wbhoYwvqgadchfMgUOfOp87QZDS.jpg",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
-    "rating": 6,
+    "rating": 6.1,
     "episodes": [
       {
         "id": "1YRDhMnWa0MeJ6eGawiJFGKHuM9NXipeL",
