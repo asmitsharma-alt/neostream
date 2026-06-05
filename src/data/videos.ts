@@ -2532,7 +2532,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jolly LLB 3",
     "overview": "The third part of the Jolly LLB trilogy brings back Jagdish Tyagi and Jagdishwar Mishra for the biggest face-off as penurious widow Janki Devi Solanki awaits justice against business tycoon Haribhai Khaitan in a satire on the judiciary, justice and the gulf between the privileged and the people on the other side of the spectrum.",
     "releaseDate": "2025-09-19",
-    "rating": 6.4,
+    "rating": 6.5,
     "genre": "Movies"
   },
   {
@@ -2546,7 +2546,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jolly LLB 3",
     "overview": "The third part of the Jolly LLB trilogy brings back Jagdish Tyagi and Jagdishwar Mishra for the biggest face-off as penurious widow Janki Devi Solanki awaits justice against business tycoon Haribhai Khaitan in a satire on the judiciary, justice and the gulf between the privileged and the people on the other side of the spectrum.",
     "releaseDate": "2025-09-19",
-    "rating": 6.4,
+    "rating": 6.5,
     "genre": "Movies"
   },
   {
@@ -3876,7 +3876,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhadak 2",
     "overview": "When Neelesh, an idealistic law student from a marginalised section of society, steps into a prestigious institution, he is thrust into a world that doesn't reflect his own. His friendship with Vidhi offers hope-until a wave of tragedy exposes the deep-rooted hierarchies he tried to outrun. He must confront the invisible forces that shape who we are allowed to become and who we are allowed to love.",
     "releaseDate": "2025-08-01",
-    "rating": 6.9,
+    "rating": 7,
     "genre": "Movies"
   },
   {
@@ -3890,7 +3890,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhadak 2",
     "overview": "When Neelesh, an idealistic law student from a marginalised section of society, steps into a prestigious institution, he is thrust into a world that doesn't reflect his own. His friendship with Vidhi offers hope-until a wave of tragedy exposes the deep-rooted hierarchies he tried to outrun. He must confront the invisible forces that shape who we are allowed to become and who we are allowed to love.",
     "releaseDate": "2025-08-01",
-    "rating": 6.9,
+    "rating": 7,
     "genre": "Movies"
   },
   {
@@ -3904,7 +3904,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhadak 2",
     "overview": "When Neelesh, an idealistic law student from a marginalised section of society, steps into a prestigious institution, he is thrust into a world that doesn't reflect his own. His friendship with Vidhi offers hope-until a wave of tragedy exposes the deep-rooted hierarchies he tried to outrun. He must confront the invisible forces that shape who we are allowed to become and who we are allowed to love.",
     "releaseDate": "2025-08-01",
-    "rating": 6.9,
+    "rating": 7,
     "genre": "Movies"
   },
   {
@@ -3918,7 +3918,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhadak 2",
     "overview": "When Neelesh, an idealistic law student from a marginalised section of society, steps into a prestigious institution, he is thrust into a world that doesn't reflect his own. His friendship with Vidhi offers hope-until a wave of tragedy exposes the deep-rooted hierarchies he tried to outrun. He must confront the invisible forces that shape who we are allowed to become and who we are allowed to love.",
     "releaseDate": "2025-08-01",
-    "rating": 6.9,
+    "rating": 7,
     "genre": "Movies"
   },
   {
@@ -7418,7 +7418,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/gC1kJpDPtaogbq7N543si20jC0w.jpg",
     "overview": "The third part of the Jolly LLB trilogy brings back Jagdish Tyagi and Jagdishwar Mishra for the biggest face-off as penurious widow Janki Devi Solanki awaits justice against business tycoon Haribhai Khaitan in a satire on the judiciary, justice and the gulf between the privileged and the people on the other side of the spectrum.",
     "releaseDate": "2025-09-19",
-    "rating": 6.4,
+    "rating": 6.5,
     "episodes": [
       {
         "id": "17Q7VysJjT9vHiAzxiAltqFqk7ySDqJaV",
@@ -7978,7 +7978,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/t2lCQMpEIpXKRAFksNEQzAPIF4r.jpg",
     "overview": "When Neelesh, an idealistic law student from a marginalised section of society, steps into a prestigious institution, he is thrust into a world that doesn't reflect his own. His friendship with Vidhi offers hope-until a wave of tragedy exposes the deep-rooted hierarchies he tried to outrun. He must confront the invisible forces that shape who we are allowed to become and who we are allowed to love.",
     "releaseDate": "2025-08-01",
-    "rating": 6.9,
+    "rating": 7,
     "episodes": [
       {
         "id": "1zx8x06MgmSpd4gHD1w4T0ZL7LSrTVnE2",
