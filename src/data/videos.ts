@@ -474,7 +474,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhurandhar: The Revenge",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.2,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -1300,7 +1300,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Bengal Files",
     "overview": "A criminal investigator uncovers a web of corruption during a missing person investigation, while a figure connected to the case reflects on the communal violence which broke out ahead of India's partition.",
     "releaseDate": "2025-09-05",
-    "rating": 5.1,
+    "rating": 5.7,
     "genre": "Movies"
   },
   {
@@ -1314,7 +1314,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Bengal Files",
     "overview": "A criminal investigator uncovers a web of corruption during a missing person investigation, while a figure connected to the case reflects on the communal violence which broke out ahead of India's partition.",
     "releaseDate": "2025-09-05",
-    "rating": 5.1,
+    "rating": 5.7,
     "genre": "Movies"
   },
   {
@@ -3876,7 +3876,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhurandhar: The Revenge",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.2,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -3890,7 +3890,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhurandhar: The Revenge",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.2,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -6485,7 +6485,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/gRoZG3Z0zJxgElmTsVHOl2dNYXe.jpg",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.2,
+    "rating": 7.3,
     "episodes": [
       {
         "id": "1N-HZaLYZCZQJrefz8fP4CeVAIoijgC3N",
@@ -6934,7 +6934,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/ncvfuh7OZG46Ohiw73RQfKVNecO.jpg",
     "overview": "A criminal investigator uncovers a web of corruption during a missing person investigation, while a figure connected to the case reflects on the communal violence which broke out ahead of India's partition.",
     "releaseDate": "2025-09-05",
-    "rating": 5.1,
+    "rating": 5.7,
     "episodes": [
       {
         "id": "119qdq-gK_pBwARkwAYjZ0dh2fzwv6bUI",
