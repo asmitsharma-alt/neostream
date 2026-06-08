@@ -1048,7 +1048,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Pitt",
     "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
     "releaseDate": "2025-01-09",
-    "rating": 8.7,
+    "rating": 8.8,
     "genre": "TV Series"
   },
   {
@@ -1062,7 +1062,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Pitt",
     "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
     "releaseDate": "2025-01-09",
-    "rating": 8.7,
+    "rating": 8.8,
     "genre": "TV Series"
   },
   {
@@ -5179,7 +5179,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/z3BkMbCy5ajZPMyKEUwsPHuz2cV.jpg",
     "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
     "releaseDate": "2025-01-09",
-    "rating": 8.7,
+    "rating": 8.8,
     "episodes": [
       {
         "id": "12x4emO45TIVhZS8gkQE9t9G9HzulEPCi",
