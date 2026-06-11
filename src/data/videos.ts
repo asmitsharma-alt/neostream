@@ -68,7 +68,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Iron Lung",
     "overview": "In a post-apocalyptic future where an event known as \"The Quiet Rapture\" caused all known stars and habitable planets in the universe to disappear, a convict is sent to search an ocean of blood discovered on a desolate moon, using a small submarine nicknamed the \"Iron Lung\".",
     "releaseDate": "2026-01-30",
-    "rating": 7.2,
+    "rating": 7.1,
     "genre": "Movies"
   },
   {
@@ -1048,7 +1048,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Pitt",
     "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
     "releaseDate": "2025-01-09",
-    "rating": 8.8,
+    "rating": 8.7,
     "genre": "TV Series"
   },
   {
@@ -1062,7 +1062,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Pitt",
     "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
     "releaseDate": "2025-01-09",
-    "rating": 8.8,
+    "rating": 8.7,
     "genre": "TV Series"
   },
   {
@@ -5179,7 +5179,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
     "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
     "releaseDate": "2025-01-09",
-    "rating": 8.8,
+    "rating": 8.7,
     "episodes": [
       {
         "id": "12x4emO45TIVhZS8gkQE9t9G9HzulEPCi",
@@ -6263,7 +6263,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/gqGQ0zADV5FIcgMWtWX8FcGQjFp.jpg",
     "overview": "In a post-apocalyptic future where an event known as \"The Quiet Rapture\" caused all known stars and habitable planets in the universe to disappear, a convict is sent to search an ocean of blood discovered on a desolate moon, using a small submarine nicknamed the \"Iron Lung\".",
     "releaseDate": "2026-01-30",
-    "rating": 7.2,
+    "rating": 7.1,
     "episodes": [
       {
         "id": "150ysdPFhrVMPR48IxDszR6sOVXo55k_6",
