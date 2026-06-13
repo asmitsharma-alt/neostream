@@ -656,7 +656,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "They Will Kill You",
     "overview": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult.",
     "releaseDate": "2026-03-25",
-    "rating": 7.1,
+    "rating": 7,
     "genre": "Movies"
   },
   {
@@ -4179,12 +4179,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Bugonia (2025) 2160p AMZN WEB-DL HEVC [Hindi DDP 5.1 + English DDPA 5.1] x265 (FLUX-LUMiX)",
     "url": "https://drive.google.com/drive/folders/1Wc8xBaaNcUGU5VSc1JvYqgnFbf_Znno1",
     "color": "bg-[#90f1ef]",
-    "poster": null,
-    "backdrop": null,
+    "poster": "https://image.tmdb.org/t/p/w500/oxgsAQDAAxA92mFGYCZllgWkH9J.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
     "displayTitle": "Bugonia",
-    "overview": "",
-    "releaseDate": "2025-01-01",
-    "rating": null,
+    "overview": "Two conspiracy obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth.",
+    "releaseDate": "2025-10-23",
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -4193,12 +4193,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Bugonia (2025) 2160p AMZN WEB-DL HEVC [Hindi DDP 5.1 + English DDPA 5.1] x265 (FLUX-LUMiX).mkv",
     "url": "https://drive.google.com/file/d/1AxRyufJIvet7dvL0rSnU2e7BrdbtVmtb/view?usp=drivesdk",
     "color": "bg-[#ff70a6]",
-    "poster": null,
-    "backdrop": null,
+    "poster": "https://image.tmdb.org/t/p/w500/oxgsAQDAAxA92mFGYCZllgWkH9J.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
     "displayTitle": "Bugonia",
-    "overview": "",
-    "releaseDate": "2025-01-01",
-    "rating": null,
+    "overview": "Two conspiracy obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth.",
+    "releaseDate": "2025-10-23",
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -6609,7 +6609,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/qnTdOizsXBzYu3uIbfhHSfE29TE.jpg",
     "overview": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult.",
     "releaseDate": "2026-03-25",
-    "rating": 7.1,
+    "rating": 7,
     "episodes": [
       {
         "id": "1tJ6Gi51_g7oYW-Ow67NZx3FEVur09igX",
@@ -8157,11 +8157,11 @@ export const ALL_SERIES: SeriesEntry[] = [
     "displayTitle": "Bugonia",
     "color": "bg-[#cdb4db]",
     "genre": "Movies",
-    "poster": null,
-    "backdrop": null,
-    "overview": "",
-    "releaseDate": "2025-01-01",
-    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/oxgsAQDAAxA92mFGYCZllgWkH9J.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
+    "overview": "Two conspiracy obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth.",
+    "releaseDate": "2025-10-23",
+    "rating": 7.3,
     "episodes": [
       {
         "id": "1Wc8xBaaNcUGU5VSc1JvYqgnFbf_Znno1",
