@@ -3008,7 +3008,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Ikkis",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
-    "rating": 6.1,
+    "rating": 6.4,
     "genre": "Movies"
   },
   {
@@ -3022,7 +3022,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Ikkis",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
-    "rating": 6.1,
+    "rating": 6.4,
     "genre": "Movies"
   },
   {
@@ -3232,7 +3232,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "GOAT",
     "overview": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
     "releaseDate": "2026-02-11",
-    "rating": 8.1,
+    "rating": 8.2,
     "genre": "Movies"
   },
   {
@@ -3246,7 +3246,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "GOAT",
     "overview": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
     "releaseDate": "2026-02-11",
-    "rating": 8.1,
+    "rating": 8.2,
     "genre": "Movies"
   },
   {
@@ -4221,12 +4221,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "BadAss-RaviKumar.2025.1080p.Hindi.DS4K.WEB-DL.5.1.HC-ESub.x264-HDHub4u.Tv",
     "url": "https://drive.google.com/drive/folders/1ghRevlGesH59bDHhVpBZD3JtZMtY2lRc",
     "color": "bg-[#cdb4db]",
-    "poster": "https://image.tmdb.org/t/p/w500/kqdb3ffSsyRlRjddG0XPpssy5ok.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uw8XD7pck9LChp1QbNuTzMY7YuT.jpg",
-    "displayTitle": "Badass Ravi Kumar",
-    "overview": "The Xpose franchise now goes to the next level  with Himesh Reshammiya doing a spin off from his iconic character Ravi Kumar.\r A rogue cop takes on a dangerous crime syndicate, using his own over-the-top methods to deliver justice in a high-octane, stylized action world.",
-    "releaseDate": "2025-02-07",
-    "rating": 4.7,
+    "poster": null,
+    "backdrop": null,
+    "displayTitle": "Badass-ravikumar",
+    "overview": "",
+    "releaseDate": "2025-01-01",
+    "rating": null,
     "genre": "Movies"
   },
   {
@@ -4235,12 +4235,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "BadAss-RaviKumar.2025.1080p.Hindi.DS4K.WEB-DL.5.1.HC-ESub.x264-HDHub4u.Tv.mkv",
     "url": "https://drive.google.com/file/d/17r7rjZYw8ladb9g-OFtw05aZcUUSLVHb/view?usp=drivesdk",
     "color": "bg-[#a2d2ff]",
-    "poster": "https://image.tmdb.org/t/p/w500/kqdb3ffSsyRlRjddG0XPpssy5ok.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uw8XD7pck9LChp1QbNuTzMY7YuT.jpg",
-    "displayTitle": "Badass Ravi Kumar",
-    "overview": "The Xpose franchise now goes to the next level  with Himesh Reshammiya doing a spin off from his iconic character Ravi Kumar.\r A rogue cop takes on a dangerous crime syndicate, using his own over-the-top methods to deliver justice in a high-octane, stylized action world.",
-    "releaseDate": "2025-02-07",
-    "rating": 4.7,
+    "poster": null,
+    "backdrop": null,
+    "displayTitle": "Badass-ravikumar",
+    "overview": "",
+    "releaseDate": "2025-01-01",
+    "rating": null,
     "genre": "Movies"
   },
   {
@@ -7570,7 +7570,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wbhoYwvqgadchfMgUOfOp87QZDS.jpg",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
-    "rating": 6.1,
+    "rating": 6.4,
     "episodes": [
       {
         "id": "1YRDhMnWa0MeJ6eGawiJFGKHuM9NXipeL",
@@ -7788,7 +7788,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/tq3h43fZy0H80vzf47MAY7R9Mxo.jpg",
     "overview": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
     "releaseDate": "2026-02-11",
-    "rating": 8.1,
+    "rating": 8.2,
     "episodes": [
       {
         "id": "16Ug4UKiC0CBbZe4dWEdallYhwuYZPOUr",
@@ -8208,14 +8208,14 @@ export const ALL_SERIES: SeriesEntry[] = [
     "id": "series-badass-ravikumar",
     "type": "folder",
     "title": "Badass-ravikumar",
-    "displayTitle": "Badass Ravi Kumar",
+    "displayTitle": "Badass-ravikumar",
     "color": "bg-[#bde0fe]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/kqdb3ffSsyRlRjddG0XPpssy5ok.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uw8XD7pck9LChp1QbNuTzMY7YuT.jpg",
-    "overview": "The Xpose franchise now goes to the next level  with Himesh Reshammiya doing a spin off from his iconic character Ravi Kumar.\r A rogue cop takes on a dangerous crime syndicate, using his own over-the-top methods to deliver justice in a high-octane, stylized action world.",
-    "releaseDate": "2025-02-07",
-    "rating": 4.7,
+    "poster": null,
+    "backdrop": null,
+    "overview": "",
+    "releaseDate": "2025-01-01",
+    "rating": null,
     "episodes": [
       {
         "id": "1ghRevlGesH59bDHhVpBZD3JtZMtY2lRc",
