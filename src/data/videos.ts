@@ -3064,7 +3064,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Hridayapoorvam",
     "overview": "Sandeep, a middle-aged bachelor who recently got a heart transplant, travels to Pune to attend the engagement of his heart-donor’s daughter, Haritha. Her engagement gets broken and Sandeep injures his back on the same day, forcing him to stay back in Pune for a few weeks, in his heart-donor’s house – who was an adventurous Colonel.",
     "releaseDate": "2025-08-28",
-    "rating": 7.3,
+    "rating": 7,
     "genre": "Movies"
   },
   {
@@ -3078,7 +3078,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Hridayapoorvam",
     "overview": "Sandeep, a middle-aged bachelor who recently got a heart transplant, travels to Pune to attend the engagement of his heart-donor’s daughter, Haritha. Her engagement gets broken and Sandeep injures his back on the same day, forcing him to stay back in Pune for a few weeks, in his heart-donor’s house – who was an adventurous Colonel.",
     "releaseDate": "2025-08-28",
-    "rating": 7.3,
+    "rating": 7,
     "genre": "Movies"
   },
   {
@@ -7632,7 +7632,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/7HATFCB88pCbTyFytbUM48aZtpy.jpg",
     "overview": "Sandeep, a middle-aged bachelor who recently got a heart transplant, travels to Pune to attend the engagement of his heart-donor’s daughter, Haritha. Her engagement gets broken and Sandeep injures his back on the same day, forcing him to stay back in Pune for a few weeks, in his heart-donor’s house – who was an adventurous Colonel.",
     "releaseDate": "2025-08-28",
-    "rating": 7.3,
+    "rating": 7,
     "episodes": [
       {
         "id": "1SqKfjN10VVjxsGPgWwFcG3s5H9CLwJQd",
