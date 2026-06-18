@@ -1044,7 +1044,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/drive/folders/12x4emO45TIVhZS8gkQE9t9G9HzulEPCi",
     "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/z3BkMbCy5ajZPMyKEUwsPHuz2cV.jpg",
     "displayTitle": "The Pitt",
     "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
     "releaseDate": "2025-01-09",
@@ -1058,7 +1058,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1EW7ia9nZkmrwRBQzeM2wfZLY6EAaumvN/view?usp=drivesdk",
     "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/z3BkMbCy5ajZPMyKEUwsPHuz2cV.jpg",
     "displayTitle": "The Pitt",
     "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
     "releaseDate": "2025-01-09",
@@ -2392,7 +2392,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Lokah Chapter 1: Chandra",
     "overview": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act.",
     "releaseDate": "2025-08-28",
-    "rating": 7.3,
+    "rating": 7.2,
     "genre": "Movies"
   },
   {
@@ -2406,7 +2406,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Lokah Chapter 1: Chandra",
     "overview": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act.",
     "releaseDate": "2025-08-28",
-    "rating": 7.3,
+    "rating": 7.2,
     "genre": "Movies"
   },
   {
@@ -2420,7 +2420,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Lokah Chapter 1: Chandra",
     "overview": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act.",
     "releaseDate": "2025-08-28",
-    "rating": 7.3,
+    "rating": 7.2,
     "genre": "Movies"
   },
   {
@@ -2434,7 +2434,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Lokah Chapter 1: Chandra",
     "overview": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act.",
     "releaseDate": "2025-08-28",
-    "rating": 7.3,
+    "rating": 7.2,
     "genre": "Movies"
   },
   {
@@ -2448,7 +2448,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Lokah Chapter 1: Chandra",
     "overview": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act.",
     "releaseDate": "2025-08-28",
-    "rating": 7.3,
+    "rating": 7.2,
     "genre": "Movies"
   },
   {
@@ -2462,7 +2462,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Lokah Chapter 1: Chandra",
     "overview": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act.",
     "releaseDate": "2025-08-28",
-    "rating": 7.3,
+    "rating": 7.2,
     "genre": "Movies"
   },
   {
@@ -4492,7 +4492,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "3BHK",
     "overview": "A middle-class family battles financial hurdles and personal setbacks while pursuing their dream of owning a home in the bustling city.",
     "releaseDate": "2025-07-04",
-    "rating": 7.2,
+    "rating": 7.1,
     "genre": "Movies"
   },
   {
@@ -4506,7 +4506,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "3BHK",
     "overview": "A middle-class family battles financial hurdles and personal setbacks while pursuing their dream of owning a home in the bustling city.",
     "releaseDate": "2025-07-04",
-    "rating": 7.2,
+    "rating": 7.1,
     "genre": "Movies"
   },
   {
@@ -5176,7 +5176,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#ff70a6]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/z3BkMbCy5ajZPMyKEUwsPHuz2cV.jpg",
     "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
     "releaseDate": "2025-01-09",
     "rating": 8.7,
@@ -7321,7 +7321,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/tkRZ8BpIlvQIFBQWwEHuAlxczyb.jpg",
     "overview": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act.",
     "releaseDate": "2025-08-28",
-    "rating": 7.3,
+    "rating": 7.2,
     "episodes": [
       {
         "id": "1Q3t88Jqw2kCcKsIJ5gaOZGoO1df7YeCW",
@@ -8377,7 +8377,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/kCC8cxu23zctMenwXIS3EC2hJnn.jpg",
     "overview": "A middle-class family battles financial hurdles and personal setbacks while pursuing their dream of owning a home in the bustling city.",
     "releaseDate": "2025-07-04",
-    "rating": 7.2,
+    "rating": 7.1,
     "episodes": [
       {
         "id": "1pp0Gsr3mgkYZs5s2ANk1OJhwi7ypUXu1",
