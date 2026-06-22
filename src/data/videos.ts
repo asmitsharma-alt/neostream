@@ -936,7 +936,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sore: Istri dari Masa Depan",
     "overview": "A young man living alone in Italy faces the mysterious arrival of a woman who claims to be his time-traveling wife from the future.",
     "releaseDate": "2017-02-01",
-    "rating": 9,
+    "rating": 8.7,
     "genre": "TV Series"
   },
   {
@@ -950,7 +950,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sore: Istri dari Masa Depan",
     "overview": "A young man living alone in Italy faces the mysterious arrival of a woman who claims to be his time-traveling wife from the future.",
     "releaseDate": "2017-02-01",
-    "rating": 9,
+    "rating": 8.7,
     "genre": "TV Series"
   },
   {
@@ -5148,7 +5148,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/cX0BeteF2eCbvpXwvaXAKdjoD8v.jpg",
     "overview": "A young man living alone in Italy faces the mysterious arrival of a woman who claims to be his time-traveling wife from the future.",
     "releaseDate": "2017-02-01",
-    "rating": 9,
+    "rating": 8.7,
     "episodes": [
       {
         "id": "1L9Q9XvPd_gtc6jD0ac4Mc_RM58Iq4gJV",
