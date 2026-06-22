@@ -1,42 +1,21 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { Play, Video, Share2, Home as HomeIcon, Download, Search, ArrowLeft, FolderOpen, Clock, Star, Sparkles } from 'lucide-react';
 import { FLAT_VIDEOS, ALL_SERIES, VideoEntry, SeriesEntry } from './data/videos';
+import {
+  formatVideoTitle,
+  getDownloadUrl,
+  getPreviewUrl,
+  getSeasonFromTitle,
+  getEpisodeFromTitle,
+  getReleaseYear,
+  sortSeasons,
+  loadJSON,
+  loadString,
+  saveJSON,
+} from './utils';
+import { VideoCard, DownloadLink, PosterImage, SeasonSelector, EmptyState, SearchInput } from './components';
 
-function formatVideoTitle(raw: string): string {
-  return raw
-    .replace(/\.(mkv|mp4|avi|mov)$/i, '')
-    .replace(/\./g, ' ')
-    .replace(/\s+1080p|\s+720p|\s+480p|\s+2160p|\s+4K/gi, '')
-    .replace(/\s+BluRay|\s+WEB[-\s]?DL|\s+WEBRip|\s+AMZN|\s+NF|\s+DSNP|\s+CRAV/gi, '')
-    .replace(/\s+10Bit|\s+x265|\s+HEVC|\s+H\.264|\s+X264/gi, '')
-    .replace(/\s+DDP\d+\.?\d*|\s+AAC\d?\.?\d*|\s+FLAC|\s+DD5\.1/gi, '')
-    .replace(/\s+Esubs|\s+Msubs|\s+ESubs/gi, '')
-    .replace(/\[.*?\]/g, '')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function getSeasonFromTitle(title: string): string {
-  const sMatch = title.match(/S(\d+)/i);
-  if (sMatch) return `Season ${parseInt(sMatch[1], 10)}`;
-  const seasonMatch = title.match(/Season\s*(\d+)/i);
-  if (seasonMatch) return `Season ${parseInt(seasonMatch[1], 10)}`;
-  return 'Season 1';
-}
-
-function getEpisodeFromTitle(title: string): string | null {
-  const match = title.match(/S\d+\.?E(\d+)|S\d+\s*E(\d+)|\bE(\d+)\b|EP\s*(\d+)|Episode\s*(\d+)/i);
-  const episode = match?.[1] || match?.[2] || match?.[3] || match?.[4] || match?.[5];
-  return episode ? `Episode ${parseInt(episode, 10)}` : null;
-}
-
-function getReleaseYear(date?: string | null): string | null {
-  if (!date) return null;
-  const year = date.match(/^\d{4}/)?.[0];
-  return year || null;
-}
-
-function getDisplayTitle(entry: VideoEntry | SeriesEntry): string {
+function getDisplayTitle(entry: VideoEntry | SeriesEntry | CurrentVideoState): string {
   return entry.displayTitle || ('episodes' in entry ? entry.title : formatVideoTitle(entry.title));
 }
 
@@ -65,7 +44,7 @@ function isStandaloneMovie(video: VideoEntry): boolean {
   return video.genre === 'Movies';
 }
 
-function getVideoMeta(video: VideoEntry, series?: SeriesEntry | null): string {
+function getVideoMeta(video: VideoEntry | CurrentVideoState, series?: SeriesEntry | null): string {
   const parts = [
     series && series.episodes.length > 2 ? getSeasonFromTitle(video.title) : video.genre || series?.genre,
     getEpisodeFromTitle(video.title),
@@ -73,10 +52,6 @@ function getVideoMeta(video: VideoEntry, series?: SeriesEntry | null): string {
     video.rating || series?.rating ? `TMDB ${video.rating || series?.rating}` : null
   ].filter(Boolean);
   return parts.join(' | ');
-}
-
-function getDownloadUrl(id: string): string {
-  return `https://drive.google.com/uc?export=download&id=${id}`;
 }
 
 function normalizeSearchText(value: string): string {
@@ -101,83 +76,42 @@ function getSearchText(entry: VideoEntry | SeriesEntry): string {
   return normalizeSearchText(`${title} ${rawTitle} ${entry.genre || ''} ${year || ''} ${rating} ${aliases}`);
 }
 
-function PosterFallback({ title }: { title: string }) {
-  return (
-    <div className="absolute inset-0 bg-[#f4f0e8] overflow-hidden p-5 text-[#121212]">
-      <div className="absolute inset-x-0 top-0 h-2 bg-[#121212]" />
-      <div className="relative z-10 h-full flex flex-col justify-between border-[2px] border-[#121212] bg-[#fffaf0] p-5">
-        <div className="text-center text-[10px] font-black tracking-[0.18em] uppercase text-[#121212]/55">
-          SMOC Play
-        </div>
-        <div className="flex flex-col gap-4 text-center items-center">
-          <div className="h-[2px] w-14 bg-[#121212]" />
-          <span className="font-black uppercase text-[24px] leading-[1.06] tracking-normal line-clamp-6 break-words">
-            {title}
-          </span>
-          <div className="h-[2px] w-14 bg-[#121212]" />
-        </div>
-        <div className="text-center text-[10px] font-black tracking-[0.14em] uppercase text-[#121212]/55">
-          Now Streaming
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function PosterImage({ src, title }: { src?: string | null; title: string }) {
-  const [failed, setFailed] = useState(false);
-
-  if (!src || failed) {
-    return <PosterFallback title={title} />;
-  }
-
-  return (
-    <img
-      src={src}
-      alt={title}
-      className="absolute inset-0 w-full h-full object-cover"
-      referrerPolicy="no-referrer"
-      loading="lazy"
-      onError={() => setFailed(true)}
-    />
-  );
+interface CurrentVideoState {
+  id: string;
+  type: string;
+  title: string;
+  description: string;
+  author: string;
+  views: string;
+  likes: number;
+  displayTitle?: string;
+  poster?: string | null;
+  backdrop?: string | null;
+  overview?: string;
+  releaseDate?: string | null;
+  rating?: number | null;
+  genre?: string;
 }
 
 export default function App() {
   const [isLoading, setIsLoading] = useState(true);
   const [currentView, setCurrentView] = useState<'home' | 'series' | 'player'>(() => {
-    const savedView = localStorage.getItem('smocOtt_view') || localStorage.getItem('neoStream_view');
-    if (savedView === 'home' || savedView === 'series' || savedView === 'player') {
-      return savedView;
-    }
+    const saved = loadString(['smocOtt_view', 'neoStream_view'], 'home');
+    if (saved === 'home' || saved === 'series' || saved === 'player') return saved;
     return 'home';
   });
 
-  const [selectedSeries, setSelectedSeries] = useState<SeriesEntry | null>(() => {
-    const saved = localStorage.getItem('smocOtt_series') || localStorage.getItem('neoStream_series');
-    if (saved) {
-      try {
-        return JSON.parse(saved);
-      } catch (e) { /* ignore */ }
-    }
-    return null;
-  });
+  const [selectedSeries, setSelectedSeries] = useState<SeriesEntry | null>(() =>
+    loadJSON<SeriesEntry | null>(['smocOtt_series', 'neoStream_series'], null)
+  );
 
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedGenre, setSelectedGenre] = useState<string>('All');
   const [selectedSeason, setSelectedSeason] = useState<string>('Season 1');
   const [resumeVersion, setResumeVersion] = useState(0);
 
-  const [currentVideo, setCurrentVideo] = useState(() => {
-    const savedVideo = localStorage.getItem('smocOtt_video') || localStorage.getItem('neoStream_video');
-    if (savedVideo) {
-      try {
-        return JSON.parse(savedVideo);
-      } catch (e) {
-        console.error("Failed to parse saved video", e);
-      }
-    }
-    return {
+  const [currentVideo, setCurrentVideo] = useState<CurrentVideoState>(() =>
+    loadJSON<CurrentVideoState>(['smocOtt_video', 'neoStream_video'], {
       id: '',
       type: 'file',
       title: '',
@@ -185,20 +119,20 @@ export default function App() {
       author: '',
       views: '',
       likes: 0,
-    };
-  });
+    })
+  );
 
   useEffect(() => {
     localStorage.setItem('smocOtt_view', currentView);
   }, [currentView]);
 
   useEffect(() => {
-    localStorage.setItem('smocOtt_video', JSON.stringify(currentVideo));
+    saveJSON('smocOtt_video', currentVideo);
   }, [currentVideo]);
 
   useEffect(() => {
     if (selectedSeries) {
-      localStorage.setItem('smocOtt_series', JSON.stringify(selectedSeries));
+      saveJSON('smocOtt_series', selectedSeries);
     }
   }, [selectedSeries]);
 
@@ -244,11 +178,7 @@ export default function App() {
     }
 
     if (series.episodes && series.episodes.length > 0) {
-      const seasons = Array.from<string>(new Set(series.episodes.map(e => getSeasonFromTitle(e.title)))).sort((a, b) => {
-        const numA = parseInt(a.replace(/\D/g, '')) || 0;
-        const numB = parseInt(b.replace(/\D/g, '')) || 0;
-        return numA - numB;
-      });
+      const seasons = sortSeasons(Array.from<string>(new Set(series.episodes.map(e => getSeasonFromTitle(e.title)))));
       const targetSeason = seasons.length > 0 ? seasons[0] : 'Season 1';
       const firstVideo = series.episodes.find(e => getSeasonFromTitle(e.title) === targetSeason) || series.episodes[0];
       playVideo(firstVideo, series, targetSeason);
@@ -395,11 +325,7 @@ export default function App() {
 
   const availableSeasons = useMemo(() => {
     if (!selectedSeries) return [];
-    return Array.from<string>(new Set(selectedSeries.episodes.map(e => getSeasonFromTitle(e.title)))).sort((a, b) => {
-       const numA = parseInt(a.replace(/\D/g, '')) || 0;
-       const numB = parseInt(b.replace(/\D/g, '')) || 0;
-       return numA - numB;
-    });
+    return sortSeasons(Array.from<string>(new Set(selectedSeries.episodes.map(e => getSeasonFromTitle(e.title)))));
   }, [selectedSeries]);
 
   const upNextVideos = useMemo(() => {
@@ -417,32 +343,6 @@ export default function App() {
   const handleSearch = (e: React.ChangeEvent<HTMLInputElement>) => {
     setSearchQuery(e.target.value);
   };
-
-  const SearchBar = (
-    <div className="relative flex-1 max-w-[500px] mx-4 hidden md:block">
-      <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-[#121212]" />
-      <input
-        type="text"
-        value={searchQuery}
-        onChange={handleSearch}
-        placeholder="Search series & episodes..."
-        className="w-full h-[50px] pl-12 pr-4 bg-white border-[3px] border-[#121212] rounded-full shadow-[4px_4px_0px_#121212] font-bold text-[15px] focus:outline-none focus:shadow-[6px_6px_0px_#121212] transition-all"
-      />
-    </div>
-  );
-
-  const MobileSearchBar = (
-    <div className="relative w-full md:hidden mb-4">
-      <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-[#121212]" />
-      <input
-        type="text"
-        value={searchQuery}
-        onChange={handleSearch}
-        placeholder="Search..."
-        className="w-full h-[50px] pl-12 pr-4 bg-white border-[3px] border-[#121212] rounded-full shadow-[4px_4px_0px_#121212] font-bold text-[15px] focus:outline-none focus:shadow-[6px_6px_0px_#121212] transition-all"
-      />
-    </div>
-  );
 
   const MediaRail = ({
     title,
@@ -505,7 +405,7 @@ export default function App() {
           <h1 className="hidden sm:block">SMOC Play</h1>
         </button>
 
-        {SearchBar}
+        <SearchInput value={searchQuery} onChange={handleSearch} placeholder="Search series & episodes..." />
 
         <div className="flex gap-4 shrink-0">
           <button onClick={goHome} className="bg-[#ff70a6] border-[3px] border-[#121212] w-[50px] h-[50px] rounded-full shadow-[4px_4px_0px_#121212] flex items-center justify-center font-bold hover:-translate-y-[2px] hover:-translate-x-[2px] hover:shadow-[6px_6px_0px_#121212] transition-all cursor-pointer">
@@ -559,7 +459,7 @@ export default function App() {
         )
       ) : currentView === 'home' ? (
         <main className="flex flex-col gap-[40px] flex-grow mt-4">
-          {MobileSearchBar}
+          <SearchInput value={searchQuery} onChange={handleSearch} mobile />
           <div className="flex gap-3 overflow-x-auto pb-2 scrollbar-hide">
             {(['All', 'Movies', 'Anime', 'TV Series'] as const).map(genre => (
               <button
@@ -636,46 +536,18 @@ export default function App() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-[25px]">
                 {filteredFlatVideos.map((video, i) => (
-                  <div
-                    key={i}
-                    onClick={() => playVideo(video)}
-                    className="bg-white border-[3px] border-[#121212] rounded-[24px] p-[15px] shadow-[6px_6px_0px_#121212] flex flex-col gap-[15px] cursor-pointer hover:-translate-y-[4px] hover:-translate-x-[4px] hover:shadow-[10px_10px_0px_#121212] transition-all group"
-                  >
-                    <div className={`w-full aspect-[2/3] ${video.color} border-[3px] border-[#121212] rounded-[16px] relative overflow-hidden flex items-center justify-center`}>
-                  <PosterImage src={video.poster} title={getDisplayTitle(video)} />
-                      <div className="absolute inset-0 bg-black/10 group-hover:bg-black/40 transition-colors flex items-center justify-center">
-                        <Play className="w-12 h-12 opacity-0 group-hover:opacity-100 transition-opacity fill-white text-white scale-50 group-hover:scale-100 duration-300" />
-                      </div>
-                    </div>
-                    <div className="flex flex-col">
-                      <h4 className="font-black text-[18px] mb-[4px] leading-tight line-clamp-2">{getDisplayTitle(video)}</h4>
-                      <p className="font-bold text-[13px] text-[#121212]/60 line-clamp-1">{getVideoMeta(video)}</p>
-                      <a
-                        href={getDownloadUrl(video.id)}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={(e) => e.stopPropagation()}
-                        className="mt-3 flex items-center justify-center gap-2 px-4 py-2 bg-[#90f1ef] border-[3px] border-[#121212] rounded-[16px] font-black uppercase text-[12px] shadow-[3px_3px_0px_#121212] hover:-translate-y-[1px] hover:-translate-x-[1px] hover:shadow-[4px_4px_0px_#121212] transition-all cursor-pointer"
-                      >
-                        <Download className="w-4 h-4" /> Download
-                      </a>
-                    </div>
-                  </div>
+                  <VideoCard key={i} video={video} onPlay={() => playVideo(video)} />
                 ))}
               </div>
             </div>
           )}
           {filteredSeries.length === 0 && filteredFlatVideos.length === 0 && (
-            <div className="text-center py-20">
-              <Search className="w-16 h-16 mx-auto mb-4 text-[#121212]/30" />
-              <h3 className="text-[24px] font-black uppercase">No results found</h3>
-              <p className="text-[#121212]/60 font-bold mt-2">Try a different search term</p>
-            </div>
+            <EmptyState />
           )}
         </main>
       ) : currentView === 'series' && selectedSeries ? (
         <main className="flex flex-col gap-[40px] flex-grow mt-4">
-          {MobileSearchBar}
+          <SearchInput value={searchQuery} onChange={handleSearch} mobile />
           <div className="flex items-center gap-4">
             <button
               onClick={goHome}
@@ -689,55 +561,15 @@ export default function App() {
             </div>
           </div>
 
-          {availableSeasons.length > 1 && (
-            <div className="flex gap-3 overflow-x-auto pb-2 scrollbar-hide">
-              {availableSeasons.map(season => (
-                <button
-                  key={season}
-                  onClick={() => setSelectedSeason(season)}
-                  className={`px-5 py-2.5 rounded-[20px] font-black uppercase tracking-tight border-[3px] border-[#121212] whitespace-nowrap shadow-[4px_4px_0px_#121212] hover:-translate-y-[2px] hover:-translate-x-[2px] hover:shadow-[6px_6px_0px_#121212] transition-all ${selectedSeason === season ? 'bg-[#ffde00]' : 'bg-white'}`}
-                >
-                  {season}
-                </button>
-              ))}
-            </div>
-          )}
+          <SeasonSelector seasons={availableSeasons} selected={selectedSeason} onSelect={setSelectedSeason} />
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-[25px]">
             {filteredEpisodes.map((video, i) => (
-              <div
-                key={i}
-                onClick={() => playVideo(video)}
-                className="bg-white border-[3px] border-[#121212] rounded-[24px] p-[15px] shadow-[6px_6px_0px_#121212] flex flex-col gap-[15px] cursor-pointer hover:-translate-y-[4px] hover:-translate-x-[4px] hover:shadow-[10px_10px_0px_#121212] transition-all group"
-              >
-                <div className={`w-full aspect-[2/3] ${video.color} border-[3px] border-[#121212] rounded-[16px] relative overflow-hidden flex items-center justify-center`}>
-                  <PosterImage src={video.poster} title={getDisplayTitle(video)} />
-                  <div className="absolute inset-0 bg-black/10 group-hover:bg-black/40 transition-colors flex items-center justify-center">
-                    <Play className="w-12 h-12 opacity-0 group-hover:opacity-100 transition-opacity fill-white text-white scale-50 group-hover:scale-100 duration-300" />
-                  </div>
-                </div>
-                <div className="flex flex-col">
-                  <h4 className="font-black text-[18px] mb-[4px] leading-tight line-clamp-2">{getDisplayTitle(video)}</h4>
-                  <p className="font-bold text-[13px] text-[#121212]/60 line-clamp-1">{getVideoMeta(video, selectedSeries)}</p>
-                  <a
-                    href={getDownloadUrl(video.id)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={(e) => e.stopPropagation()}
-                    className="mt-3 flex items-center justify-center gap-2 px-4 py-2 bg-[#90f1ef] border-[3px] border-[#121212] rounded-[16px] font-black uppercase text-[12px] shadow-[3px_3px_0px_#121212] hover:-translate-y-[1px] hover:-translate-x-[1px] hover:shadow-[4px_4px_0px_#121212] transition-all cursor-pointer"
-                  >
-                    <Download className="w-4 h-4" /> Download
-                  </a>
-                </div>
-              </div>
+              <VideoCard key={i} video={video} series={selectedSeries} onPlay={() => playVideo(video)} />
             ))}
           </div>
           {filteredEpisodes.length === 0 && (
-            <div className="text-center py-20">
-              <Search className="w-16 h-16 mx-auto mb-4 text-[#121212]/30" />
-              <h3 className="text-[24px] font-black uppercase">No episodes found</h3>
-              <p className="text-[#121212]/60 font-bold mt-2">Try a different search term</p>
-            </div>
+            <EmptyState heading="No episodes found" />
           )}
         </main>
       ) : (
@@ -750,7 +582,7 @@ export default function App() {
                 className="w-full h-full absolute top-0 left-0 bg-black outline-none"
                 controls
                 autoPlay
-                src={`https://drive.google.com/uc?export=download&id=${currentVideo.id}`}
+                src={getDownloadUrl(currentVideo.id)}
                 onTimeUpdate={(e) => {
                   localStorage.setItem(`resume_time_${currentVideo.id}`, e.currentTarget.currentTime.toString());
                   if (e.currentTarget.duration && Number.isFinite(e.currentTarget.duration)) {
@@ -772,7 +604,7 @@ export default function App() {
                 onError={(e) => {
                   e.currentTarget.style.display = 'none';
                   const iframe = document.createElement('iframe');
-                  iframe.src = `https://drive.google.com/file/d/${currentVideo.id}/preview`;
+                  iframe.src = getPreviewUrl(currentVideo.id);
                   iframe.className = "w-full h-full absolute top-0 left-0";
                   iframe.allowFullscreen = true;
                   e.currentTarget.parentElement?.appendChild(iframe);
@@ -828,23 +660,16 @@ export default function App() {
                    <h3 className="text-[18px] font-[900] uppercase flex items-center gap-2">
                      <FolderOpen className="w-5 h-5" /> {getDisplayTitle(selectedSeries)}
                    </h3>
-                   {availableSeasons.length > 1 && (
-                     <div className="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
-                       {availableSeasons.map(season => (
-                         <button
-                           key={season}
-                           onClick={() => {
-                              setSelectedSeason(season);
-                              const firstOfSeason = selectedSeries.episodes.find(e => getSeasonFromTitle(e.title) === season);
-                              if (firstOfSeason) playVideo(firstOfSeason, selectedSeries, season);
-                           }}
-                           className={`px-3 py-1.5 rounded-[12px] font-bold uppercase tracking-tight border-[2px] border-[#121212] whitespace-nowrap text-[12px] shadow-[2px_2px_0px_#121212] transition-all ${selectedSeason === season ? 'bg-[#ffde00]' : 'bg-white'}`}
-                         >
-                           {season}
-                         </button>
-                       ))}
-                     </div>
-                   )}
+                   <SeasonSelector
+                     seasons={availableSeasons}
+                     selected={selectedSeason}
+                     onSelect={(season) => {
+                       setSelectedSeason(season);
+                       const firstOfSeason = selectedSeries.episodes.find(e => getSeasonFromTitle(e.title) === season);
+                       if (firstOfSeason) playVideo(firstOfSeason, selectedSeries, season);
+                     }}
+                     compact
+                   />
                 </div>
                 <div className="flex flex-col gap-[10px] max-h-[600px] overflow-y-auto pr-2">
                   {selectedSeries.episodes.filter(e => getSeasonFromTitle(e.title) === selectedSeason).map((video, i) => (
@@ -860,17 +685,7 @@ export default function App() {
                         </h4>
                         <p className="font-bold text-[11px] text-[#121212]/60 ml-6 mt-1 line-clamp-1">{getVideoMeta(video, selectedSeries)}</p>
                       </div>
-                      <a
-                        href={getDownloadUrl(video.id)}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={(e) => e.stopPropagation()}
-                        className="ml-2 w-9 h-9 bg-[#90f1ef] border-[2px] border-[#121212] rounded-[10px] shadow-[2px_2px_0px_#121212] flex items-center justify-center shrink-0 hover:-translate-y-[1px] hover:-translate-x-[1px] transition-all"
-                        aria-label={`Download ${getDisplayTitle(video)}`}
-                        title="Download"
-                      >
-                        <Download className="w-4 h-4" />
-                      </a>
+                      <DownloadLink fileId={video.id} compact />
                     </div>
                   ))}
                 </div>
@@ -894,17 +709,7 @@ export default function App() {
                         </h4>
                         <p className="font-bold text-[11px] text-[#121212]/60 ml-6 mt-1 line-clamp-1">{getVideoMeta(video)}</p>
                       </div>
-                      <a
-                        href={getDownloadUrl(video.id)}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        onClick={(e) => e.stopPropagation()}
-                        className="ml-2 w-9 h-9 bg-[#90f1ef] border-[2px] border-[#121212] rounded-[10px] shadow-[2px_2px_0px_#121212] flex items-center justify-center shrink-0 hover:-translate-y-[1px] hover:-translate-x-[1px] transition-all"
-                        aria-label={`Download ${getDisplayTitle(video)}`}
-                        title="Download"
-                      >
-                        <Download className="w-4 h-4" />
-                      </a>
+                      <DownloadLink fileId={video.id} compact />
                     </div>
                   ))}
                 </div>
