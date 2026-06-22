@@ -28,6 +28,9 @@ let tmdbCache = {};
 try {
   tmdbCache = JSON.parse(fs.readFileSync(TMDB_CACHE_PATH, 'utf-8'));
 } catch (e) {
+  if (e.code !== 'ENOENT') {
+    console.warn(`Warning: Failed to parse TMDB cache at ${TMDB_CACHE_PATH}, starting fresh:`, e.message);
+  }
   tmdbCache = {};
 }
 
@@ -98,7 +101,11 @@ async function fetchTMDBMeta(title, genre) {
       }
     }
   } catch (err) {
-    console.log(`  TMDB error for "${title}": ${err.message}`);
+    if (err.name === 'TimeoutError' || err.name === 'AbortError') {
+      console.warn(`  TMDB timeout for "${title}" (>${TMDB_TIMEOUT_MS}ms)`);
+    } else {
+      console.error(`  TMDB error for "${title}":`, err.message);
+    }
   }
   return null;
 }

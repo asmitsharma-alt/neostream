@@ -2,6 +2,30 @@ import React, { useState, useEffect, useMemo } from 'react';
 import { Play, Video, Share2, Home as HomeIcon, Download, Search, ArrowLeft, FolderOpen, Clock, Star, Sparkles } from 'lucide-react';
 import { FLAT_VIDEOS, ALL_SERIES, VideoEntry, SeriesEntry } from './data/videos';
 
+function safeGetItem(key: string): string | null {
+  try {
+    return localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+function safeSetItem(key: string, value: string): void {
+  try {
+    localStorage.setItem(key, value);
+  } catch (e) {
+    console.warn(`localStorage.setItem failed for "${key}":`, e);
+  }
+}
+
+function safeRemoveItem(key: string): void {
+  try {
+    localStorage.removeItem(key);
+  } catch {
+    // best-effort
+  }
+}
+
 function formatVideoTitle(raw: string): string {
   return raw
     .replace(/\.(mkv|mp4|avi|mov)$/i, '')
@@ -146,7 +170,7 @@ function PosterImage({ src, title }: { src?: string | null; title: string }) {
 export default function App() {
   const [isLoading, setIsLoading] = useState(true);
   const [currentView, setCurrentView] = useState<'home' | 'series' | 'player'>(() => {
-    const savedView = localStorage.getItem('smocOtt_view') || localStorage.getItem('neoStream_view');
+    const savedView = safeGetItem('smocOtt_view') || safeGetItem('neoStream_view');
     if (savedView === 'home' || savedView === 'series' || savedView === 'player') {
       return savedView;
     }
@@ -154,11 +178,15 @@ export default function App() {
   });
 
   const [selectedSeries, setSelectedSeries] = useState<SeriesEntry | null>(() => {
-    const saved = localStorage.getItem('smocOtt_series') || localStorage.getItem('neoStream_series');
+    const saved = safeGetItem('smocOtt_series') || safeGetItem('neoStream_series');
     if (saved) {
       try {
         return JSON.parse(saved);
-      } catch (e) { /* ignore */ }
+      } catch (e) {
+        console.warn('Corrupt selectedSeries in localStorage, resetting:', e);
+        safeRemoveItem('smocOtt_series');
+        safeRemoveItem('neoStream_series');
+      }
     }
     return null;
   });
@@ -169,12 +197,14 @@ export default function App() {
   const [resumeVersion, setResumeVersion] = useState(0);
 
   const [currentVideo, setCurrentVideo] = useState(() => {
-    const savedVideo = localStorage.getItem('smocOtt_video') || localStorage.getItem('neoStream_video');
+    const savedVideo = safeGetItem('smocOtt_video') || safeGetItem('neoStream_video');
     if (savedVideo) {
       try {
         return JSON.parse(savedVideo);
       } catch (e) {
-        console.error("Failed to parse saved video", e);
+        console.warn('Corrupt currentVideo in localStorage, resetting:', e);
+        safeRemoveItem('smocOtt_video');
+        safeRemoveItem('neoStream_video');
       }
     }
     return {
@@ -189,16 +219,16 @@ export default function App() {
   });
 
   useEffect(() => {
-    localStorage.setItem('smocOtt_view', currentView);
+    safeSetItem('smocOtt_view', currentView);
   }, [currentView]);
 
   useEffect(() => {
-    localStorage.setItem('smocOtt_video', JSON.stringify(currentVideo));
+    safeSetItem('smocOtt_video', JSON.stringify(currentVideo));
   }, [currentVideo]);
 
   useEffect(() => {
     if (selectedSeries) {
-      localStorage.setItem('smocOtt_series', JSON.stringify(selectedSeries));
+      safeSetItem('smocOtt_series', JSON.stringify(selectedSeries));
     }
   }, [selectedSeries]);
 
@@ -334,8 +364,8 @@ export default function App() {
     void resumeVersion;
     return allPlayableVideos
       .map(video => {
-        const seconds = parseFloat(localStorage.getItem(`resume_time_${video.id}`) || '0');
-        const duration = parseFloat(localStorage.getItem(`duration_${video.id}`) || '0');
+        const seconds = parseFloat(safeGetItem(`resume_time_${video.id}`) || '0');
+        const duration = parseFloat(safeGetItem(`duration_${video.id}`) || '0');
         const progress = duration > 0 ? Math.min(seconds / duration, 1) : 0;
         return { video, seconds, progress };
       })
@@ -466,7 +496,7 @@ export default function App() {
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-6 gap-[18px]">
           {videos.map((video, i) => {
-            const progress = parseFloat(localStorage.getItem(`resume_time_${video.id}`) || '0') / Math.max(parseFloat(localStorage.getItem(`duration_${video.id}`) || '0'), 1);
+            const progress = parseFloat(safeGetItem(`resume_time_${video.id}`) || '0') / Math.max(parseFloat(safeGetItem(`duration_${video.id}`) || '0'), 1);
             return (
               <div
                 key={`${video.id}-${i}`}
@@ -752,9 +782,9 @@ export default function App() {
                 autoPlay
                 src={`https://drive.google.com/uc?export=download&id=${currentVideo.id}`}
                 onTimeUpdate={(e) => {
-                  localStorage.setItem(`resume_time_${currentVideo.id}`, e.currentTarget.currentTime.toString());
+                  safeSetItem(`resume_time_${currentVideo.id}`, e.currentTarget.currentTime.toString());
                   if (e.currentTarget.duration && Number.isFinite(e.currentTarget.duration)) {
-                    localStorage.setItem(`duration_${currentVideo.id}`, e.currentTarget.duration.toString());
+                    safeSetItem(`duration_${currentVideo.id}`, e.currentTarget.duration.toString());
                   }
                   if (Math.floor(e.currentTarget.currentTime) % 15 === 0) {
                     setResumeVersion(v => v + 1);
@@ -762,20 +792,29 @@ export default function App() {
                 }}
                 onLoadedMetadata={(e) => {
                   if (e.currentTarget.duration && Number.isFinite(e.currentTarget.duration)) {
-                    localStorage.setItem(`duration_${currentVideo.id}`, e.currentTarget.duration.toString());
+                    safeSetItem(`duration_${currentVideo.id}`, e.currentTarget.duration.toString());
                   }
-                  const savedTime = localStorage.getItem(`resume_time_${currentVideo.id}`);
+                  const savedTime = safeGetItem(`resume_time_${currentVideo.id}`);
                   if (savedTime && parseFloat(savedTime) > 0) {
                     e.currentTarget.currentTime = parseFloat(savedTime);
                   }
                 }}
                 onError={(e) => {
+                  console.warn(`Direct video playback failed for ${currentVideo.id}, falling back to iframe embed.`);
                   e.currentTarget.style.display = 'none';
+                  const parent = e.currentTarget.parentElement;
+                  if (!parent) {
+                    console.error('Video player parent element not found, cannot mount iframe fallback.');
+                    return;
+                  }
                   const iframe = document.createElement('iframe');
                   iframe.src = `https://drive.google.com/file/d/${currentVideo.id}/preview`;
                   iframe.className = "w-full h-full absolute top-0 left-0";
                   iframe.allowFullscreen = true;
-                  e.currentTarget.parentElement?.appendChild(iframe);
+                  iframe.onerror = () => {
+                    console.error(`Iframe fallback also failed for ${currentVideo.id}.`);
+                  };
+                  parent.appendChild(iframe);
                 }}
               />
             </div>
@@ -805,10 +844,17 @@ export default function App() {
                         navigator.share({
                           title: currentVideo.title,
                           url: window.location.href,
-                        }).catch(console.error);
+                        }).catch((err: unknown) => {
+                          if (err instanceof DOMException && err.name === 'AbortError') return;
+                          console.warn('Share failed, falling back to clipboard:', err);
+                          navigator.clipboard.writeText(window.location.href)
+                            .then(() => alert('Link copied to clipboard!'))
+                            .catch(() => alert('Could not share or copy link.'));
+                        });
                       } else {
-                        navigator.clipboard.writeText(window.location.href);
-                        alert('Link copied to clipboard!');
+                        navigator.clipboard.writeText(window.location.href)
+                          .then(() => alert('Link copied to clipboard!'))
+                          .catch(() => alert('Could not copy link to clipboard.'));
                       }
                     }}
                     className="flex items-center justify-center gap-2 px-5 py-2.5 bg-white border-[3px] border-[#121212] rounded-[20px] font-bold shadow-[4px_4px_0px_#121212] hover:-translate-y-[2px] hover:-translate-x-[2px] hover:shadow-[6px_6px_0px_#121212] transition-all cursor-pointer"

@@ -21,8 +21,11 @@ async function run() {
       const match = text.match(/<title>(.*?)<\/title>/);
       console.log(`${id} | ${match ? match[1].replace(' - Google Drive', '') : 'Unknown'}`);
     } catch (e) {
-      console.log(`${id} | Error`);
+      console.error(`${id} | Error: ${e.message}`);
     }
   }
 }
-run();
+run().catch((err) => {
+  console.error('Fatal error in fetch script:', err);
+  process.exit(1);
+});

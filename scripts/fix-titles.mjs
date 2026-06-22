@@ -130,4 +130,7 @@ async function main() {
   console.log("✅ Successfully updated videos.ts!");
 }
 
-main().catch(console.error);
+main().catch((err) => {
+  console.error('Fatal error in fix-titles:', err);
+  process.exit(1);
+});
