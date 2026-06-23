@@ -1300,7 +1300,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Bengal Files",
     "overview": "A criminal investigator uncovers a web of corruption during a missing person investigation, while a figure connected to the case reflects on the communal violence which broke out ahead of India's partition.",
     "releaseDate": "2025-09-05",
-    "rating": 5.7,
+    "rating": 5.9,
     "genre": "Movies"
   },
   {
@@ -1314,7 +1314,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Bengal Files",
     "overview": "A criminal investigator uncovers a web of corruption during a missing person investigation, while a figure connected to the case reflects on the communal violence which broke out ahead of India's partition.",
     "releaseDate": "2025-09-05",
-    "rating": 5.7,
+    "rating": 5.9,
     "genre": "Movies"
   },
   {
@@ -3092,7 +3092,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Homebound",
     "overview": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
     "releaseDate": "2025-09-26",
-    "rating": 7.7,
+    "rating": 7.6,
     "genre": "Movies"
   },
   {
@@ -3106,7 +3106,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Homebound",
     "overview": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
     "releaseDate": "2025-09-26",
-    "rating": 7.7,
+    "rating": 7.6,
     "genre": "Movies"
   },
   {
@@ -3120,7 +3120,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Homebound",
     "overview": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
     "releaseDate": "2025-09-26",
-    "rating": 7.7,
+    "rating": 7.6,
     "genre": "Movies"
   },
   {
@@ -3134,7 +3134,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Homebound",
     "overview": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
     "releaseDate": "2025-09-26",
-    "rating": 7.7,
+    "rating": 7.6,
     "genre": "Movies"
   },
   {
@@ -6934,7 +6934,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/ncvfuh7OZG46Ohiw73RQfKVNecO.jpg",
     "overview": "A criminal investigator uncovers a web of corruption during a missing person investigation, while a figure connected to the case reflects on the communal violence which broke out ahead of India's partition.",
     "releaseDate": "2025-09-05",
-    "rating": 5.7,
+    "rating": 5.9,
     "episodes": [
       {
         "id": "119qdq-gK_pBwARkwAYjZ0dh2fzwv6bUI",
@@ -7663,7 +7663,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/1DBF16ooV12ZjBgy0pNPwyxOOid.jpg",
     "overview": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
     "releaseDate": "2025-09-26",
-    "rating": 7.7,
+    "rating": 7.6,
     "episodes": [
       {
         "id": "1X88g9Ga4yag-IVKEAE9QwTWRIayhUQCI",
