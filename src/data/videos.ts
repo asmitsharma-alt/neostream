@@ -1566,7 +1566,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sarvam Maya",
     "overview": "A man who loses his belief in God meets the spirit of a young woman unable to remember what happened to her.",
     "releaseDate": "2025-12-25",
-    "rating": 7.7,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -1580,7 +1580,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sarvam Maya",
     "overview": "A man who loses his belief in God meets the spirit of a young woman unable to remember what happened to her.",
     "releaseDate": "2025-12-25",
-    "rating": 7.7,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -7034,7 +7034,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/6Zn4PaLwLHFJ2bw7s6B10fHiuAD.jpg",
     "overview": "A man who loses his belief in God meets the spirit of a young woman unable to remember what happened to her.",
     "releaseDate": "2025-12-25",
-    "rating": 7.7,
+    "rating": 7.8,
     "episodes": [
       {
         "id": "1IFqEPOkbkq71uHyYOo1TFc5-v1eMyATJ",
