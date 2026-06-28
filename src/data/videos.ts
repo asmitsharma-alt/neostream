@@ -3190,7 +3190,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Good Luck, Have Fun, Don't Die",
     "overview": "A 'Man from the Future' arrives at an LA diner where he must recruit the precise combination of disgruntled patrons to join him on a one-night quest to save the world from the terminal threat of a rogue artificial intelligence.",
     "releaseDate": "2026-02-13",
-    "rating": 7.1,
+    "rating": 7,
     "genre": "Movies"
   },
   {
@@ -3204,7 +3204,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Good Luck, Have Fun, Don't Die",
     "overview": "A 'Man from the Future' arrives at an LA diner where he must recruit the precise combination of disgruntled patrons to join him on a one-night quest to save the world from the terminal threat of a rogue artificial intelligence.",
     "releaseDate": "2026-02-13",
-    "rating": 7.1,
+    "rating": 7,
     "genre": "Movies"
   },
   {
@@ -3218,7 +3218,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Good Luck, Have Fun, Don't Die",
     "overview": "A 'Man from the Future' arrives at an LA diner where he must recruit the precise combination of disgruntled patrons to join him on a one-night quest to save the world from the terminal threat of a rogue artificial intelligence.",
     "releaseDate": "2026-02-13",
-    "rating": 7.1,
+    "rating": 7,
     "genre": "Movies"
   },
   {
@@ -3232,7 +3232,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Good Luck, Have Fun, Don't Die",
     "overview": "A 'Man from the Future' arrives at an LA diner where he must recruit the precise combination of disgruntled patrons to join him on a one-night quest to save the world from the terminal threat of a rogue artificial intelligence.",
     "releaseDate": "2026-02-13",
-    "rating": 7.1,
+    "rating": 7,
     "genre": "Movies"
   },
   {
@@ -7763,7 +7763,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
     "overview": "A 'Man from the Future' arrives at an LA diner where he must recruit the precise combination of disgruntled patrons to join him on a one-night quest to save the world from the terminal threat of a rogue artificial intelligence.",
     "releaseDate": "2026-02-13",
-    "rating": 7.1,
+    "rating": 7,
     "episodes": [
       {
         "id": "17uJ4s9YYAl-qhFR8Vudmdfxm8wc_JR8g",
