@@ -54,7 +54,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "House of the Dragon",
     "overview": "The Targaryen dynasty is at the absolute apex of its power, with more than 15 dragons under their yoke. Most empires crumble from such heights. In the case of the Targaryens, their slow fall begins when King Viserys breaks with a century of tradition by naming his daughter Rhaenyra heir to the Iron Throne. But when Viserys later fathers a son, the court is shocked when Rhaenyra retains her status as his heir, and seeds of division sow friction across the realm.",
     "releaseDate": "2022-08-21",
-    "rating": 8.3,
+    "rating": 8.4,
     "genre": "TV Series"
   },
   {
@@ -194,7 +194,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -208,7 +208,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -222,7 +222,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -236,7 +236,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -250,7 +250,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -264,7 +264,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -278,7 +278,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -292,7 +292,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -306,7 +306,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -320,7 +320,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -334,7 +334,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -348,7 +348,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -362,7 +362,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -376,7 +376,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -390,7 +390,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -404,7 +404,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -418,7 +418,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -432,7 +432,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -446,7 +446,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -460,7 +460,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -474,7 +474,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -488,7 +488,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -502,7 +502,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Star Wars: The Clone Wars",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -4780,7 +4780,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/h37hqVLmCW00ImewLAHT1DadOky.jpg",
     "overview": "The Targaryen dynasty is at the absolute apex of its power, with more than 15 dragons under their yoke. Most empires crumble from such heights. In the case of the Targaryens, their slow fall begins when King Viserys breaks with a century of tradition by naming his daughter Rhaenyra heir to the Iron Throne. But when Viserys later fathers a son, the court is shocked when Rhaenyra retains her status as his heir, and seeds of division sow friction across the realm.",
     "releaseDate": "2022-08-21",
-    "rating": 8.3,
+    "rating": 8.4,
     "episodes": [
       {
         "id": "1jrVLIyL675iza7SX0QzIViiBWeyx3M8S",
@@ -6382,7 +6382,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "overview": "As the Clone Wars sweep through the galaxy, Anakin Skywalker and his new Padawan learner Ahsoka Tano plunge into a dangerous mission to rescue the kidnapped son of crime lord Jabba the Hutt.",
     "releaseDate": "2008-08-05",
-    "rating": 6.2,
+    "rating": 6.1,
     "episodes": [
       {
         "id": "1DQy8bbVGVcH98zHt3eCmzxRuU4GjP4rM",
