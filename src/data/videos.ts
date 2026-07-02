@@ -4268,7 +4268,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
     "overview": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
     "releaseDate": "2025-09-19",
-    "rating": 8.4,
+    "rating": 8.5,
     "genre": "Anime"
   },
   {
@@ -4282,7 +4282,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
     "overview": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
     "releaseDate": "2025-09-19",
-    "rating": 8.4,
+    "rating": 8.5,
     "genre": "Anime"
   },
   {
@@ -4819,7 +4819,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/uisqfUnVHQrib6X7t5yGtIhGVgt.jpg",
     "overview": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
     "releaseDate": "2025-09-19",
-    "rating": 8.4,
+    "rating": 8.5,
     "episodes": [
       {
         "id": "1XlTIlKyde6o7AOsXzGx0L4dXhUPw0Ego",
