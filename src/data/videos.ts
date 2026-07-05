@@ -54,7 +54,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Mollywood Times",
     "overview": "Vineeth Madhavan tries hard to become Malayalam cinema's greatest horror filmmaker, but will the toxic industry affect his dream?",
     "releaseDate": "2026-06-05",
-    "rating": 6,
+    "rating": 5.2,
     "genre": "Movies"
   },
   {
@@ -6489,7 +6489,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wQwbainQ5CtPWbnwXX144rMIS4E.jpg",
     "overview": "Vineeth Madhavan tries hard to become Malayalam cinema's greatest horror filmmaker, but will the toxic industry affect his dream?",
     "releaseDate": "2026-06-05",
-    "rating": 6,
+    "rating": 5.2,
     "episodes": [
       {
         "id": "18OtGXIM5xbFzf-uCmQTcdCp3t5E4oArT",
