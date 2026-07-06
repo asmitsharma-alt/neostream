@@ -54,7 +54,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Satluj",
     "overview": "Triggered by the search for his missing aunt, Punjab human rights activist Jaswant Singh launches a dangerous investigation in his attempts at uncovering the conspiracy behind thousands of disappearances and extrajudicial killings.",
     "releaseDate": "2026-07-03",
-    "rating": null,
+    "rating": 10,
     "genre": "Movies"
   },
   {
@@ -6502,7 +6502,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/pzLzvBBmEa3rSvaF0i3DBMPOF7u.jpg",
     "overview": "Triggered by the search for his missing aunt, Punjab human rights activist Jaswant Singh launches a dangerous investigation in his attempts at uncovering the conspiracy behind thousands of disappearances and extrajudicial killings.",
     "releaseDate": "2026-07-03",
-    "rating": null,
+    "rating": 10,
     "episodes": [
       {
         "id": "1v_IJT-ukQG2Chq8aTJqxVpNIy6tf8530",
