@@ -35,8 +35,8 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Furious.2026.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.265-4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1uFamWLXIhH6H7LOTFmjHQ0Bhks1KErwL/view?usp=drivesdk",
     "color": "bg-[#90f1ef]",
-    "poster": "https://image.tmdb.org/t/p/w500/lwmXob14Bslv1YcVT1VYt3zBfs9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/zP19YO60jwEsfKd5Qf1UvA5uJu8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/tN0iXjm7qbHnGG4WGrNOGqmTMDt.jpg",
     "displayTitle": "The Furious",
     "overview": "After Wang Wei's daughter is kidnapped by a criminal network and he receives no help from the corrupt police, Wei sets out to find her himself. His only ally is Navin, a relentless journalist whose wife has mysteriously disappeared. Fueled by a furious vengeance, the unlikely duo ruthlessly battle the kidnappers in this explosive martial arts showdown.",
     "releaseDate": "2026-06-10",
@@ -68,7 +68,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Satluj",
     "overview": "Triggered by the search for his missing aunt, human rights activist Jaswant Singh Khalra takes on a broken system in a courageous fight to uncover the conspiracy behind thousands of disappearances and extrajudicial killings during the nadir of Punjab’s period of insurgency.",
     "releaseDate": "2026-07-03",
-    "rating": 8.8,
+    "rating": 8.4,
     "genre": "Movies"
   },
   {
@@ -6512,8 +6512,8 @@ export const ALL_SERIES: SeriesEntry[] = [
     "displayTitle": "The Furious",
     "color": "bg-[#90f1ef]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/lwmXob14Bslv1YcVT1VYt3zBfs9.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/zP19YO60jwEsfKd5Qf1UvA5uJu8.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/tN0iXjm7qbHnGG4WGrNOGqmTMDt.jpg",
     "overview": "After Wang Wei's daughter is kidnapped by a criminal network and he receives no help from the corrupt police, Wei sets out to find her himself. His only ally is Navin, a relentless journalist whose wife has mysteriously disappeared. Fueled by a furious vengeance, the unlikely duo ruthlessly battle the kidnappers in this explosive martial arts showdown.",
     "releaseDate": "2026-06-10",
     "rating": 7.7,
@@ -6539,7 +6539,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/h7VptulPVCJUIvWCE2HzXdHljkj.jpg",
     "overview": "Triggered by the search for his missing aunt, human rights activist Jaswant Singh Khalra takes on a broken system in a courageous fight to uncover the conspiracy behind thousands of disappearances and extrajudicial killings during the nadir of Punjab’s period of insurgency.",
     "releaseDate": "2026-07-03",
-    "rating": 8.8,
+    "rating": 8.4,
     "episodes": [
       {
         "id": "1v_IJT-ukQG2Chq8aTJqxVpNIy6tf8530",
