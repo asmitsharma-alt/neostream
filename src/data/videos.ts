@@ -40,7 +40,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Furious",
     "overview": "After Wang Wei's daughter is kidnapped by a criminal network and he receives no help from the corrupt police, Wei sets out to find her himself. His only ally is Navin, a relentless journalist whose wife has mysteriously disappeared. Fueled by a furious vengeance, the unlikely duo ruthlessly battle the kidnappers in this explosive martial arts showdown.",
     "releaseDate": "2026-06-10",
-    "rating": 7.6,
+    "rating": 7.7,
     "genre": "Movies"
   },
   {
@@ -6516,7 +6516,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/tN0iXjm7qbHnGG4WGrNOGqmTMDt.jpg",
     "overview": "After Wang Wei's daughter is kidnapped by a criminal network and he receives no help from the corrupt police, Wei sets out to find her himself. His only ally is Navin, a relentless journalist whose wife has mysteriously disappeared. Fueled by a furious vengeance, the unlikely duo ruthlessly battle the kidnappers in this explosive martial arts showdown.",
     "releaseDate": "2026-06-10",
-    "rating": 7.6,
+    "rating": 7.7,
     "episodes": [
       {
         "id": "1uFamWLXIhH6H7LOTFmjHQ0Bhks1KErwL",
