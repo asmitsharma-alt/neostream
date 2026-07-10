@@ -2392,7 +2392,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Monarch: Legacy of Monsters",
     "overview": "After surviving Godzilla's attack on San Francisco, Cate is shaken yet again by a shocking secret. Amid monstrous threats, she embarks on a globetrotting adventure to learn the truth about her family—and the mysterious organization known as Monarch.",
     "releaseDate": "2023-11-16",
-    "rating": 7.8,
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -2406,7 +2406,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Monarch: Legacy of Monsters",
     "overview": "After surviving Godzilla's attack on San Francisco, Cate is shaken yet again by a shocking secret. Amid monstrous threats, she embarks on a globetrotting adventure to learn the truth about her family—and the mysterious organization known as Monarch.",
     "releaseDate": "2023-11-16",
-    "rating": 7.8,
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -2420,7 +2420,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Monarch: Legacy of Monsters",
     "overview": "After surviving Godzilla's attack on San Francisco, Cate is shaken yet again by a shocking secret. Amid monstrous threats, she embarks on a globetrotting adventure to learn the truth about her family—and the mysterious organization known as Monarch.",
     "releaseDate": "2023-11-16",
-    "rating": 7.8,
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -2434,7 +2434,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Monarch: Legacy of Monsters",
     "overview": "After surviving Godzilla's attack on San Francisco, Cate is shaken yet again by a shocking secret. Amid monstrous threats, she embarks on a globetrotting adventure to learn the truth about her family—and the mysterious organization known as Monarch.",
     "releaseDate": "2023-11-16",
-    "rating": 7.8,
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -5977,7 +5977,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/n5FGEUmId87nZAdFiOFmCKXynmT.jpg",
     "overview": "After surviving Godzilla's attack on San Francisco, Cate is shaken yet again by a shocking secret. Amid monstrous threats, she embarks on a globetrotting adventure to learn the truth about her family—and the mysterious organization known as Monarch.",
     "releaseDate": "2023-11-16",
-    "rating": 7.8,
+    "rating": 7.7,
     "episodes": [
       {
         "id": "1c88L9fuEZnFWS_ZTYXioT_8VbUrKy55x",
