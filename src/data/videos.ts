@@ -40,7 +40,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Furious",
     "overview": "After a criminal network kidnaps Wang Wei's daughter and the corrupt police refuse to assist him, Wei sets out on his own to locate her. Navin, a tenacious journalist whose wife has mysteriously vanished, is his only ally. In this explosive martial arts showdown, the unlikely duo fights the kidnappers ruthlessly driven by a furious vengeance.",
     "releaseDate": "2025-09-07",
-    "rating": 7.5,
+    "rating": 7.6,
     "genre": "Movies"
   },
   {
@@ -2504,7 +2504,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Mahavatar Narsimha",
     "overview": "Tyrannical demon Hiranyakashyap challenges Vishnu, proclaiming himself a god. However, his son Prahlad remains devoted to Vishnu, who appears as Narsimha to defeat the demon.",
     "releaseDate": "2025-07-25",
-    "rating": 7.6,
+    "rating": 7.5,
     "genre": "Movies"
   },
   {
@@ -2518,7 +2518,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Mahavatar Narsimha",
     "overview": "Tyrannical demon Hiranyakashyap challenges Vishnu, proclaiming himself a god. However, his son Prahlad remains devoted to Vishnu, who appears as Narsimha to defeat the demon.",
     "releaseDate": "2025-07-25",
-    "rating": 7.6,
+    "rating": 7.5,
     "genre": "Movies"
   },
   {
@@ -6516,7 +6516,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
     "overview": "After a criminal network kidnaps Wang Wei's daughter and the corrupt police refuse to assist him, Wei sets out on his own to locate her. Navin, a tenacious journalist whose wife has mysteriously vanished, is his only ally. In this explosive martial arts showdown, the unlikely duo fights the kidnappers ruthlessly driven by a furious vengeance.",
     "releaseDate": "2025-09-07",
-    "rating": 7.5,
+    "rating": 7.6,
     "episodes": [
       {
         "id": "1uFamWLXIhH6H7LOTFmjHQ0Bhks1KErwL",
@@ -7627,7 +7627,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/xFjk2l1SGgvrMYlFIHGiP7BfvEY.jpg",
     "overview": "Tyrannical demon Hiranyakashyap challenges Vishnu, proclaiming himself a god. However, his son Prahlad remains devoted to Vishnu, who appears as Narsimha to defeat the demon.",
     "releaseDate": "2025-07-25",
-    "rating": 7.6,
+    "rating": 7.5,
     "episodes": [
       {
         "id": "1psVmh5268suINxdJ66hzcYqTdpRGr-lz",
