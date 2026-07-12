@@ -68,7 +68,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Satluj",
     "overview": "Triggered by the search for his missing aunt, human rights activist Jaswant Singh Khalra takes on a broken system in a courageous fight to uncover the conspiracy behind thousands of disappearances and extrajudicial killings during the nadir of Punjab’s period of insurgency.",
     "releaseDate": "2026-07-03",
-    "rating": 8.4,
+    "rating": 8,
     "genre": "Movies"
   },
   {
@@ -2448,7 +2448,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Maranamass",
     "overview": "An unlikely group of people become trapped on a bus with a man they do not realise is the serial killer terrorising their community.",
     "releaseDate": "2025-04-10",
-    "rating": 5.7,
+    "rating": 5.8,
     "genre": "Movies"
   },
   {
@@ -2462,7 +2462,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Maranamass",
     "overview": "An unlikely group of people become trapped on a bus with a man they do not realise is the serial killer terrorising their community.",
     "releaseDate": "2025-04-10",
-    "rating": 5.7,
+    "rating": 5.8,
     "genre": "Movies"
   },
   {
@@ -6539,7 +6539,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/h7VptulPVCJUIvWCE2HzXdHljkj.jpg",
     "overview": "Triggered by the search for his missing aunt, human rights activist Jaswant Singh Khalra takes on a broken system in a courageous fight to uncover the conspiracy behind thousands of disappearances and extrajudicial killings during the nadir of Punjab’s period of insurgency.",
     "releaseDate": "2026-07-03",
-    "rating": 8.4,
+    "rating": 8,
     "episodes": [
       {
         "id": "1v_IJT-ukQG2Chq8aTJqxVpNIy6tf8530",
@@ -7565,7 +7565,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/hzUZ7MQjLhI3ucx33gPSgV9mMW1.jpg",
     "overview": "An unlikely group of people become trapped on a bus with a man they do not realise is the serial killer terrorising their community.",
     "releaseDate": "2025-04-10",
-    "rating": 5.7,
+    "rating": 5.8,
     "episodes": [
       {
         "id": "1aiBSMpHGcrL2z0JXDgARQO1P2puIiHli",
