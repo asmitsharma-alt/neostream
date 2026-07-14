@@ -2783,7 +2783,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
-    "releaseDate": "2026-07-24",
+    "releaseDate": "2026-07-23",
     "rating": null,
     "genre": "Movies"
   },
@@ -2797,7 +2797,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
-    "releaseDate": "2026-07-24",
+    "releaseDate": "2026-07-23",
     "rating": null,
     "genre": "Movies"
   },
@@ -2811,7 +2811,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
-    "releaseDate": "2026-07-24",
+    "releaseDate": "2026-07-23",
     "rating": null,
     "genre": "Movies"
   },
@@ -2825,7 +2825,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
-    "releaseDate": "2026-07-24",
+    "releaseDate": "2026-07-23",
     "rating": null,
     "genre": "Movies"
   },
@@ -7950,7 +7950,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "poster": "https://image.tmdb.org/t/p/w500/jt8pfSIdi47YpFMMWVRr8w5u2S0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
-    "releaseDate": "2026-07-24",
+    "releaseDate": "2026-07-23",
     "rating": null,
     "episodes": [
       {
