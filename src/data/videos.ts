@@ -194,7 +194,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Obsession",
     "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
     "releaseDate": "2026-05-13",
-    "rating": 8.3,
+    "rating": 8.2,
     "genre": "Movies"
   },
   {
@@ -6645,7 +6645,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/r013C8Me2bZ0pUi0OWJRh0h7MzT.jpg",
     "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
     "releaseDate": "2026-05-13",
-    "rating": 8.3,
+    "rating": 8.2,
     "episodes": [
       {
         "id": "1ksZC4BjmgWjrJFKHDyh_kOU9MmydJPjk",
