@@ -82,7 +82,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Satluj",
     "overview": "Triggered by the search for his missing aunt, human rights activist Jaswant Singh Khalra takes on a broken system in a courageous fight to uncover the conspiracy behind thousands of disappearances and extrajudicial killings during the nadir of Punjab’s period of insurgency.",
     "releaseDate": "2026-07-03",
-    "rating": 8,
+    "rating": 7.2,
     "genre": "Movies"
   },
   {
@@ -4348,7 +4348,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/drive/folders/1XlTIlKyde6o7AOsXzGx0L4dXhUPw0Ego",
     "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/xdzLBZjCVSEsic7m7nJc4jNJZVW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uisqfUnVHQrib6X7t5yGtIhGVgt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qX5zlO7tskYFs7sSuFgALW5pFy5.jpg",
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
     "overview": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
     "releaseDate": "2025-09-19",
@@ -4362,7 +4362,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1POyqg7ItuaVVi1eDiA0udIJmd7itEbhJ/view?usp=drivesdk",
     "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/xdzLBZjCVSEsic7m7nJc4jNJZVW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uisqfUnVHQrib6X7t5yGtIhGVgt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qX5zlO7tskYFs7sSuFgALW5pFy5.jpg",
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
     "overview": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
     "releaseDate": "2025-09-19",
@@ -4900,7 +4900,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#ffde00]",
     "genre": "Anime",
     "poster": "https://image.tmdb.org/t/p/w500/xdzLBZjCVSEsic7m7nJc4jNJZVW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uisqfUnVHQrib6X7t5yGtIhGVgt.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qX5zlO7tskYFs7sSuFgALW5pFy5.jpg",
     "overview": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
     "releaseDate": "2025-09-19",
     "rating": 8.5,
@@ -6576,7 +6576,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/h7VptulPVCJUIvWCE2HzXdHljkj.jpg",
     "overview": "Triggered by the search for his missing aunt, human rights activist Jaswant Singh Khalra takes on a broken system in a courageous fight to uncover the conspiracy behind thousands of disappearances and extrajudicial killings during the nadir of Punjab’s period of insurgency.",
     "releaseDate": "2026-07-03",
-    "rating": 8,
+    "rating": 7.2,
     "episodes": [
       {
         "id": "1v_IJT-ukQG2Chq8aTJqxVpNIy6tf8530",
