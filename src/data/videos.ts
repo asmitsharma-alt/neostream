@@ -124,7 +124,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "X-Men '97",
     "overview": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
     "releaseDate": "2024-03-20",
-    "rating": 8.6,
+    "rating": 8.7,
     "genre": "TV Series"
   },
   {
@@ -138,7 +138,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "X-Men '97",
     "overview": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
     "releaseDate": "2024-03-20",
-    "rating": 8.6,
+    "rating": 8.7,
     "genre": "TV Series"
   },
   {
@@ -152,7 +152,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "X-Men '97",
     "overview": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
     "releaseDate": "2024-03-20",
-    "rating": 8.6,
+    "rating": 8.7,
     "genre": "TV Series"
   },
   {
@@ -166,7 +166,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "X-Men '97",
     "overview": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
     "releaseDate": "2024-03-20",
-    "rating": 8.6,
+    "rating": 8.7,
     "genre": "TV Series"
   },
   {
@@ -180,7 +180,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "X-Men '97",
     "overview": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
     "releaseDate": "2024-03-20",
-    "rating": 8.6,
+    "rating": 8.7,
     "genre": "TV Series"
   },
   {
@@ -264,7 +264,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Iron Lung",
     "overview": "In a post-apocalyptic future where an event known as \"The Quiet Rapture\" caused all known stars and habitable planets in the universe to disappear, a convict is sent to search an ocean of blood discovered on a desolate moon, using a small submarine nicknamed the \"Iron Lung\".",
     "releaseDate": "2026-01-30",
-    "rating": 7,
+    "rating": 6.9,
     "genre": "Movies"
   },
   {
@@ -1267,12 +1267,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Family.Man.S03E07.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1z9ZqXq5YVIv6h9w1ZHK_m9jhfXBJVP23",
     "color": "bg-[#90f1ef]",
-    "poster": "https://image.tmdb.org/t/p/w500/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/sAzOPtLtqeveLDncierhahMIIpK.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
-    "overview": "A widowed fire chief tries to raise his four children with help from his father-in-law.",
-    "releaseDate": "1990-09-11",
-    "rating": 7.5,
+    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+    "releaseDate": "2019-09-20",
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -1281,12 +1281,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Family.Man.S03E07.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1W_ds-yO-QTo_6ut4ZJkiDNXlO6hzcv5q/view?usp=drivesdk",
     "color": "bg-[#ff70a6]",
-    "poster": "https://image.tmdb.org/t/p/w500/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/sAzOPtLtqeveLDncierhahMIIpK.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
-    "overview": "A widowed fire chief tries to raise his four children with help from his father-in-law.",
-    "releaseDate": "1990-09-11",
-    "rating": 7.5,
+    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+    "releaseDate": "2019-09-20",
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -1295,12 +1295,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Family.Man.S03E06.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/12xppUmo9wLRCw5PSLkw0VM4jO3jOQX-k",
     "color": "bg-[#ffde00]",
-    "poster": "https://image.tmdb.org/t/p/w500/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/sAzOPtLtqeveLDncierhahMIIpK.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
-    "overview": "A widowed fire chief tries to raise his four children with help from his father-in-law.",
-    "releaseDate": "1990-09-11",
-    "rating": 7.5,
+    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+    "releaseDate": "2019-09-20",
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -1309,12 +1309,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Family.Man.S03E06.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1a_TAwTqoB4VJwWZnnsJ4uIP7oYj0awaZ/view?usp=drivesdk",
     "color": "bg-[#cdb4db]",
-    "poster": "https://image.tmdb.org/t/p/w500/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/sAzOPtLtqeveLDncierhahMIIpK.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
-    "overview": "A widowed fire chief tries to raise his four children with help from his father-in-law.",
-    "releaseDate": "1990-09-11",
-    "rating": 7.5,
+    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+    "releaseDate": "2019-09-20",
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -1323,12 +1323,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Family.Man.S03E05.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1dylII5JzafZmnOQVsEqsPOZCqoqL7TXk",
     "color": "bg-[#a2d2ff]",
-    "poster": "https://image.tmdb.org/t/p/w500/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/sAzOPtLtqeveLDncierhahMIIpK.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
-    "overview": "A widowed fire chief tries to raise his four children with help from his father-in-law.",
-    "releaseDate": "1990-09-11",
-    "rating": 7.5,
+    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+    "releaseDate": "2019-09-20",
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -1337,12 +1337,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Family.Man.S03E05.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1NeIrjZRT7G-rcLjvcTao1wOkx5msA5rJ/view?usp=drivesdk",
     "color": "bg-[#bde0fe]",
-    "poster": "https://image.tmdb.org/t/p/w500/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/sAzOPtLtqeveLDncierhahMIIpK.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
-    "overview": "A widowed fire chief tries to raise his four children with help from his father-in-law.",
-    "releaseDate": "1990-09-11",
-    "rating": 7.5,
+    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+    "releaseDate": "2019-09-20",
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -1351,12 +1351,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Family.Man.S03E04.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1YA-WXaRei4R86_f3AX1I8ormyaPwckG1",
     "color": "bg-[#ffafcc]",
-    "poster": "https://image.tmdb.org/t/p/w500/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/sAzOPtLtqeveLDncierhahMIIpK.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
-    "overview": "A widowed fire chief tries to raise his four children with help from his father-in-law.",
-    "releaseDate": "1990-09-11",
-    "rating": 7.5,
+    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+    "releaseDate": "2019-09-20",
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -1365,12 +1365,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Family.Man.S03E04.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1FVziXks8mfWfXvhhhervHLpuSIVE_G3O/view?usp=drivesdk",
     "color": "bg-[#ffc8dd]",
-    "poster": "https://image.tmdb.org/t/p/w500/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/sAzOPtLtqeveLDncierhahMIIpK.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
-    "overview": "A widowed fire chief tries to raise his four children with help from his father-in-law.",
-    "releaseDate": "1990-09-11",
-    "rating": 7.5,
+    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+    "releaseDate": "2019-09-20",
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -1379,12 +1379,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Family.Man.S03E03.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1KY6-bSL9QvvvpdL4-XxYD5MOY0qSJt9w",
     "color": "bg-[#90f1ef]",
-    "poster": "https://image.tmdb.org/t/p/w500/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/sAzOPtLtqeveLDncierhahMIIpK.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
-    "overview": "A widowed fire chief tries to raise his four children with help from his father-in-law.",
-    "releaseDate": "1990-09-11",
-    "rating": 7.5,
+    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+    "releaseDate": "2019-09-20",
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -1393,12 +1393,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Family.Man.S03E03.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1Xr9oDDFkhW9BVFY2jOV-RzKzUrGBHYsg/view?usp=drivesdk",
     "color": "bg-[#ff70a6]",
-    "poster": "https://image.tmdb.org/t/p/w500/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/sAzOPtLtqeveLDncierhahMIIpK.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
-    "overview": "A widowed fire chief tries to raise his four children with help from his father-in-law.",
-    "releaseDate": "1990-09-11",
-    "rating": 7.5,
+    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+    "releaseDate": "2019-09-20",
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -1407,12 +1407,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Family.Man.S03E02.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/10EUBLCp2Nf2SReOOl6VHPuE-ubDAEmZe",
     "color": "bg-[#ffde00]",
-    "poster": "https://image.tmdb.org/t/p/w500/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/sAzOPtLtqeveLDncierhahMIIpK.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
-    "overview": "A widowed fire chief tries to raise his four children with help from his father-in-law.",
-    "releaseDate": "1990-09-11",
-    "rating": 7.5,
+    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+    "releaseDate": "2019-09-20",
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -1421,12 +1421,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Family.Man.S03E02.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1cxa-kxWMcxrrohzbSaR063KFMIoa6SKR/view?usp=drivesdk",
     "color": "bg-[#cdb4db]",
-    "poster": "https://image.tmdb.org/t/p/w500/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/sAzOPtLtqeveLDncierhahMIIpK.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
-    "overview": "A widowed fire chief tries to raise his four children with help from his father-in-law.",
-    "releaseDate": "1990-09-11",
-    "rating": 7.5,
+    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+    "releaseDate": "2019-09-20",
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -1435,12 +1435,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Family.Man.S03E01.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1ePv9kNnXriBpzIMuZ6kDGEkrUxz3TTJy",
     "color": "bg-[#a2d2ff]",
-    "poster": "https://image.tmdb.org/t/p/w500/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/sAzOPtLtqeveLDncierhahMIIpK.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
-    "overview": "A widowed fire chief tries to raise his four children with help from his father-in-law.",
-    "releaseDate": "1990-09-11",
-    "rating": 7.5,
+    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+    "releaseDate": "2019-09-20",
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -1449,12 +1449,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Family.Man.S03E01.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1oOooEDGSm7gJINFFpBWkydRKvMQ6OVvg/view?usp=drivesdk",
     "color": "bg-[#bde0fe]",
-    "poster": "https://image.tmdb.org/t/p/w500/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/sAzOPtLtqeveLDncierhahMIIpK.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
-    "overview": "A widowed fire chief tries to raise his four children with help from his father-in-law.",
-    "releaseDate": "1990-09-11",
-    "rating": 7.5,
+    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+    "releaseDate": "2019-09-20",
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -4965,7 +4965,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg",
     "overview": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
     "releaseDate": "2024-03-20",
-    "rating": 8.6,
+    "rating": 8.7,
     "episodes": [
       {
         "id": "1svPOuCgORVUfGKcnyY68kn6iDIxKLzvB",
@@ -5496,11 +5496,11 @@ export const ALL_SERIES: SeriesEntry[] = [
     "displayTitle": "The Family Man",
     "color": "bg-[#ffde00]",
     "genre": "TV Series",
-    "poster": "https://image.tmdb.org/t/p/w500/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/sAzOPtLtqeveLDncierhahMIIpK.jpg",
-    "overview": "A widowed fire chief tries to raise his four children with help from his father-in-law.",
-    "releaseDate": "1990-09-11",
-    "rating": 7.5,
+    "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
+    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+    "releaseDate": "2019-09-20",
+    "rating": 7.7,
     "episodes": [
       {
         "id": "1ePv9kNnXriBpzIMuZ6kDGEkrUxz3TTJy",
@@ -6691,7 +6691,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/seuG9UslSFybML8C4enbrE6Hsyz.jpg",
     "overview": "In a post-apocalyptic future where an event known as \"The Quiet Rapture\" caused all known stars and habitable planets in the universe to disappear, a convict is sent to search an ocean of blood discovered on a desolate moon, using a small submarine nicknamed the \"Iron Lung\".",
     "releaseDate": "2026-01-30",
-    "rating": 7,
+    "rating": 6.9,
     "episodes": [
       {
         "id": "150ysdPFhrVMPR48IxDszR6sOVXo55k_6",
