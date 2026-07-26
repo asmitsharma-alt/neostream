@@ -49,12 +49,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Furious.2026.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.265-4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1uFamWLXIhH6H7LOTFmjHQ0Bhks1KErwL/view?usp=drivesdk",
     "color": "bg-[#ff70a6]",
-    "poster": "https://image.tmdb.org/t/p/w500/lfkoAlwZK8U9dNOp14gYa3xQmeW.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/zP19YO60jwEsfKd5Qf1UvA5uJu8.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9XwQphZxNJgGASfjL58mhIkJJpf.jpg",
     "displayTitle": "The Furious",
     "overview": "After a criminal network kidnaps Wang Wei's daughter and the corrupt police refuse to assist him, Wei sets out on his own to locate her. Navin, a tenacious journalist whose wife has mysteriously vanished, is his only ally. In this explosive martial arts showdown, the unlikely duo fights the kidnappers ruthlessly driven by a furious vengeance.",
     "releaseDate": "2026-06-10",
-    "rating": 7.4,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -6549,11 +6549,11 @@ export const ALL_SERIES: SeriesEntry[] = [
     "displayTitle": "The Furious",
     "color": "bg-[#ff70a6]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/lfkoAlwZK8U9dNOp14gYa3xQmeW.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/zP19YO60jwEsfKd5Qf1UvA5uJu8.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9XwQphZxNJgGASfjL58mhIkJJpf.jpg",
     "overview": "After a criminal network kidnaps Wang Wei's daughter and the corrupt police refuse to assist him, Wei sets out on his own to locate her. Navin, a tenacious journalist whose wife has mysteriously vanished, is his only ally. In this explosive martial arts showdown, the unlikely duo fights the kidnappers ruthlessly driven by a furious vengeance.",
     "releaseDate": "2026-06-10",
-    "rating": 7.4,
+    "rating": 7.3,
     "episodes": [
       {
         "id": "1uFamWLXIhH6H7LOTFmjHQ0Bhks1KErwL",
