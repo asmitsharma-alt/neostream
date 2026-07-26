@@ -3288,7 +3288,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Homebound",
     "overview": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
     "releaseDate": "2025-09-26",
-    "rating": 7.6,
+    "rating": 7.7,
     "genre": "Movies"
   },
   {
@@ -3302,7 +3302,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Homebound",
     "overview": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
     "releaseDate": "2025-09-26",
-    "rating": 7.6,
+    "rating": 7.7,
     "genre": "Movies"
   },
   {
@@ -3316,7 +3316,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Homebound",
     "overview": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
     "releaseDate": "2025-09-26",
-    "rating": 7.6,
+    "rating": 7.7,
     "genre": "Movies"
   },
   {
@@ -3330,7 +3330,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Homebound",
     "overview": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
     "releaseDate": "2025-09-26",
-    "rating": 7.6,
+    "rating": 7.7,
     "genre": "Movies"
   },
   {
@@ -8091,7 +8091,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/1DBF16ooV12ZjBgy0pNPwyxOOid.jpg",
     "overview": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
     "releaseDate": "2025-09-26",
-    "rating": 7.6,
+    "rating": 7.7,
     "episodes": [
       {
         "id": "1X88g9Ga4yag-IVKEAE9QwTWRIayhUQCI",
