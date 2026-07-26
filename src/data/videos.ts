@@ -2784,7 +2784,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 6.2,
+    "rating": 6.7,
     "genre": "Movies"
   },
   {
@@ -2798,7 +2798,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 6.2,
+    "rating": 6.7,
     "genre": "Movies"
   },
   {
@@ -2812,7 +2812,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 6.2,
+    "rating": 6.7,
     "genre": "Movies"
   },
   {
@@ -2826,7 +2826,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 6.2,
+    "rating": 6.7,
     "genre": "Movies"
   },
   {
@@ -3204,7 +3204,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Ikkis",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
-    "rating": 6.4,
+    "rating": 6.2,
     "genre": "Movies"
   },
   {
@@ -3218,7 +3218,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Ikkis",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
-    "rating": 6.4,
+    "rating": 6.2,
     "genre": "Movies"
   },
   {
@@ -7951,7 +7951,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 6.2,
+    "rating": 6.7,
     "episodes": [
       {
         "id": "1zyKdPixVwd0jDegdE-aZGzGdaav2DofZ",
@@ -7998,7 +7998,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wbhoYwvqgadchfMgUOfOp87QZDS.jpg",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
-    "rating": 6.4,
+    "rating": 6.2,
     "episodes": [
       {
         "id": "1YRDhMnWa0MeJ6eGawiJFGKHuM9NXipeL",
