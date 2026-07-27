@@ -124,7 +124,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "X-Men '97",
     "overview": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
     "releaseDate": "2024-03-20",
-    "rating": 8.6,
+    "rating": 8.7,
     "genre": "TV Series"
   },
   {
@@ -138,7 +138,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "X-Men '97",
     "overview": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
     "releaseDate": "2024-03-20",
-    "rating": 8.6,
+    "rating": 8.7,
     "genre": "TV Series"
   },
   {
@@ -152,7 +152,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "X-Men '97",
     "overview": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
     "releaseDate": "2024-03-20",
-    "rating": 8.6,
+    "rating": 8.7,
     "genre": "TV Series"
   },
   {
@@ -166,7 +166,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "X-Men '97",
     "overview": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
     "releaseDate": "2024-03-20",
-    "rating": 8.6,
+    "rating": 8.7,
     "genre": "TV Series"
   },
   {
@@ -180,7 +180,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "X-Men '97",
     "overview": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
     "releaseDate": "2024-03-20",
-    "rating": 8.6,
+    "rating": 8.7,
     "genre": "TV Series"
   },
   {
@@ -190,11 +190,11 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1ksZC4BjmgWjrJFKHDyh_kOU9MmydJPjk/view?usp=drivesdk",
     "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/diOZbaDnB2CIilwd0527AB1qMvW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/r013C8Me2bZ0pUi0OWJRh0h7MzT.jpg",
     "displayTitle": "Obsession",
     "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
     "releaseDate": "2026-05-13",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "Movies"
   },
   {
@@ -4965,7 +4965,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg",
     "overview": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.",
     "releaseDate": "2024-03-20",
-    "rating": 8.6,
+    "rating": 8.7,
     "episodes": [
       {
         "id": "1svPOuCgORVUfGKcnyY68kn6iDIxKLzvB",
@@ -6642,10 +6642,10 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#ffc8dd]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/diOZbaDnB2CIilwd0527AB1qMvW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/r013C8Me2bZ0pUi0OWJRh0h7MzT.jpg",
     "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
     "releaseDate": "2026-05-13",
-    "rating": 8.2,
+    "rating": 8.3,
     "episodes": [
       {
         "id": "1ksZC4BjmgWjrJFKHDyh_kOU9MmydJPjk",
