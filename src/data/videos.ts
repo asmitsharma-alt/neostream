@@ -236,7 +236,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Widow's Bay",
     "overview": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
     "releaseDate": "2026-04-28",
-    "rating": 8.2,
+    "rating": 8.1,
     "genre": "TV Series"
   },
   {
@@ -4156,7 +4156,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
     "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
     "releaseDate": "2025-07-18",
-    "rating": 7.8,
+    "rating": 7.7,
     "genre": "Anime"
   },
   {
@@ -4170,7 +4170,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
     "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
     "releaseDate": "2025-07-18",
-    "rating": 7.8,
+    "rating": 7.7,
     "genre": "Anime"
   },
   {
@@ -4872,7 +4872,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
     "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
     "releaseDate": "2025-07-18",
-    "rating": 7.8,
+    "rating": 7.7,
     "episodes": [
       {
         "id": "1ThQAlpCxrpjf1nepBvtY14H4BJtY9Fo_",
@@ -5099,7 +5099,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
     "overview": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
     "releaseDate": "2026-04-28",
-    "rating": 8.2,
+    "rating": 8.1,
     "episodes": [
       {
         "id": "1B6XtBBdrvZQig6cUrrme7w5vqEdjfNrx",
