@@ -82,7 +82,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Satluj",
     "overview": "Triggered by the search for his missing aunt, human rights activist Jaswant Singh Khalra takes on a broken system in a courageous fight to uncover the conspiracy behind thousands of disappearances and extrajudicial killings during the nadir of Punjab’s period of insurgency.",
     "releaseDate": "2026-07-03",
-    "rating": 7.4,
+    "rating": 7.5,
     "genre": "Movies"
   },
   {
@@ -3255,7 +3255,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Hridayapoorvam.2025.4K-2160p.SDR.WEB-DL.MULTI.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1SqKfjN10VVjxsGPgWwFcG3s5H9CLwJQd",
     "color": "bg-[#ffafcc]",
-    "poster": "https://image.tmdb.org/t/p/w500/j6M2odS1RqGEUPKirIvB1VZ9i6Y.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/eZt12fSr4eu4mKk1x9LsPnfdj3q.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7HATFCB88pCbTyFytbUM48aZtpy.jpg",
     "displayTitle": "Hridayapoorvam",
     "overview": "Sandeep, a middle-aged bachelor who recently got a heart transplant, travels to Pune to attend the engagement of his heart-donor’s daughter, Haritha. Her engagement gets broken and Sandeep injures his back on the same day, forcing him to stay back in Pune for a few weeks, in his heart-donor’s house – who was an adventurous Colonel.",
@@ -3269,7 +3269,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Hridayapoorvam.2025.4K-2160p.SDR.WEB-DL.MULTI.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1ceEGAnSC2gT-8tnO-AG6gJYbjVk98tbi/view?usp=drivesdk",
     "color": "bg-[#ffc8dd]",
-    "poster": "https://image.tmdb.org/t/p/w500/j6M2odS1RqGEUPKirIvB1VZ9i6Y.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/eZt12fSr4eu4mKk1x9LsPnfdj3q.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7HATFCB88pCbTyFytbUM48aZtpy.jpg",
     "displayTitle": "Hridayapoorvam",
     "overview": "Sandeep, a middle-aged bachelor who recently got a heart transplant, travels to Pune to attend the engagement of his heart-donor’s daughter, Haritha. Her engagement gets broken and Sandeep injures his back on the same day, forcing him to stay back in Pune for a few weeks, in his heart-donor’s house – who was an adventurous Colonel.",
@@ -4156,7 +4156,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
     "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
     "releaseDate": "2025-07-18",
-    "rating": 7.9,
+    "rating": 8,
     "genre": "Anime"
   },
   {
@@ -4170,7 +4170,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
     "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
     "releaseDate": "2025-07-18",
-    "rating": 7.9,
+    "rating": 8,
     "genre": "Anime"
   },
   {
@@ -4872,7 +4872,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
     "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
     "releaseDate": "2025-07-18",
-    "rating": 7.9,
+    "rating": 8,
     "episodes": [
       {
         "id": "1ThQAlpCxrpjf1nepBvtY14H4BJtY9Fo_",
@@ -6576,7 +6576,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/h7VptulPVCJUIvWCE2HzXdHljkj.jpg",
     "overview": "Triggered by the search for his missing aunt, human rights activist Jaswant Singh Khalra takes on a broken system in a courageous fight to uncover the conspiracy behind thousands of disappearances and extrajudicial killings during the nadir of Punjab’s period of insurgency.",
     "releaseDate": "2026-07-03",
-    "rating": 7.4,
+    "rating": 7.5,
     "episodes": [
       {
         "id": "1v_IJT-ukQG2Chq8aTJqxVpNIy6tf8530",
@@ -8056,7 +8056,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "displayTitle": "Hridayapoorvam",
     "color": "bg-[#90f1ef]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/j6M2odS1RqGEUPKirIvB1VZ9i6Y.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/eZt12fSr4eu4mKk1x9LsPnfdj3q.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7HATFCB88pCbTyFytbUM48aZtpy.jpg",
     "overview": "Sandeep, a middle-aged bachelor who recently got a heart transplant, travels to Pune to attend the engagement of his heart-donor’s daughter, Haritha. Her engagement gets broken and Sandeep injures his back on the same day, forcing him to stay back in Pune for a few weeks, in his heart-donor’s house – who was an adventurous Colonel.",
     "releaseDate": "2025-08-28",
