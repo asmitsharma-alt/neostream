@@ -194,7 +194,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Obsession",
     "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
     "releaseDate": "2026-05-13",
-    "rating": 8.3,
+    "rating": 8.2,
     "genre": "Movies"
   },
   {
@@ -1762,7 +1762,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sarvam Maya",
     "overview": "A man who loses his belief in God meets the spirit of a young woman unable to remember what happened to her.",
     "releaseDate": "2025-12-25",
-    "rating": 7.9,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -1776,7 +1776,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sarvam Maya",
     "overview": "A man who loses his belief in God meets the spirit of a young woman unable to remember what happened to her.",
     "releaseDate": "2025-12-25",
-    "rating": 7.9,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -4156,7 +4156,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
     "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
     "releaseDate": "2025-07-18",
-    "rating": 8.3,
+    "rating": 8.4,
     "genre": "Anime"
   },
   {
@@ -4170,7 +4170,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
     "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
     "releaseDate": "2025-07-18",
-    "rating": 8.3,
+    "rating": 8.4,
     "genre": "Anime"
   },
   {
@@ -4872,7 +4872,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
     "overview": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
     "releaseDate": "2025-07-18",
-    "rating": 8.3,
+    "rating": 8.4,
     "episodes": [
       {
         "id": "1ThQAlpCxrpjf1nepBvtY14H4BJtY9Fo_",
@@ -6645,7 +6645,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
     "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
     "releaseDate": "2026-05-13",
-    "rating": 8.3,
+    "rating": 8.2,
     "episodes": [
       {
         "id": "1ksZC4BjmgWjrJFKHDyh_kOU9MmydJPjk",
@@ -7462,7 +7462,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/6Zn4PaLwLHFJ2bw7s6B10fHiuAD.jpg",
     "overview": "A man who loses his belief in God meets the spirit of a young woman unable to remember what happened to her.",
     "releaseDate": "2025-12-25",
-    "rating": 7.9,
+    "rating": 7.8,
     "episodes": [
       {
         "id": "1IFqEPOkbkq71uHyYOo1TFc5-v1eMyATJ",
