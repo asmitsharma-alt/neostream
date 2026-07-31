@@ -670,7 +670,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhurandhar: The Revenge",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.3,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -4072,7 +4072,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhurandhar: The Revenge",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.3,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -4086,7 +4086,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhurandhar: The Revenge",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.3,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -6913,7 +6913,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.3,
+    "rating": 7.4,
     "episodes": [
       {
         "id": "1N-HZaLYZCZQJrefz8fP4CeVAIoijgC3N",
