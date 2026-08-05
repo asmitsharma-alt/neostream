@@ -96,7 +96,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Blast",
     "overview": "A seemingly ordinary family must unleash their hidden martial arts skills when they clash with a ruthless criminal gang tied to corruption and violence.",
     "releaseDate": "2026-05-28",
-    "rating": 6.9,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -248,7 +248,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "poster": "https://image.tmdb.org/t/p/w500/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/3Jj0A10NVu2dWnoEL5t5oT79L1Y.jpg",
     "displayTitle": "Hoppers",
-    "overview": "A 19-year-old animal lover uses technology that places her consciousness into a robotic beaver to uncover mysteries within the animal world beyond her imagination.",
+    "overview": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
     "releaseDate": "2026-03-04",
     "rating": 8.2,
     "genre": "Movies"
@@ -3199,7 +3199,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Ikkis.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1YRDhMnWa0MeJ6eGawiJFGKHuM9NXipeL",
     "color": "bg-[#ffde00]",
-    "poster": "https://image.tmdb.org/t/p/w500/qTjcwl8fRsNEImwwcB6dc5wgU83.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/dtdZ6QhcPyxGhpwamo8W8Yeiguh.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wbhoYwvqgadchfMgUOfOp87QZDS.jpg",
     "displayTitle": "Ikkis",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
@@ -3213,7 +3213,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Ikkis.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1naFZI1EUmfE-rPp8eFCRzwNUMv6A_n7d/view?usp=drivesdk",
     "color": "bg-[#cdb4db]",
-    "poster": "https://image.tmdb.org/t/p/w500/qTjcwl8fRsNEImwwcB6dc5wgU83.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/dtdZ6QhcPyxGhpwamo8W8Yeiguh.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wbhoYwvqgadchfMgUOfOp87QZDS.jpg",
     "displayTitle": "Ikkis",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
@@ -6599,7 +6599,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/xsoKAonKy1zk5XoQoUG1dUXDCKH.jpg",
     "overview": "A seemingly ordinary family must unleash their hidden martial arts skills when they clash with a ruthless criminal gang tied to corruption and violence.",
     "releaseDate": "2026-05-28",
-    "rating": 6.9,
+    "rating": 6.8,
     "episodes": [
       {
         "id": "1anaLgqBgYmkDw2ss0FU0EgNVxY6Zy2lI",
@@ -6666,7 +6666,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/3Jj0A10NVu2dWnoEL5t5oT79L1Y.jpg",
-    "overview": "A 19-year-old animal lover uses technology that places her consciousness into a robotic beaver to uncover mysteries within the animal world beyond her imagination.",
+    "overview": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
     "releaseDate": "2026-03-04",
     "rating": 8.2,
     "episodes": [
@@ -7994,7 +7994,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "displayTitle": "Ikkis",
     "color": "bg-[#ffafcc]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/qTjcwl8fRsNEImwwcB6dc5wgU83.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/dtdZ6QhcPyxGhpwamo8W8Yeiguh.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wbhoYwvqgadchfMgUOfOp87QZDS.jpg",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
