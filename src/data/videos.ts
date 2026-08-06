@@ -96,7 +96,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Blast",
     "overview": "A seemingly ordinary family must unleash their hidden martial arts skills when they clash with a ruthless criminal gang tied to corruption and violence.",
     "releaseDate": "2026-05-28",
-    "rating": 6.8,
+    "rating": 6.9,
     "genre": "Movies"
   },
   {
@@ -670,7 +670,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhurandhar: The Revenge",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.3,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -3932,7 +3932,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dude",
     "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
     "releaseDate": "2025-10-17",
-    "rating": 5.6,
+    "rating": 5.5,
     "genre": "Movies"
   },
   {
@@ -3946,7 +3946,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dude",
     "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
     "releaseDate": "2025-10-17",
-    "rating": 5.6,
+    "rating": 5.5,
     "genre": "Movies"
   },
   {
@@ -4072,7 +4072,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhurandhar: The Revenge",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.3,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -4086,7 +4086,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhurandhar: The Revenge",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.3,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -6599,7 +6599,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/xsoKAonKy1zk5XoQoUG1dUXDCKH.jpg",
     "overview": "A seemingly ordinary family must unleash their hidden martial arts skills when they clash with a ruthless criminal gang tied to corruption and violence.",
     "releaseDate": "2026-05-28",
-    "rating": 6.8,
+    "rating": 6.9,
     "episodes": [
       {
         "id": "1anaLgqBgYmkDw2ss0FU0EgNVxY6Zy2lI",
@@ -6913,7 +6913,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.3,
+    "rating": 7.4,
     "episodes": [
       {
         "id": "1N-HZaLYZCZQJrefz8fP4CeVAIoijgC3N",
@@ -8340,7 +8340,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/kDRkOFPkjYjubhiIcvurBKuLSRI.jpg",
     "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
     "releaseDate": "2025-10-17",
-    "rating": 5.6,
+    "rating": 5.5,
     "episodes": [
       {
         "id": "17RgqHWQlpDMel5zmEUx3_5aPwwQNvZmN",
