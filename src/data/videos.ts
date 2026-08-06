@@ -3232,7 +3232,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Idli Kadai",
     "overview": "A simple man's search for success leads him to rediscover his roots.",
     "releaseDate": "2025-10-01",
-    "rating": 6.7,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -3246,7 +3246,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Idli Kadai",
     "overview": "A simple man's search for success leads him to rediscover his roots.",
     "releaseDate": "2025-10-01",
-    "rating": 6.7,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -8029,7 +8029,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/mXRzeWQXDdfPuT9KckNjSdiWo6Z.jpg",
     "overview": "A simple man's search for success leads him to rediscover his roots.",
     "releaseDate": "2025-10-01",
-    "rating": 6.7,
+    "rating": 6.6,
     "episodes": [
       {
         "id": "1I8KZntRrMlnQS_bQFomenk7cLvZXGCPg",
