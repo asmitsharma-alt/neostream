@@ -1188,7 +1188,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Running Man",
     "overview": "Desperate to save his sick daughter, working-class Ben Richards is convinced by The Running Man's charming but ruthless producer to enter the deadly competition game as a last resort. But Ben's defiance, instincts, and grit turn him into an unexpected fan favorite — and a threat to the entire system. As ratings skyrocket, so does the danger, and Ben must outwit not just the Hunters, but a nation addicted to watching him fall.",
     "releaseDate": "2025-11-11",
-    "rating": 6.8,
+    "rating": 6.7,
     "genre": "Movies"
   },
   {
@@ -1202,7 +1202,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Running Man",
     "overview": "Desperate to save his sick daughter, working-class Ben Richards is convinced by The Running Man's charming but ruthless producer to enter the deadly competition game as a last resort. But Ben's defiance, instincts, and grit turn him into an unexpected fan favorite — and a threat to the entire system. As ratings skyrocket, so does the danger, and Ben must outwit not just the Hunters, but a nation addicted to watching him fall.",
     "releaseDate": "2025-11-11",
-    "rating": 6.8,
+    "rating": 6.7,
     "genre": "Movies"
   },
   {
@@ -7300,7 +7300,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/aHj7d7wSLqrg5cjAcgHhiGr97Ih.jpg",
     "overview": "Desperate to save his sick daughter, working-class Ben Richards is convinced by The Running Man's charming but ruthless producer to enter the deadly competition game as a last resort. But Ben's defiance, instincts, and grit turn him into an unexpected fan favorite — and a threat to the entire system. As ratings skyrocket, so does the danger, and Ben must outwit not just the Hunters, but a nation addicted to watching him fall.",
     "releaseDate": "2025-11-11",
-    "rating": 6.8,
+    "rating": 6.7,
     "episodes": [
       {
         "id": "1RZaA02qRPJX8JMDwrWhsAwkt8WaZPG8C",
