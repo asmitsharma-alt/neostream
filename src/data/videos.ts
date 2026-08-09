@@ -4016,7 +4016,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dies Irae",
     "overview": "Semi based on real events...",
     "releaseDate": "2025-04-30",
-    "rating": null,
+    "rating": 6,
     "genre": "Movies"
   },
   {
@@ -4030,7 +4030,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dies Irae",
     "overview": "Semi based on real events...",
     "releaseDate": "2025-04-30",
-    "rating": null,
+    "rating": 6,
     "genre": "Movies"
   },
   {
@@ -4044,7 +4044,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dies Irae",
     "overview": "Semi based on real events...",
     "releaseDate": "2025-04-30",
-    "rating": null,
+    "rating": 6,
     "genre": "Movies"
   },
   {
@@ -4058,7 +4058,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dies Irae",
     "overview": "Semi based on real events...",
     "releaseDate": "2025-04-30",
-    "rating": null,
+    "rating": 6,
     "genre": "Movies"
   },
   {
@@ -8433,7 +8433,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/3GdeE55b8GG7yoKFX9yeHJns6a5.jpg",
     "overview": "Semi based on real events...",
     "releaseDate": "2025-04-30",
-    "rating": null,
+    "rating": 6,
     "episodes": [
       {
         "id": "1P1Mlr71dU4ziYwz4DUqV0PcbZSrO-BmO",
