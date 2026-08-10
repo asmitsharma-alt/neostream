@@ -2518,7 +2518,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Mahavatar Narsimha",
     "overview": "Tyrannical demon Hiranyakashyap challenges Vishnu, proclaiming himself a god. However, his son Prahlad remains devoted to Vishnu, who appears as Narsimha to defeat the demon.",
     "releaseDate": "2025-07-25",
-    "rating": 7.5,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -2532,7 +2532,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Mahavatar Narsimha",
     "overview": "Tyrannical demon Hiranyakashyap challenges Vishnu, proclaiming himself a god. However, his son Prahlad remains devoted to Vishnu, who appears as Narsimha to defeat the demon.",
     "releaseDate": "2025-07-25",
-    "rating": 7.5,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -7664,7 +7664,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/xFjk2l1SGgvrMYlFIHGiP7BfvEY.jpg",
     "overview": "Tyrannical demon Hiranyakashyap challenges Vishnu, proclaiming himself a god. However, his son Prahlad remains devoted to Vishnu, who appears as Narsimha to defeat the demon.",
     "releaseDate": "2025-07-25",
-    "rating": 7.5,
+    "rating": 7.3,
     "episodes": [
       {
         "id": "1psVmh5268suINxdJ66hzcYqTdpRGr-lz",
