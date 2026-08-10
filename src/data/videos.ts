@@ -54,7 +54,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Furious",
     "overview": "After a criminal network kidnaps Wang Wei's daughter and the corrupt police refuse to assist him, Wei sets out on his own to locate her. Navin, a tenacious journalist whose wife has mysteriously vanished, is his only ally. In this explosive martial arts showdown, the unlikely duo fights the kidnappers ruthlessly driven by a furious vengeance.",
     "releaseDate": "2026-06-10",
-    "rating": 7.3,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -670,7 +670,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhurandhar: The Revenge",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.4,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -3932,7 +3932,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dude",
     "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
     "releaseDate": "2025-10-17",
-    "rating": 5.5,
+    "rating": 5.4,
     "genre": "Movies"
   },
   {
@@ -3946,7 +3946,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dude",
     "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
     "releaseDate": "2025-10-17",
-    "rating": 5.5,
+    "rating": 5.4,
     "genre": "Movies"
   },
   {
@@ -4072,7 +4072,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhurandhar: The Revenge",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.4,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -4086,7 +4086,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhurandhar: The Revenge",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.4,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -6553,7 +6553,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/9XwQphZxNJgGASfjL58mhIkJJpf.jpg",
     "overview": "After a criminal network kidnaps Wang Wei's daughter and the corrupt police refuse to assist him, Wei sets out on his own to locate her. Navin, a tenacious journalist whose wife has mysteriously vanished, is his only ally. In this explosive martial arts showdown, the unlikely duo fights the kidnappers ruthlessly driven by a furious vengeance.",
     "releaseDate": "2026-06-10",
-    "rating": 7.3,
+    "rating": 7.4,
     "episodes": [
       {
         "id": "1uFamWLXIhH6H7LOTFmjHQ0Bhks1KErwL",
@@ -6913,7 +6913,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.4,
+    "rating": 7.3,
     "episodes": [
       {
         "id": "1N-HZaLYZCZQJrefz8fP4CeVAIoijgC3N",
@@ -8340,7 +8340,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/kDRkOFPkjYjubhiIcvurBKuLSRI.jpg",
     "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
     "releaseDate": "2025-10-17",
-    "rating": 5.5,
+    "rating": 5.4,
     "episodes": [
       {
         "id": "17RgqHWQlpDMel5zmEUx3_5aPwwQNvZmN",
