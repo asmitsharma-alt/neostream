@@ -3932,7 +3932,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dude",
     "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
     "releaseDate": "2025-10-17",
-    "rating": 5.4,
+    "rating": 5.5,
     "genre": "Movies"
   },
   {
@@ -3946,7 +3946,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dude",
     "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
     "releaseDate": "2025-10-17",
-    "rating": 5.4,
+    "rating": 5.5,
     "genre": "Movies"
   },
   {
@@ -8340,7 +8340,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/kDRkOFPkjYjubhiIcvurBKuLSRI.jpg",
     "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
     "releaseDate": "2025-10-17",
-    "rating": 5.4,
+    "rating": 5.5,
     "episodes": [
       {
         "id": "17RgqHWQlpDMel5zmEUx3_5aPwwQNvZmN",
