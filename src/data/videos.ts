@@ -2756,7 +2756,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jolly LLB 3",
     "overview": "The third part of the Jolly LLB trilogy brings back Jagdish Tyagi and Jagdishwar Mishra for the biggest face-off as penurious widow Janki Devi Solanki awaits justice against business tycoon Haribhai Khaitan in a satire on the judiciary, justice and the gulf between the privileged and the people on the other side of the spectrum.",
     "releaseDate": "2025-09-19",
-    "rating": 6.5,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -2770,7 +2770,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jolly LLB 3",
     "overview": "The third part of the Jolly LLB trilogy brings back Jagdish Tyagi and Jagdishwar Mishra for the biggest face-off as penurious widow Janki Devi Solanki awaits justice against business tycoon Haribhai Khaitan in a satire on the judiciary, justice and the gulf between the privileged and the people on the other side of the spectrum.",
     "releaseDate": "2025-09-19",
-    "rating": 6.5,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -7920,7 +7920,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/gC1kJpDPtaogbq7N543si20jC0w.jpg",
     "overview": "The third part of the Jolly LLB trilogy brings back Jagdish Tyagi and Jagdishwar Mishra for the biggest face-off as penurious widow Janki Devi Solanki awaits justice against business tycoon Haribhai Khaitan in a satire on the judiciary, justice and the gulf between the privileged and the people on the other side of the spectrum.",
     "releaseDate": "2025-09-19",
-    "rating": 6.5,
+    "rating": 6.6,
     "episodes": [
       {
         "id": "17Q7VysJjT9vHiAzxiAltqFqk7ySDqJaV",
