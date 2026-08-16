@@ -96,7 +96,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Blast",
     "overview": "A seemingly ordinary family must unleash their hidden martial arts skills when they clash with a ruthless criminal gang tied to corruption and violence.",
     "releaseDate": "2026-05-28",
-    "rating": 7.1,
+    "rating": 7,
     "genre": "Movies"
   },
   {
@@ -6599,7 +6599,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/xsoKAonKy1zk5XoQoUG1dUXDCKH.jpg",
     "overview": "A seemingly ordinary family must unleash their hidden martial arts skills when they clash with a ruthless criminal gang tied to corruption and violence.",
     "releaseDate": "2026-05-28",
-    "rating": 7.1,
+    "rating": 7,
     "episodes": [
       {
         "id": "1anaLgqBgYmkDw2ss0FU0EgNVxY6Zy2lI",
