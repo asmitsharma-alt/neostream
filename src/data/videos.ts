@@ -96,7 +96,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Blast",
     "overview": "A seemingly ordinary family must unleash their hidden martial arts skills when they clash with a ruthless criminal gang tied to corruption and violence.",
     "releaseDate": "2026-05-28",
-    "rating": 6.9,
+    "rating": 7.1,
     "genre": "Movies"
   },
   {
@@ -852,7 +852,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "They Will Kill You",
     "overview": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult.",
     "releaseDate": "2026-03-25",
-    "rating": 6.9,
+    "rating": 7,
     "genre": "Movies"
   },
   {
@@ -6599,7 +6599,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/xsoKAonKy1zk5XoQoUG1dUXDCKH.jpg",
     "overview": "A seemingly ordinary family must unleash their hidden martial arts skills when they clash with a ruthless criminal gang tied to corruption and violence.",
     "releaseDate": "2026-05-28",
-    "rating": 6.9,
+    "rating": 7.1,
     "episodes": [
       {
         "id": "1anaLgqBgYmkDw2ss0FU0EgNVxY6Zy2lI",
@@ -7037,7 +7037,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/7IwBgIwoHtkQ0lYGbBbqKintSWx.jpg",
     "overview": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult.",
     "releaseDate": "2026-03-25",
-    "rating": 6.9,
+    "rating": 7,
     "episodes": [
       {
         "id": "1tJ6Gi51_g7oYW-Ow67NZx3FEVur09igX",
