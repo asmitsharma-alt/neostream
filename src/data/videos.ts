@@ -2588,7 +2588,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Lokah Chapter 1: Chandra",
     "overview": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act.",
     "releaseDate": "2025-08-28",
-    "rating": 7.2,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -2602,7 +2602,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Lokah Chapter 1: Chandra",
     "overview": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act.",
     "releaseDate": "2025-08-28",
-    "rating": 7.2,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -2616,7 +2616,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Lokah Chapter 1: Chandra",
     "overview": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act.",
     "releaseDate": "2025-08-28",
-    "rating": 7.2,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -2630,7 +2630,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Lokah Chapter 1: Chandra",
     "overview": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act.",
     "releaseDate": "2025-08-28",
-    "rating": 7.2,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -2644,7 +2644,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Lokah Chapter 1: Chandra",
     "overview": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act.",
     "releaseDate": "2025-08-28",
-    "rating": 7.2,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -2658,7 +2658,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Lokah Chapter 1: Chandra",
     "overview": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act.",
     "releaseDate": "2025-08-28",
-    "rating": 7.2,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -2784,7 +2784,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.4,
+    "rating": 5.3,
     "genre": "Movies"
   },
   {
@@ -2798,7 +2798,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.4,
+    "rating": 5.3,
     "genre": "Movies"
   },
   {
@@ -2812,7 +2812,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.4,
+    "rating": 5.3,
     "genre": "Movies"
   },
   {
@@ -2826,7 +2826,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.4,
+    "rating": 5.3,
     "genre": "Movies"
   },
   {
@@ -4296,7 +4296,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Colour Photo",
     "overview": "Jayakrishna is a dark-skinned guy who falls head over heels on Deepu but keeps his feelings to himself. As time passes by, a gang in his college beats him up and this issue brings Deepu closer to him. Slowly the friendship turns into love and this does not go well with Deepu’s brother Rama Raju. The rest of the story is as to how the couple reunites after facing several problems.",
     "releaseDate": "2020-10-23",
-    "rating": 7.4,
+    "rating": 7.5,
     "genre": "Movies"
   },
   {
@@ -4310,7 +4310,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Colour Photo",
     "overview": "Jayakrishna is a dark-skinned guy who falls head over heels on Deepu but keeps his feelings to himself. As time passes by, a gang in his college beats him up and this issue brings Deepu closer to him. Slowly the friendship turns into love and this does not go well with Deepu’s brother Rama Raju. The rest of the story is as to how the couple reunites after facing several problems.",
     "releaseDate": "2020-10-23",
-    "rating": 7.4,
+    "rating": 7.5,
     "genre": "Movies"
   },
   {
@@ -7749,7 +7749,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/tkRZ8BpIlvQIFBQWwEHuAlxczyb.jpg",
     "overview": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act.",
     "releaseDate": "2025-08-28",
-    "rating": 7.2,
+    "rating": 7.3,
     "episodes": [
       {
         "id": "1Q3t88Jqw2kCcKsIJ5gaOZGoO1df7YeCW",
@@ -7951,7 +7951,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.4,
+    "rating": 5.3,
     "episodes": [
       {
         "id": "1zyKdPixVwd0jDegdE-aZGzGdaav2DofZ",
@@ -8527,7 +8527,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/nV0LSOcrdjPtTc4NmR1x33Wc64U.jpg",
     "overview": "Jayakrishna is a dark-skinned guy who falls head over heels on Deepu but keeps his feelings to himself. As time passes by, a gang in his college beats him up and this issue brings Deepu closer to him. Slowly the friendship turns into love and this does not go well with Deepu’s brother Rama Raju. The rest of the story is as to how the couple reunites after facing several problems.",
     "releaseDate": "2020-10-23",
-    "rating": 7.4,
+    "rating": 7.5,
     "episodes": [
       {
         "id": "17s36MEjJL79cjtPfmQUyAONuYJji7c-1",
