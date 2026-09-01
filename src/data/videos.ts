@@ -110,7 +110,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Mollywood Times",
     "overview": "Vineeth Madhavan tries hard to become Malayalam cinema's greatest horror filmmaker, but will the toxic industry affect his dream?",
     "releaseDate": "2026-06-05",
-    "rating": 5.8,
+    "rating": 5.9,
     "genre": "Movies"
   },
   {
@@ -2462,7 +2462,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Maranamass",
     "overview": "An unlikely group of people become trapped on a bus with a man they do not realise is the serial killer terrorising their community.",
     "releaseDate": "2025-04-10",
-    "rating": 5.9,
+    "rating": 6,
     "genre": "Movies"
   },
   {
@@ -2476,7 +2476,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Maranamass",
     "overview": "An unlikely group of people become trapped on a bus with a man they do not realise is the serial killer terrorising their community.",
     "releaseDate": "2025-04-10",
-    "rating": 5.9,
+    "rating": 6,
     "genre": "Movies"
   },
   {
@@ -6622,7 +6622,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wQwbainQ5CtPWbnwXX144rMIS4E.jpg",
     "overview": "Vineeth Madhavan tries hard to become Malayalam cinema's greatest horror filmmaker, but will the toxic industry affect his dream?",
     "releaseDate": "2026-06-05",
-    "rating": 5.8,
+    "rating": 5.9,
     "episodes": [
       {
         "id": "18OtGXIM5xbFzf-uCmQTcdCp3t5E4oArT",
@@ -7602,7 +7602,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/hzUZ7MQjLhI3ucx33gPSgV9mMW1.jpg",
     "overview": "An unlikely group of people become trapped on a bus with a man they do not realise is the serial killer terrorising their community.",
     "releaseDate": "2025-04-10",
-    "rating": 5.9,
+    "rating": 6,
     "episodes": [
       {
         "id": "1aiBSMpHGcrL2z0JXDgARQO1P2puIiHli",
