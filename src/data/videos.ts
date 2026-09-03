@@ -4324,7 +4324,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Chatha Pacha: The Ring of Rowdies",
     "overview": "In the heart of Fort Kochi, three brothers and their crew of unlikely misfits stumble into the wild world of WWE-style costumed wrestling. What begins as a scrappy hustle soon explodes into a riot of masks, egos, and full-blown madness, all set against the backdrop of a city that never plays by the rules. But can their brotherhood survive when the real fight begins outside the ropes?",
     "releaseDate": "2026-01-22",
-    "rating": 5.7,
+    "rating": 5.8,
     "genre": "Movies"
   },
   {
@@ -4338,7 +4338,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Chatha Pacha: The Ring of Rowdies",
     "overview": "In the heart of Fort Kochi, three brothers and their crew of unlikely misfits stumble into the wild world of WWE-style costumed wrestling. What begins as a scrappy hustle soon explodes into a riot of masks, egos, and full-blown madness, all set against the backdrop of a city that never plays by the rules. But can their brotherhood survive when the real fight begins outside the ropes?",
     "releaseDate": "2026-01-22",
-    "rating": 5.7,
+    "rating": 5.8,
     "genre": "Movies"
   },
   {
@@ -8558,7 +8558,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/7ocFvtRnNXwrNJLJRWa0kKVPRW0.jpg",
     "overview": "In the heart of Fort Kochi, three brothers and their crew of unlikely misfits stumble into the wild world of WWE-style costumed wrestling. What begins as a scrappy hustle soon explodes into a riot of masks, egos, and full-blown madness, all set against the backdrop of a city that never plays by the rules. But can their brotherhood survive when the real fight begins outside the ropes?",
     "releaseDate": "2026-01-22",
-    "rating": 5.7,
+    "rating": 5.8,
     "episodes": [
       {
         "id": "13xlF6ZlV8IQeGOVFxqpAWCHrRnhAwLMm",
