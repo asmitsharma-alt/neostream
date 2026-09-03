@@ -2784,7 +2784,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.3,
+    "rating": 5.4,
     "genre": "Movies"
   },
   {
@@ -2798,7 +2798,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.3,
+    "rating": 5.4,
     "genre": "Movies"
   },
   {
@@ -2812,7 +2812,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.3,
+    "rating": 5.4,
     "genre": "Movies"
   },
   {
@@ -2826,7 +2826,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.3,
+    "rating": 5.4,
     "genre": "Movies"
   },
   {
@@ -3260,7 +3260,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Hridayapoorvam",
     "overview": "Sandeep, a middle-aged bachelor who recently got a heart transplant, travels to Pune to attend the engagement of his heart-donor’s daughter, Haritha. Her engagement gets broken and Sandeep injures his back on the same day, forcing him to stay back in Pune for a few weeks, in his heart-donor’s house – who was an adventurous Colonel.",
     "releaseDate": "2025-08-28",
-    "rating": 6.9,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -3274,7 +3274,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Hridayapoorvam",
     "overview": "Sandeep, a middle-aged bachelor who recently got a heart transplant, travels to Pune to attend the engagement of his heart-donor’s daughter, Haritha. Her engagement gets broken and Sandeep injures his back on the same day, forcing him to stay back in Pune for a few weeks, in his heart-donor’s house – who was an adventurous Colonel.",
     "releaseDate": "2025-08-28",
-    "rating": 6.9,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -7951,7 +7951,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.3,
+    "rating": 5.4,
     "episodes": [
       {
         "id": "1zyKdPixVwd0jDegdE-aZGzGdaav2DofZ",
@@ -8060,7 +8060,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/7HATFCB88pCbTyFytbUM48aZtpy.jpg",
     "overview": "Sandeep, a middle-aged bachelor who recently got a heart transplant, travels to Pune to attend the engagement of his heart-donor’s daughter, Haritha. Her engagement gets broken and Sandeep injures his back on the same day, forcing him to stay back in Pune for a few weeks, in his heart-donor’s house – who was an adventurous Colonel.",
     "releaseDate": "2025-08-28",
-    "rating": 6.9,
+    "rating": 6.8,
     "episodes": [
       {
         "id": "1SqKfjN10VVjxsGPgWwFcG3s5H9CLwJQd",
