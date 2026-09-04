@@ -110,7 +110,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Mollywood Times",
     "overview": "Vineeth Madhavan tries hard to become Malayalam cinema's greatest horror filmmaker, but will the toxic industry affect his dream?",
     "releaseDate": "2026-06-05",
-    "rating": 6,
+    "rating": 6.2,
     "genre": "Movies"
   },
   {
@@ -1762,7 +1762,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sarvam Maya",
     "overview": "A man who loses his belief in God meets the spirit of a young woman unable to remember what happened to her.",
     "releaseDate": "2025-12-25",
-    "rating": 7.8,
+    "rating": 7.9,
     "genre": "Movies"
   },
   {
@@ -1776,7 +1776,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sarvam Maya",
     "overview": "A man who loses his belief in God meets the spirit of a young woman unable to remember what happened to her.",
     "releaseDate": "2025-12-25",
-    "rating": 7.8,
+    "rating": 7.9,
     "genre": "Movies"
   },
   {
@@ -2728,7 +2728,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Kalamkaval",
     "overview": "Early 2010s. A routine Kerala Police inquiry in the quiet village of Kottayikonam takes an unexpected turn when a trail of seemingly minor clues unravels into a string of disturbing cases. The investigation soon crosses into Tamil Nadu, revealing unsolved mysteries that have lingered for years.",
     "releaseDate": "2025-12-05",
-    "rating": 6.3,
+    "rating": 6.4,
     "genre": "Movies"
   },
   {
@@ -2742,7 +2742,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Kalamkaval",
     "overview": "Early 2010s. A routine Kerala Police inquiry in the quiet village of Kottayikonam takes an unexpected turn when a trail of seemingly minor clues unravels into a string of disturbing cases. The investigation soon crosses into Tamil Nadu, revealing unsolved mysteries that have lingered for years.",
     "releaseDate": "2025-12-05",
-    "rating": 6.3,
+    "rating": 6.4,
     "genre": "Movies"
   },
   {
@@ -6622,7 +6622,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wQwbainQ5CtPWbnwXX144rMIS4E.jpg",
     "overview": "Vineeth Madhavan tries hard to become Malayalam cinema's greatest horror filmmaker, but will the toxic industry affect his dream?",
     "releaseDate": "2026-06-05",
-    "rating": 6,
+    "rating": 6.2,
     "episodes": [
       {
         "id": "18OtGXIM5xbFzf-uCmQTcdCp3t5E4oArT",
@@ -7462,7 +7462,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/6Zn4PaLwLHFJ2bw7s6B10fHiuAD.jpg",
     "overview": "A man who loses his belief in God meets the spirit of a young woman unable to remember what happened to her.",
     "releaseDate": "2025-12-25",
-    "rating": 7.8,
+    "rating": 7.9,
     "episodes": [
       {
         "id": "1IFqEPOkbkq71uHyYOo1TFc5-v1eMyATJ",
@@ -7889,7 +7889,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/iF0gpj1HFRCi7VcWnJTg90ApYBW.jpg",
     "overview": "Early 2010s. A routine Kerala Police inquiry in the quiet village of Kottayikonam takes an unexpected turn when a trail of seemingly minor clues unravels into a string of disturbing cases. The investigation soon crosses into Tamil Nadu, revealing unsolved mysteries that have lingered for years.",
     "releaseDate": "2025-12-05",
-    "rating": 6.3,
+    "rating": 6.4,
     "episodes": [
       {
         "id": "1_oLPlI26jSXgWS-vrha_gNiXMTCUa1He",
