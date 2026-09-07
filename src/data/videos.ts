@@ -236,7 +236,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Widow's Bay",
     "overview": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
     "releaseDate": "2026-04-28",
-    "rating": 8,
+    "rating": 8.1,
     "genre": "TV Series"
   },
   {
@@ -2784,7 +2784,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.4,
+    "rating": 5.3,
     "genre": "Movies"
   },
   {
@@ -2798,7 +2798,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.4,
+    "rating": 5.3,
     "genre": "Movies"
   },
   {
@@ -2812,7 +2812,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.4,
+    "rating": 5.3,
     "genre": "Movies"
   },
   {
@@ -2826,7 +2826,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.4,
+    "rating": 5.3,
     "genre": "Movies"
   },
   {
@@ -5099,7 +5099,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/u6XtMg9Ai9siEbEs0UudPS3EaZY.jpg",
     "overview": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
     "releaseDate": "2026-04-28",
-    "rating": 8,
+    "rating": 8.1,
     "episodes": [
       {
         "id": "1B6XtBBdrvZQig6cUrrme7w5vqEdjfNrx",
@@ -7951,7 +7951,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.4,
+    "rating": 5.3,
     "episodes": [
       {
         "id": "1zyKdPixVwd0jDegdE-aZGzGdaav2DofZ",
