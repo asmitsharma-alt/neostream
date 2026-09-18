@@ -4015,7 +4015,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "backdrop": null,
     "displayTitle": "Dies Irae",
     "overview": "'Dies Irae' from Wolfgang Amadeus Mozart's Requiem. This is a fully original film impression, realized using the technique of painting animation performed directly under the camera (each frame will be painted with oil paints on stretcher bars). The film's script is inspired by the Apocalypse of St. John from the New Testament. Jasińska creates an impressionistic story around the vision of the four horses and riders of the Apocalypse.",
-    "releaseDate": "2025-01-01",
+    "releaseDate": "2006-10-31",
     "rating": null,
     "genre": "Movies"
   },
@@ -4029,7 +4029,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "backdrop": null,
     "displayTitle": "Dies Irae",
     "overview": "'Dies Irae' from Wolfgang Amadeus Mozart's Requiem. This is a fully original film impression, realized using the technique of painting animation performed directly under the camera (each frame will be painted with oil paints on stretcher bars). The film's script is inspired by the Apocalypse of St. John from the New Testament. Jasińska creates an impressionistic story around the vision of the four horses and riders of the Apocalypse.",
-    "releaseDate": "2025-01-01",
+    "releaseDate": "2006-10-31",
     "rating": null,
     "genre": "Movies"
   },
@@ -4043,7 +4043,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "backdrop": null,
     "displayTitle": "Dies Irae",
     "overview": "'Dies Irae' from Wolfgang Amadeus Mozart's Requiem. This is a fully original film impression, realized using the technique of painting animation performed directly under the camera (each frame will be painted with oil paints on stretcher bars). The film's script is inspired by the Apocalypse of St. John from the New Testament. Jasińska creates an impressionistic story around the vision of the four horses and riders of the Apocalypse.",
-    "releaseDate": "2025-01-01",
+    "releaseDate": "2006-10-31",
     "rating": null,
     "genre": "Movies"
   },
@@ -4057,7 +4057,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "backdrop": null,
     "displayTitle": "Dies Irae",
     "overview": "'Dies Irae' from Wolfgang Amadeus Mozart's Requiem. This is a fully original film impression, realized using the technique of painting animation performed directly under the camera (each frame will be painted with oil paints on stretcher bars). The film's script is inspired by the Apocalypse of St. John from the New Testament. Jasińska creates an impressionistic story around the vision of the four horses and riders of the Apocalypse.",
-    "releaseDate": "2025-01-01",
+    "releaseDate": "2006-10-31",
     "rating": null,
     "genre": "Movies"
   },
@@ -8432,7 +8432,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "poster": null,
     "backdrop": null,
     "overview": "'Dies Irae' from Wolfgang Amadeus Mozart's Requiem. This is a fully original film impression, realized using the technique of painting animation performed directly under the camera (each frame will be painted with oil paints on stretcher bars). The film's script is inspired by the Apocalypse of St. John from the New Testament. Jasińska creates an impressionistic story around the vision of the four horses and riders of the Apocalypse.",
-    "releaseDate": "2025-01-01",
+    "releaseDate": "2006-10-31",
     "rating": null,
     "episodes": [
       {
