@@ -1075,7 +1075,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/eGljNfNCrPhFYG2RXXmmE0OKu5.jpg",
     "displayTitle": "Uncut Gems",
     "overview": "A charismatic New York City jeweler always on the lookout for the next big score makes a series of high-stakes bets that could lead to the windfall of a lifetime. Howard must perform a precarious high-wire act, balancing business, family, and encroaching adversaries on all sides in his relentless pursuit of the ultimate win.",
-    "releaseDate": "2019-08-30",
+    "releaseDate": "2019-12-13",
     "rating": 7.2,
     "genre": "Movies"
   },
@@ -1089,7 +1089,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/eGljNfNCrPhFYG2RXXmmE0OKu5.jpg",
     "displayTitle": "Uncut Gems",
     "overview": "A charismatic New York City jeweler always on the lookout for the next big score makes a series of high-stakes bets that could lead to the windfall of a lifetime. Howard must perform a precarious high-wire act, balancing business, family, and encroaching adversaries on all sides in his relentless pursuit of the ultimate win.",
-    "releaseDate": "2019-08-30",
+    "releaseDate": "2019-12-13",
     "rating": 7.2,
     "genre": "Movies"
   },
@@ -7206,7 +7206,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "poster": "https://image.tmdb.org/t/p/w500/6XN1vxHc7kUSqNWtaQKN45J5x2v.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eGljNfNCrPhFYG2RXXmmE0OKu5.jpg",
     "overview": "A charismatic New York City jeweler always on the lookout for the next big score makes a series of high-stakes bets that could lead to the windfall of a lifetime. Howard must perform a precarious high-wire act, balancing business, family, and encroaching adversaries on all sides in his relentless pursuit of the ultimate win.",
-    "releaseDate": "2019-08-30",
+    "releaseDate": "2019-12-13",
     "rating": 7.2,
     "episodes": [
       {
