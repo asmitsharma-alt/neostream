@@ -1760,7 +1760,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "poster": "https://image.tmdb.org/t/p/w500/mgLY1aQayVX6dQ2DiylLAhjEG8w.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/6Zn4PaLwLHFJ2bw7s6B10fHiuAD.jpg",
     "displayTitle": "Sarvam Maya",
-    "overview": "A man who loses his belief in God meets the spirit of a young woman unable to remember what happened to her.",
+    "overview": "An atheist priest's life is upended after performing an exorcism, bonding with a charming spirit who helps him pursue music and heal his past.",
     "releaseDate": "2025-12-25",
     "rating": 7.9,
     "genre": "Movies"
@@ -1774,7 +1774,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "poster": "https://image.tmdb.org/t/p/w500/mgLY1aQayVX6dQ2DiylLAhjEG8w.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/6Zn4PaLwLHFJ2bw7s6B10fHiuAD.jpg",
     "displayTitle": "Sarvam Maya",
-    "overview": "A man who loses his belief in God meets the spirit of a young woman unable to remember what happened to her.",
+    "overview": "An atheist priest's life is upended after performing an exorcism, bonding with a charming spirit who helps him pursue music and heal his past.",
     "releaseDate": "2025-12-25",
     "rating": 7.9,
     "genre": "Movies"
@@ -7460,7 +7460,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/mgLY1aQayVX6dQ2DiylLAhjEG8w.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/6Zn4PaLwLHFJ2bw7s6B10fHiuAD.jpg",
-    "overview": "A man who loses his belief in God meets the spirit of a young woman unable to remember what happened to her.",
+    "overview": "An atheist priest's life is upended after performing an exorcism, bonding with a charming spirit who helps him pursue music and heal his past.",
     "releaseDate": "2025-12-25",
     "rating": 7.9,
     "episodes": [
