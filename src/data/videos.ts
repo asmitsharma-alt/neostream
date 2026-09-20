@@ -2518,7 +2518,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Mahavatar Narsimha",
     "overview": "Tyrannical demon Hiranyakashyap challenges Vishnu, proclaiming himself a god. However, his son Prahlad remains devoted to Vishnu, who appears as Narsimha to defeat the demon.",
     "releaseDate": "2025-07-25",
-    "rating": 7.4,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -2532,7 +2532,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Mahavatar Narsimha",
     "overview": "Tyrannical demon Hiranyakashyap challenges Vishnu, proclaiming himself a god. However, his son Prahlad remains devoted to Vishnu, who appears as Narsimha to defeat the demon.",
     "releaseDate": "2025-07-25",
-    "rating": 7.4,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -4352,7 +4352,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
     "overview": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
     "releaseDate": "2025-09-19",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "Anime"
   },
   {
@@ -4366,7 +4366,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
     "overview": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
     "releaseDate": "2025-09-19",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "Anime"
   },
   {
@@ -4903,7 +4903,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
     "overview": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
     "releaseDate": "2025-09-19",
-    "rating": 8.5,
+    "rating": 8.6,
     "episodes": [
       {
         "id": "1XlTIlKyde6o7AOsXzGx0L4dXhUPw0Ego",
@@ -7664,7 +7664,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/xFjk2l1SGgvrMYlFIHGiP7BfvEY.jpg",
     "overview": "Tyrannical demon Hiranyakashyap challenges Vishnu, proclaiming himself a god. However, his son Prahlad remains devoted to Vishnu, who appears as Narsimha to defeat the demon.",
     "releaseDate": "2025-07-25",
-    "rating": 7.4,
+    "rating": 7.3,
     "episodes": [
       {
         "id": "1psVmh5268suINxdJ66hzcYqTdpRGr-lz",
