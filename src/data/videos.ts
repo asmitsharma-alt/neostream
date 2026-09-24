@@ -1015,12 +1015,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "With.Love.2026.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/10ohmQZYRm_xilYEHyCvMqaCQMvwbr3oo",
     "color": "bg-[#ffafcc]",
-    "poster": "https://image.tmdb.org/t/p/w500/poVoLKLxUqsTLSntA40Po2F78dZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/fra7Gk8xHPWaY4g8p6ue0o2yKOJ.jpg",
-    "displayTitle": "From Paris with Love",
-    "overview": "James Reese has a good job as an ambassador's aid in France, but his real passion is a side gig—working in a minor role in the CIA. He would love to be a full-fledged agent and can't believe his luck when he lands an assignment with Charlie Wax. Trigger-happy Charlie soon has James crying for his desk job, but when he learns that the same guys they're trying to catch are after him, James realises that Charlie may be his only hope of survival.",
-    "releaseDate": "2010-02-04",
-    "rating": 6.5,
+    "poster": "https://image.tmdb.org/t/p/w500/zx4V17FP8oclNvOpTgs2iCCtiYk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8JMiQa0OqsCYvbNUrQIrMzwV7g2.jpg",
+    "displayTitle": "From Russia with Love",
+    "overview": "Agent 007 is back in the second installment of the James Bond series, this time battling a secret crime organization known as SPECTRE. Russians Rosa Klebb and Kronsteen are out to snatch a decoding device known as the Lektor, using the ravishing Tatiana to lure Bond into helping them. Bond willingly travels to meet Tatiana in Istanbul, where he must rely on his wits to escape with his life in a series of deadly encounters with the enemy.",
+    "releaseDate": "1963-10-10",
+    "rating": 7.1,
     "genre": "Movies"
   },
   {
@@ -1029,12 +1029,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "With.Love.2026.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1FQzvomdtlbaX7JXKByA2GqHKAWLv3nds/view?usp=drivesdk",
     "color": "bg-[#ffc8dd]",
-    "poster": "https://image.tmdb.org/t/p/w500/poVoLKLxUqsTLSntA40Po2F78dZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/fra7Gk8xHPWaY4g8p6ue0o2yKOJ.jpg",
-    "displayTitle": "From Paris with Love",
-    "overview": "James Reese has a good job as an ambassador's aid in France, but his real passion is a side gig—working in a minor role in the CIA. He would love to be a full-fledged agent and can't believe his luck when he lands an assignment with Charlie Wax. Trigger-happy Charlie soon has James crying for his desk job, but when he learns that the same guys they're trying to catch are after him, James realises that Charlie may be his only hope of survival.",
-    "releaseDate": "2010-02-04",
-    "rating": 6.5,
+    "poster": "https://image.tmdb.org/t/p/w500/zx4V17FP8oclNvOpTgs2iCCtiYk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8JMiQa0OqsCYvbNUrQIrMzwV7g2.jpg",
+    "displayTitle": "From Russia with Love",
+    "overview": "Agent 007 is back in the second installment of the James Bond series, this time battling a secret crime organization known as SPECTRE. Russians Rosa Klebb and Kronsteen are out to snatch a decoding device known as the Lektor, using the ravishing Tatiana to lure Bond into helping them. Bond willingly travels to meet Tatiana in Istanbul, where he must rely on his wits to escape with his life in a series of deadly encounters with the enemy.",
+    "releaseDate": "1963-10-10",
+    "rating": 7.1,
     "genre": "Movies"
   },
   {
@@ -1043,12 +1043,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "With.Love.2026.1080p.10Bit.HEVC.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/16yTPKHUTQVgUHz0Cl5wLx7Z4BRlnauYi",
     "color": "bg-[#90f1ef]",
-    "poster": "https://image.tmdb.org/t/p/w500/poVoLKLxUqsTLSntA40Po2F78dZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/fra7Gk8xHPWaY4g8p6ue0o2yKOJ.jpg",
-    "displayTitle": "From Paris with Love",
-    "overview": "James Reese has a good job as an ambassador's aid in France, but his real passion is a side gig—working in a minor role in the CIA. He would love to be a full-fledged agent and can't believe his luck when he lands an assignment with Charlie Wax. Trigger-happy Charlie soon has James crying for his desk job, but when he learns that the same guys they're trying to catch are after him, James realises that Charlie may be his only hope of survival.",
-    "releaseDate": "2010-02-04",
-    "rating": 6.5,
+    "poster": "https://image.tmdb.org/t/p/w500/zx4V17FP8oclNvOpTgs2iCCtiYk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8JMiQa0OqsCYvbNUrQIrMzwV7g2.jpg",
+    "displayTitle": "From Russia with Love",
+    "overview": "Agent 007 is back in the second installment of the James Bond series, this time battling a secret crime organization known as SPECTRE. Russians Rosa Klebb and Kronsteen are out to snatch a decoding device known as the Lektor, using the ravishing Tatiana to lure Bond into helping them. Bond willingly travels to meet Tatiana in Istanbul, where he must rely on his wits to escape with his life in a series of deadly encounters with the enemy.",
+    "releaseDate": "1963-10-10",
+    "rating": 7.1,
     "genre": "Movies"
   },
   {
@@ -1057,12 +1057,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "With.Love.2026.1080p.10Bit.HEVC.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1B2iXgPezka65zaAgFO4xEz4FA9NoCU-e/view?usp=drivesdk",
     "color": "bg-[#ff70a6]",
-    "poster": "https://image.tmdb.org/t/p/w500/poVoLKLxUqsTLSntA40Po2F78dZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/fra7Gk8xHPWaY4g8p6ue0o2yKOJ.jpg",
-    "displayTitle": "From Paris with Love",
-    "overview": "James Reese has a good job as an ambassador's aid in France, but his real passion is a side gig—working in a minor role in the CIA. He would love to be a full-fledged agent and can't believe his luck when he lands an assignment with Charlie Wax. Trigger-happy Charlie soon has James crying for his desk job, but when he learns that the same guys they're trying to catch are after him, James realises that Charlie may be his only hope of survival.",
-    "releaseDate": "2010-02-04",
-    "rating": 6.5,
+    "poster": "https://image.tmdb.org/t/p/w500/zx4V17FP8oclNvOpTgs2iCCtiYk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8JMiQa0OqsCYvbNUrQIrMzwV7g2.jpg",
+    "displayTitle": "From Russia with Love",
+    "overview": "Agent 007 is back in the second installment of the James Bond series, this time battling a secret crime organization known as SPECTRE. Russians Rosa Klebb and Kronsteen are out to snatch a decoding device known as the Lektor, using the ravishing Tatiana to lure Bond into helping them. Bond willingly travels to meet Tatiana in Istanbul, where he must rely on his wits to escape with his life in a series of deadly encounters with the enemy.",
+    "releaseDate": "1963-10-10",
+    "rating": 7.1,
     "genre": "Movies"
   },
   {
@@ -1160,7 +1160,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Secret Agent",
     "overview": "Brazil, 1977. Marcelo, a technology expert in his early 40s, is on the run. Hoping to reunite with his son, he travels to Recife during Carnival but soon realizes that the city is not the safe haven he was expecting.",
     "releaseDate": "2025-07-23",
-    "rating": 7.1,
+    "rating": 7.2,
     "genre": "Movies"
   },
   {
@@ -1174,7 +1174,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Secret Agent",
     "overview": "Brazil, 1977. Marcelo, a technology expert in his early 40s, is on the run. Hoping to reunite with his son, he travels to Recife during Carnival but soon realizes that the city is not the safe haven he was expecting.",
     "releaseDate": "2025-07-23",
-    "rating": 7.1,
+    "rating": 7.2,
     "genre": "Movies"
   },
   {
@@ -3204,7 +3204,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Ikkis",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
-    "rating": 6.5,
+    "rating": 6.7,
     "genre": "Movies"
   },
   {
@@ -3218,7 +3218,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Ikkis",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
-    "rating": 6.5,
+    "rating": 6.7,
     "genre": "Movies"
   },
   {
@@ -7153,14 +7153,14 @@ export const ALL_SERIES: SeriesEntry[] = [
     "id": "series-with-love",
     "type": "folder",
     "title": "With Love",
-    "displayTitle": "From Paris with Love",
+    "displayTitle": "From Russia with Love",
     "color": "bg-[#ffde00]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/poVoLKLxUqsTLSntA40Po2F78dZ.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/fra7Gk8xHPWaY4g8p6ue0o2yKOJ.jpg",
-    "overview": "James Reese has a good job as an ambassador's aid in France, but his real passion is a side gig—working in a minor role in the CIA. He would love to be a full-fledged agent and can't believe his luck when he lands an assignment with Charlie Wax. Trigger-happy Charlie soon has James crying for his desk job, but when he learns that the same guys they're trying to catch are after him, James realises that Charlie may be his only hope of survival.",
-    "releaseDate": "2010-02-04",
-    "rating": 6.5,
+    "poster": "https://image.tmdb.org/t/p/w500/zx4V17FP8oclNvOpTgs2iCCtiYk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8JMiQa0OqsCYvbNUrQIrMzwV7g2.jpg",
+    "overview": "Agent 007 is back in the second installment of the James Bond series, this time battling a secret crime organization known as SPECTRE. Russians Rosa Klebb and Kronsteen are out to snatch a decoding device known as the Lektor, using the ravishing Tatiana to lure Bond into helping them. Bond willingly travels to meet Tatiana in Istanbul, where he must rely on his wits to escape with his life in a series of deadly encounters with the enemy.",
+    "releaseDate": "1963-10-10",
+    "rating": 7.1,
     "episodes": [
       {
         "id": "10ohmQZYRm_xilYEHyCvMqaCQMvwbr3oo",
@@ -7269,7 +7269,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/eeGRpU64sIrRApjWXvTpK5Lep2K.jpg",
     "overview": "Brazil, 1977. Marcelo, a technology expert in his early 40s, is on the run. Hoping to reunite with his son, he travels to Recife during Carnival but soon realizes that the city is not the safe haven he was expecting.",
     "releaseDate": "2025-07-23",
-    "rating": 7.1,
+    "rating": 7.2,
     "episodes": [
       {
         "id": "18dJkOmGdGcTxjTL62Mgk7SSR_Kjr_Ja3",
@@ -7998,7 +7998,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wbhoYwvqgadchfMgUOfOp87QZDS.jpg",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
-    "rating": 6.5,
+    "rating": 6.7,
     "episodes": [
       {
         "id": "1YRDhMnWa0MeJ6eGawiJFGKHuM9NXipeL",
