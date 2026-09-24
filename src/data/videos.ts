@@ -250,7 +250,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Hoppers",
     "overview": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
     "releaseDate": "2026-03-04",
-    "rating": 8.2,
+    "rating": 8.1,
     "genre": "Movies"
   },
   {
@@ -6668,7 +6668,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
     "overview": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
     "releaseDate": "2026-03-04",
-    "rating": 8.2,
+    "rating": 8.1,
     "episodes": [
       {
         "id": "1n4Qii4q-lzASyFCzsnyO3BJrBwKuP00G",
