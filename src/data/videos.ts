@@ -236,7 +236,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Widow's Bay",
     "overview": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
     "releaseDate": "2026-04-28",
-    "rating": 8,
+    "rating": 8.1,
     "genre": "TV Series"
   },
   {
@@ -5099,7 +5099,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
     "overview": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
     "releaseDate": "2026-04-28",
-    "rating": 8,
+    "rating": 8.1,
     "episodes": [
       {
         "id": "1B6XtBBdrvZQig6cUrrme7w5vqEdjfNrx",
