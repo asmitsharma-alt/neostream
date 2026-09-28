@@ -82,7 +82,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Satluj",
     "overview": "Triggered by the search for his missing aunt, human rights activist Jaswant Singh Khalra takes on a broken system in a courageous fight to uncover the conspiracy behind thousands of disappearances and extrajudicial killings during the nadir of Punjab’s period of insurgency.",
     "releaseDate": "2026-07-03",
-    "rating": 7.9,
+    "rating": 8,
     "genre": "Movies"
   },
   {
@@ -236,7 +236,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Widow's Bay",
     "overview": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
     "releaseDate": "2026-04-28",
-    "rating": 8.1,
+    "rating": 8,
     "genre": "TV Series"
   },
   {
@@ -749,7 +749,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Project Hail Mary (2026) 2160p iT WEB-DL DV HDR 10bit HEVC [Hindi-Tamil-Telugu YTM DDP 5.1 + English DDPA 5.1] x265 (BYNDR-4kHDHub).mkv",
     "url": "https://drive.google.com/file/d/10kdcp1tezwgURhFSxpeElvaqGm5d2Rho/view?usp=drivesdk",
     "color": "bg-[#cdb4db]",
-    "poster": "https://image.tmdb.org/t/p/w500/AdpvqIhgaqg5JHzH3M6532XV3PG.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
     "displayTitle": "Project Hail Mary",
     "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
@@ -763,7 +763,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Project.Hail.Mary.2026.iMAX.1080p.10Bit.HEVC.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x265-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1Zo63eYHGLPxz7AYLvw30YuHtG8dmxhKp/view?usp=drivesdk",
     "color": "bg-[#a2d2ff]",
-    "poster": "https://image.tmdb.org/t/p/w500/AdpvqIhgaqg5JHzH3M6532XV3PG.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
     "displayTitle": "Project Hail Mary",
     "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
@@ -4739,7 +4739,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "SAMPLE-Project-Hail.Mary.2026.1080p.V2-iMAX.HDTC.Hindi-Line-English.ORG.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1tIrCNE6Iv7YGpTY94_C1euuPMq4ZI6D-/view?usp=drivesdk",
     "color": "bg-[#90f1ef]",
-    "poster": "https://image.tmdb.org/t/p/w500/AdpvqIhgaqg5JHzH3M6532XV3PG.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
     "displayTitle": "Project Hail Mary",
     "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
@@ -5099,7 +5099,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
     "overview": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
     "releaseDate": "2026-04-28",
-    "rating": 8.1,
+    "rating": 8,
     "episodes": [
       {
         "id": "1B6XtBBdrvZQig6cUrrme7w5vqEdjfNrx",
@@ -6576,7 +6576,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/h7VptulPVCJUIvWCE2HzXdHljkj.jpg",
     "overview": "Triggered by the search for his missing aunt, human rights activist Jaswant Singh Khalra takes on a broken system in a courageous fight to uncover the conspiracy behind thousands of disappearances and extrajudicial killings during the nadir of Punjab’s period of insurgency.",
     "releaseDate": "2026-07-03",
-    "rating": 7.9,
+    "rating": 8,
     "episodes": [
       {
         "id": "1v_IJT-ukQG2Chq8aTJqxVpNIy6tf8530",
@@ -6971,7 +6971,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "displayTitle": "Project Hail Mary",
     "color": "bg-[#ff70a6]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/AdpvqIhgaqg5JHzH3M6532XV3PG.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
     "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
     "releaseDate": "2026-03-15",
