@@ -3428,7 +3428,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "GOAT",
     "overview": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
     "releaseDate": "2026-02-11",
-    "rating": 8.1,
+    "rating": 8,
     "genre": "Movies"
   },
   {
@@ -3442,7 +3442,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "GOAT",
     "overview": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
     "releaseDate": "2026-02-11",
-    "rating": 8.1,
+    "rating": 8,
     "genre": "Movies"
   },
   {
@@ -8216,7 +8216,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/tq3h43fZy0H80vzf47MAY7R9Mxo.jpg",
     "overview": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
     "releaseDate": "2026-02-11",
-    "rating": 8.1,
+    "rating": 8,
     "episodes": [
       {
         "id": "16Ug4UKiC0CBbZe4dWEdallYhwuYZPOUr",
