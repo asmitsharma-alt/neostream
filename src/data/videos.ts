@@ -1538,7 +1538,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Stranger Things",
     "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
     "releaseDate": "2016-07-15",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "TV Series"
   },
   {
@@ -1552,7 +1552,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Stranger Things",
     "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
     "releaseDate": "2016-07-15",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "TV Series"
   },
   {
@@ -1566,7 +1566,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Stranger Things",
     "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
     "releaseDate": "2016-07-15",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "TV Series"
   },
   {
@@ -1580,7 +1580,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Stranger Things",
     "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
     "releaseDate": "2016-07-15",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "TV Series"
   },
   {
@@ -1594,7 +1594,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Stranger Things",
     "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
     "releaseDate": "2016-07-15",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "TV Series"
   },
   {
@@ -1608,7 +1608,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Stranger Things",
     "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
     "releaseDate": "2016-07-15",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "TV Series"
   },
   {
@@ -1622,7 +1622,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Stranger Things",
     "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
     "releaseDate": "2016-07-15",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "TV Series"
   },
   {
@@ -1636,7 +1636,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Stranger Things",
     "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
     "releaseDate": "2016-07-15",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "TV Series"
   },
   {
@@ -1650,7 +1650,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Stranger Things",
     "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
     "releaseDate": "2016-07-15",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "TV Series"
   },
   {
@@ -1664,7 +1664,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Stranger Things",
     "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
     "releaseDate": "2016-07-15",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "TV Series"
   },
   {
@@ -1678,7 +1678,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Stranger Things",
     "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
     "releaseDate": "2016-07-15",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "TV Series"
   },
   {
@@ -1692,7 +1692,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Stranger Things",
     "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
     "releaseDate": "2016-07-15",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "TV Series"
   },
   {
@@ -5627,7 +5627,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
     "releaseDate": "2016-07-15",
-    "rating": 8.5,
+    "rating": 8.6,
     "episodes": [
       {
         "id": "16eSRsEQHSsodzHHxK9sBgHLO7491lWfk",
