@@ -1734,7 +1734,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sentenced to Be a Hero",
     "overview": "In a world where heroism is a punishment, Xylo Forbartz, a condemned goddess killer, battles endless hordes of monstrous abominations as part of Penal Hero Unit 9004. Death is no escape, only a cycle of resurrection and relentless combat. But when Xylo encounters a mysterious new goddess, their unlikely alliance sparks a rebellion that could shatter the chains of eternal punishment.",
     "releaseDate": "2026-01-03",
-    "rating": 8.3,
+    "rating": 8.2,
     "genre": "TV Series"
   },
   {
@@ -1748,7 +1748,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sentenced to Be a Hero",
     "overview": "In a world where heroism is a punishment, Xylo Forbartz, a condemned goddess killer, battles endless hordes of monstrous abominations as part of Penal Hero Unit 9004. Death is no escape, only a cycle of resurrection and relentless combat. But when Xylo encounters a mysterious new goddess, their unlikely alliance sparks a rebellion that could shatter the chains of eternal punishment.",
     "releaseDate": "2026-01-03",
-    "rating": 8.3,
+    "rating": 8.2,
     "genre": "TV Series"
   },
   {
@@ -5738,7 +5738,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/k8uBEraJWZf9o7oJbaVHrECwvjC.jpg",
     "overview": "In a world where heroism is a punishment, Xylo Forbartz, a condemned goddess killer, battles endless hordes of monstrous abominations as part of Penal Hero Unit 9004. Death is no escape, only a cycle of resurrection and relentless combat. But when Xylo encounters a mysterious new goddess, their unlikely alliance sparks a rebellion that could shatter the chains of eternal punishment.",
     "releaseDate": "2026-01-03",
-    "rating": 8.3,
+    "rating": 8.2,
     "episodes": [
       {
         "id": "1Dbsryto3znx4qZcjLp9dD9vVP8fqjCX5",
