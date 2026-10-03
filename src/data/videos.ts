@@ -110,7 +110,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Mollywood Times",
     "overview": "Vineeth Madhavan tries hard to become Malayalam cinema's greatest horror filmmaker, but will the toxic industry affect his dream?",
     "releaseDate": "2026-06-05",
-    "rating": 6.2,
+    "rating": 6.3,
     "genre": "Movies"
   },
   {
@@ -3232,7 +3232,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Idli Kadai",
     "overview": "A simple man's search for success leads him to rediscover his roots.",
     "releaseDate": "2025-10-01",
-    "rating": 6.7,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -3246,7 +3246,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Idli Kadai",
     "overview": "A simple man's search for success leads him to rediscover his roots.",
     "releaseDate": "2025-10-01",
-    "rating": 6.7,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -6622,7 +6622,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wQwbainQ5CtPWbnwXX144rMIS4E.jpg",
     "overview": "Vineeth Madhavan tries hard to become Malayalam cinema's greatest horror filmmaker, but will the toxic industry affect his dream?",
     "releaseDate": "2026-06-05",
-    "rating": 6.2,
+    "rating": 6.3,
     "episodes": [
       {
         "id": "18OtGXIM5xbFzf-uCmQTcdCp3t5E4oArT",
@@ -8029,7 +8029,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/mXRzeWQXDdfPuT9KckNjSdiWo6Z.jpg",
     "overview": "A simple man's search for success leads him to rediscover his roots.",
     "releaseDate": "2025-10-01",
-    "rating": 6.7,
+    "rating": 6.6,
     "episodes": [
       {
         "id": "1I8KZntRrMlnQS_bQFomenk7cLvZXGCPg",
