@@ -2462,7 +2462,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Maranamass",
     "overview": "An unlikely group of people become trapped on a bus with a man they do not realise is the serial killer terrorising their community.",
     "releaseDate": "2025-04-10",
-    "rating": 6,
+    "rating": 5.9,
     "genre": "Movies"
   },
   {
@@ -2476,7 +2476,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Maranamass",
     "overview": "An unlikely group of people become trapped on a bus with a man they do not realise is the serial killer terrorising their community.",
     "releaseDate": "2025-04-10",
-    "rating": 6,
+    "rating": 5.9,
     "genre": "Movies"
   },
   {
@@ -3204,7 +3204,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Ikkis",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
-    "rating": 6.7,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -3218,7 +3218,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Ikkis",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
-    "rating": 6.7,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -3288,7 +3288,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Homebound",
     "overview": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
     "releaseDate": "2025-09-26",
-    "rating": 7.7,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -3302,7 +3302,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Homebound",
     "overview": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
     "releaseDate": "2025-09-26",
-    "rating": 7.7,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -3316,7 +3316,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Homebound",
     "overview": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
     "releaseDate": "2025-09-26",
-    "rating": 7.7,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -3330,7 +3330,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Homebound",
     "overview": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
     "releaseDate": "2025-09-26",
-    "rating": 7.7,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -4100,7 +4100,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhadak 2",
     "overview": "When Neelesh, an idealistic law student from a marginalised section of society, steps into a prestigious institution, he is thrust into a world that doesn't reflect his own. His friendship with Vidhi offers hope-until a wave of tragedy exposes the deep-rooted hierarchies he tried to outrun. He must confront the invisible forces that shape who we are allowed to become and who we are allowed to love.",
     "releaseDate": "2025-08-01",
-    "rating": 7,
+    "rating": 6.9,
     "genre": "Movies"
   },
   {
@@ -4114,7 +4114,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhadak 2",
     "overview": "When Neelesh, an idealistic law student from a marginalised section of society, steps into a prestigious institution, he is thrust into a world that doesn't reflect his own. His friendship with Vidhi offers hope-until a wave of tragedy exposes the deep-rooted hierarchies he tried to outrun. He must confront the invisible forces that shape who we are allowed to become and who we are allowed to love.",
     "releaseDate": "2025-08-01",
-    "rating": 7,
+    "rating": 6.9,
     "genre": "Movies"
   },
   {
@@ -4128,7 +4128,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhadak 2",
     "overview": "When Neelesh, an idealistic law student from a marginalised section of society, steps into a prestigious institution, he is thrust into a world that doesn't reflect his own. His friendship with Vidhi offers hope-until a wave of tragedy exposes the deep-rooted hierarchies he tried to outrun. He must confront the invisible forces that shape who we are allowed to become and who we are allowed to love.",
     "releaseDate": "2025-08-01",
-    "rating": 7,
+    "rating": 6.9,
     "genre": "Movies"
   },
   {
@@ -4142,7 +4142,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhadak 2",
     "overview": "When Neelesh, an idealistic law student from a marginalised section of society, steps into a prestigious institution, he is thrust into a world that doesn't reflect his own. His friendship with Vidhi offers hope-until a wave of tragedy exposes the deep-rooted hierarchies he tried to outrun. He must confront the invisible forces that shape who we are allowed to become and who we are allowed to love.",
     "releaseDate": "2025-08-01",
-    "rating": 7,
+    "rating": 6.9,
     "genre": "Movies"
   },
   {
@@ -7602,7 +7602,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/hzUZ7MQjLhI3ucx33gPSgV9mMW1.jpg",
     "overview": "An unlikely group of people become trapped on a bus with a man they do not realise is the serial killer terrorising their community.",
     "releaseDate": "2025-04-10",
-    "rating": 6,
+    "rating": 5.9,
     "episodes": [
       {
         "id": "1aiBSMpHGcrL2z0JXDgARQO1P2puIiHli",
@@ -7998,7 +7998,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wbhoYwvqgadchfMgUOfOp87QZDS.jpg",
     "overview": "Second Lieutenant and India's youngest Param Vir Chakra recipient, Arun Khetarpal, gave his life fighting for his battalion and the country during the 1971 Battle of Basantar. Ikkis also takes a reflective look at the futility of war through the eyes of Khetarpal's father, who visits his ancestral home in Sargodha and Alma Mater for reunion, which now happens to be in post-partition Pakistan, 30 years later.",
     "releaseDate": "2026-01-01",
-    "rating": 6.7,
+    "rating": 6.6,
     "episodes": [
       {
         "id": "1YRDhMnWa0MeJ6eGawiJFGKHuM9NXipeL",
@@ -8091,7 +8091,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/1DBF16ooV12ZjBgy0pNPwyxOOid.jpg",
     "overview": "Two childhood friends from a small North Indian village chase a police job that promises them the dignity they’ve long been denied. But as they inch closer to their dream, mounting desperation threatens the bond that holds them together.",
     "releaseDate": "2025-09-26",
-    "rating": 7.7,
+    "rating": 7.8,
     "episodes": [
       {
         "id": "1X88g9Ga4yag-IVKEAE9QwTWRIayhUQCI",
@@ -8480,7 +8480,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/t2lCQMpEIpXKRAFksNEQzAPIF4r.jpg",
     "overview": "When Neelesh, an idealistic law student from a marginalised section of society, steps into a prestigious institution, he is thrust into a world that doesn't reflect his own. His friendship with Vidhi offers hope-until a wave of tragedy exposes the deep-rooted hierarchies he tried to outrun. He must confront the invisible forces that shape who we are allowed to become and who we are allowed to love.",
     "releaseDate": "2025-08-01",
-    "rating": 7,
+    "rating": 6.9,
     "episodes": [
       {
         "id": "1zx8x06MgmSpd4gHD1w4T0ZL7LSrTVnE2",
