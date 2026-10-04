@@ -2756,7 +2756,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jolly LLB 3",
     "overview": "The third part of the Jolly LLB trilogy brings back Jagdish Tyagi and Jagdishwar Mishra for the biggest face-off as penurious widow Janki Devi Solanki awaits justice against business tycoon Haribhai Khaitan in a satire on the judiciary, justice and the gulf between the privileged and the people on the other side of the spectrum.",
     "releaseDate": "2025-09-19",
-    "rating": 6.6,
+    "rating": 6.5,
     "genre": "Movies"
   },
   {
@@ -2770,7 +2770,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jolly LLB 3",
     "overview": "The third part of the Jolly LLB trilogy brings back Jagdish Tyagi and Jagdishwar Mishra for the biggest face-off as penurious widow Janki Devi Solanki awaits justice against business tycoon Haribhai Khaitan in a satire on the judiciary, justice and the gulf between the privileged and the people on the other side of the spectrum.",
     "releaseDate": "2025-09-19",
-    "rating": 6.6,
+    "rating": 6.5,
     "genre": "Movies"
   },
   {
@@ -2784,7 +2784,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.3,
+    "rating": 5.1,
     "genre": "Movies"
   },
   {
@@ -2798,7 +2798,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.3,
+    "rating": 5.1,
     "genre": "Movies"
   },
   {
@@ -2812,7 +2812,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.3,
+    "rating": 5.1,
     "genre": "Movies"
   },
   {
@@ -2826,7 +2826,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.3,
+    "rating": 5.1,
     "genre": "Movies"
   },
   {
@@ -3232,7 +3232,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Idli Kadai",
     "overview": "A simple man's search for success leads him to rediscover his roots.",
     "releaseDate": "2025-10-01",
-    "rating": 6.6,
+    "rating": 6.5,
     "genre": "Movies"
   },
   {
@@ -3246,7 +3246,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Idli Kadai",
     "overview": "A simple man's search for success leads him to rediscover his roots.",
     "releaseDate": "2025-10-01",
-    "rating": 6.6,
+    "rating": 6.5,
     "genre": "Movies"
   },
   {
@@ -3260,7 +3260,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Hridayapoorvam",
     "overview": "Sandeep, a middle-aged bachelor who recently got a heart transplant, travels to Pune to attend the engagement of his heart-donor’s daughter, Haritha. Her engagement gets broken and Sandeep injures his back on the same day, forcing him to stay back in Pune for a few weeks, in his heart-donor’s house – who was an adventurous Colonel.",
     "releaseDate": "2025-08-28",
-    "rating": 6.8,
+    "rating": 6.7,
     "genre": "Movies"
   },
   {
@@ -3274,7 +3274,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Hridayapoorvam",
     "overview": "Sandeep, a middle-aged bachelor who recently got a heart transplant, travels to Pune to attend the engagement of his heart-donor’s daughter, Haritha. Her engagement gets broken and Sandeep injures his back on the same day, forcing him to stay back in Pune for a few weeks, in his heart-donor’s house – who was an adventurous Colonel.",
     "releaseDate": "2025-08-28",
-    "rating": 6.8,
+    "rating": 6.7,
     "genre": "Movies"
   },
   {
@@ -4520,7 +4520,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Aaromaley",
     "overview": "Ajith, a romantic dreamer faces reality when forced to work at a matchmaking agency under Anjali,a pragmatic, grounded woman, devoid of dreamy illusions. Their conflicting ideologies become the foundation of a relationship that’s as charming as it is unfiltered.",
     "releaseDate": "2025-11-07",
-    "rating": 6.7,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -4534,7 +4534,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Aaromaley",
     "overview": "Ajith, a romantic dreamer faces reality when forced to work at a matchmaking agency under Anjali,a pragmatic, grounded woman, devoid of dreamy illusions. Their conflicting ideologies become the foundation of a relationship that’s as charming as it is unfiltered.",
     "releaseDate": "2025-11-07",
-    "rating": 6.7,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -7920,7 +7920,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/gC1kJpDPtaogbq7N543si20jC0w.jpg",
     "overview": "The third part of the Jolly LLB trilogy brings back Jagdish Tyagi and Jagdishwar Mishra for the biggest face-off as penurious widow Janki Devi Solanki awaits justice against business tycoon Haribhai Khaitan in a satire on the judiciary, justice and the gulf between the privileged and the people on the other side of the spectrum.",
     "releaseDate": "2025-09-19",
-    "rating": 6.6,
+    "rating": 6.5,
     "episodes": [
       {
         "id": "17Q7VysJjT9vHiAzxiAltqFqk7ySDqJaV",
@@ -7951,7 +7951,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.3,
+    "rating": 5.1,
     "episodes": [
       {
         "id": "1zyKdPixVwd0jDegdE-aZGzGdaav2DofZ",
@@ -8029,7 +8029,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/mXRzeWQXDdfPuT9KckNjSdiWo6Z.jpg",
     "overview": "A simple man's search for success leads him to rediscover his roots.",
     "releaseDate": "2025-10-01",
-    "rating": 6.6,
+    "rating": 6.5,
     "episodes": [
       {
         "id": "1I8KZntRrMlnQS_bQFomenk7cLvZXGCPg",
@@ -8060,7 +8060,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/7HATFCB88pCbTyFytbUM48aZtpy.jpg",
     "overview": "Sandeep, a middle-aged bachelor who recently got a heart transplant, travels to Pune to attend the engagement of his heart-donor’s daughter, Haritha. Her engagement gets broken and Sandeep injures his back on the same day, forcing him to stay back in Pune for a few weeks, in his heart-donor’s house – who was an adventurous Colonel.",
     "releaseDate": "2025-08-28",
-    "rating": 6.8,
+    "rating": 6.7,
     "episodes": [
       {
         "id": "1SqKfjN10VVjxsGPgWwFcG3s5H9CLwJQd",
@@ -8774,7 +8774,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/sBkt74K37VWbsAyuNe6Rk8PBvLm.jpg",
     "overview": "Ajith, a romantic dreamer faces reality when forced to work at a matchmaking agency under Anjali,a pragmatic, grounded woman, devoid of dreamy illusions. Their conflicting ideologies become the foundation of a relationship that’s as charming as it is unfiltered.",
     "releaseDate": "2025-11-07",
-    "rating": 6.7,
+    "rating": 6.6,
     "episodes": [
       {
         "id": "1_PLDsOhZ65Ld4mmJ4fTdJlu1gtoAUt2g",
