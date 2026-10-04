@@ -2700,7 +2700,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Kennedy",
     "overview": "An insomniac former cop, Kennedy has been presumed dead for years. Yet, in secret, he continues to serve a corrupt system while seeking redemption. Halfway between thriller and film noir, Kennedy chronicles a violent and bloody vendetta in the dark streets of Mumbai. At the rate of the murders, Kennedy's character reveals itself more and more and sinks into a spiral that seems to have no way out.",
     "releaseDate": "2023-05-24",
-    "rating": 6.4,
+    "rating": 6.3,
     "genre": "Movies"
   },
   {
@@ -2714,7 +2714,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Kennedy",
     "overview": "An insomniac former cop, Kennedy has been presumed dead for years. Yet, in secret, he continues to serve a corrupt system while seeking redemption. Halfway between thriller and film noir, Kennedy chronicles a violent and bloody vendetta in the dark streets of Mumbai. At the rate of the murders, Kennedy's character reveals itself more and more and sinks into a spiral that seems to have no way out.",
     "releaseDate": "2023-05-24",
-    "rating": 6.4,
+    "rating": 6.3,
     "genre": "Movies"
   },
   {
@@ -7858,7 +7858,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/AspsIxsgWYlV2hL2WD2FHQo9eVe.jpg",
     "overview": "An insomniac former cop, Kennedy has been presumed dead for years. Yet, in secret, he continues to serve a corrupt system while seeking redemption. Halfway between thriller and film noir, Kennedy chronicles a violent and bloody vendetta in the dark streets of Mumbai. At the rate of the murders, Kennedy's character reveals itself more and more and sinks into a spiral that seems to have no way out.",
     "releaseDate": "2023-05-24",
-    "rating": 6.4,
+    "rating": 6.3,
     "episodes": [
       {
         "id": "1OcBJWoaYZOtRwgLStbz4rgSZwBKi6MYb",
