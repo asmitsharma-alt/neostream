@@ -796,7 +796,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Love Insurance Kompany",
     "overview": "In 2040, an app premised on ensuring romance for all is used widely by the population. When the voice behind the app's AI realizes its misconception to true love, he embarks on a quest to prove that love does not come from a screen.",
     "releaseDate": "2026-04-10",
-    "rating": 4.5,
+    "rating": 4.2,
     "genre": "Movies"
   },
   {
@@ -2546,7 +2546,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Madharaasi",
     "overview": "A man with a psychological disorder overcomes trauma and confronts his nemesis in a fast-paced action film with romance and unique elements, exploring themes of resilience and redemption.",
     "releaseDate": "2025-09-04",
-    "rating": 6.9,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -2560,7 +2560,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Madharaasi",
     "overview": "A man with a psychological disorder overcomes trauma and confronts his nemesis in a fast-paced action film with romance and unique elements, exploring themes of resilience and redemption.",
     "releaseDate": "2025-09-04",
-    "rating": 6.9,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -7014,7 +7014,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/woos7rldBAKG99HmcbNZNpMjwNk.jpg",
     "overview": "In 2040, an app premised on ensuring romance for all is used widely by the population. When the voice behind the app's AI realizes its misconception to true love, he embarks on a quest to prove that love does not come from a screen.",
     "releaseDate": "2026-04-10",
-    "rating": 4.5,
+    "rating": 4.2,
     "episodes": [
       {
         "id": "1wM52nAg3HZCLrgJHAPp9ox4DJnc-W6v7",
@@ -7695,7 +7695,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/nmPzYjRPAd3iVOgrLXlvh6HuvRN.jpg",
     "overview": "A man with a psychological disorder overcomes trauma and confronts his nemesis in a fast-paced action film with romance and unique elements, exploring themes of resilience and redemption.",
     "releaseDate": "2025-09-04",
-    "rating": 6.9,
+    "rating": 6.8,
     "episodes": [
       {
         "id": "1A8FkaulQzTyDmectRU3Ih5Ipoi0yjC2Z",
