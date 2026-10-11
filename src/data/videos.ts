@@ -3988,7 +3988,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Doraemon the Movie: Nobita's Earth Symphony",
     "overview": "When a malevolent entity intent on eradicating music from the world surfaces, Nobita and his friends must unite with supernatural companions to safeguard the planet.",
     "releaseDate": "2024-03-01",
-    "rating": 6.7,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -4002,7 +4002,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Doraemon the Movie: Nobita's Earth Symphony",
     "overview": "When a malevolent entity intent on eradicating music from the world surfaces, Nobita and his friends must unite with supernatural companions to safeguard the planet.",
     "releaseDate": "2024-03-01",
-    "rating": 6.7,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -4417,12 +4417,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "BadAss-RaviKumar.2025.1080p.Hindi.DS4K.WEB-DL.5.1.HC-ESub.x264-HDHub4u.Tv",
     "url": "https://drive.google.com/drive/folders/1ghRevlGesH59bDHhVpBZD3JtZMtY2lRc",
     "color": "bg-[#ff70a6]",
-    "poster": "https://image.tmdb.org/t/p/w500/kqdb3ffSsyRlRjddG0XPpssy5ok.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uw8XD7pck9LChp1QbNuTzMY7YuT.jpg",
-    "displayTitle": "Badass Ravi Kumar",
-    "overview": "The Xpose franchise now goes to the next level  with Himesh Reshammiya doing a spin off from his iconic character Ravi Kumar.\r A rogue cop takes on a dangerous crime syndicate, using his own over-the-top methods to deliver justice in a high-octane, stylized action world.",
-    "releaseDate": "2025-02-07",
-    "rating": 4.8,
+    "poster": null,
+    "backdrop": null,
+    "displayTitle": "Badass-ravikumar",
+    "overview": "",
+    "releaseDate": "2025-01-01",
+    "rating": null,
     "genre": "Movies"
   },
   {
@@ -4431,12 +4431,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "BadAss-RaviKumar.2025.1080p.Hindi.DS4K.WEB-DL.5.1.HC-ESub.x264-HDHub4u.Tv.mkv",
     "url": "https://drive.google.com/file/d/17r7rjZYw8ladb9g-OFtw05aZcUUSLVHb/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
-    "poster": "https://image.tmdb.org/t/p/w500/kqdb3ffSsyRlRjddG0XPpssy5ok.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uw8XD7pck9LChp1QbNuTzMY7YuT.jpg",
-    "displayTitle": "Badass Ravi Kumar",
-    "overview": "The Xpose franchise now goes to the next level  with Himesh Reshammiya doing a spin off from his iconic character Ravi Kumar.\r A rogue cop takes on a dangerous crime syndicate, using his own over-the-top methods to deliver justice in a high-octane, stylized action world.",
-    "releaseDate": "2025-02-07",
-    "rating": 4.8,
+    "poster": null,
+    "backdrop": null,
+    "displayTitle": "Badass-ravikumar",
+    "overview": "",
+    "releaseDate": "2025-01-01",
+    "rating": null,
     "genre": "Movies"
   },
   {
@@ -8402,7 +8402,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/Z3mSxuPRNiFYxf1LBoGz3YrJzC.jpg",
     "overview": "When a malevolent entity intent on eradicating music from the world surfaces, Nobita and his friends must unite with supernatural companions to safeguard the planet.",
     "releaseDate": "2024-03-01",
-    "rating": 6.7,
+    "rating": 6.8,
     "episodes": [
       {
         "id": "1LC_mF4tFTz278DT9NhQ06bIRGzlasV42",
@@ -8636,14 +8636,14 @@ export const ALL_SERIES: SeriesEntry[] = [
     "id": "series-badass-ravikumar",
     "type": "folder",
     "title": "Badass-ravikumar",
-    "displayTitle": "Badass Ravi Kumar",
+    "displayTitle": "Badass-ravikumar",
     "color": "bg-[#bde0fe]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/kqdb3ffSsyRlRjddG0XPpssy5ok.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uw8XD7pck9LChp1QbNuTzMY7YuT.jpg",
-    "overview": "The Xpose franchise now goes to the next level  with Himesh Reshammiya doing a spin off from his iconic character Ravi Kumar.\r A rogue cop takes on a dangerous crime syndicate, using his own over-the-top methods to deliver justice in a high-octane, stylized action world.",
-    "releaseDate": "2025-02-07",
-    "rating": 4.8,
+    "poster": null,
+    "backdrop": null,
+    "overview": "",
+    "releaseDate": "2025-01-01",
+    "rating": null,
     "episodes": [
       {
         "id": "1ghRevlGesH59bDHhVpBZD3JtZMtY2lRc",
