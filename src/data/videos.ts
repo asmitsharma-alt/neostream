@@ -1762,7 +1762,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sarvam Maya",
     "overview": "An atheist priest's life is upended after performing an exorcism, bonding with a charming spirit who helps him pursue music and heal his past.",
     "releaseDate": "2025-12-25",
-    "rating": 7.9,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -1776,7 +1776,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sarvam Maya",
     "overview": "An atheist priest's life is upended after performing an exorcism, bonding with a charming spirit who helps him pursue music and heal his past.",
     "releaseDate": "2025-12-25",
-    "rating": 7.9,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -3424,7 +3424,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/drive/folders/16Ug4UKiC0CBbZe4dWEdallYhwuYZPOUr",
     "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/tq3h43fZy0H80vzf47MAY7R9Mxo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg",
     "displayTitle": "GOAT",
     "overview": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
     "releaseDate": "2026-02-11",
@@ -3438,7 +3438,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/18tvztU9HoZa2a0fhRnU_1CHU3PCEtMZx/view?usp=drivesdk",
     "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/tq3h43fZy0H80vzf47MAY7R9Mxo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg",
     "displayTitle": "GOAT",
     "overview": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
     "releaseDate": "2026-02-11",
@@ -7462,7 +7462,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/6Zn4PaLwLHFJ2bw7s6B10fHiuAD.jpg",
     "overview": "An atheist priest's life is upended after performing an exorcism, bonding with a charming spirit who helps him pursue music and heal his past.",
     "releaseDate": "2025-12-25",
-    "rating": 7.9,
+    "rating": 7.8,
     "episodes": [
       {
         "id": "1IFqEPOkbkq71uHyYOo1TFc5-v1eMyATJ",
@@ -8213,7 +8213,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#a2d2ff]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/tq3h43fZy0H80vzf47MAY7R9Mxo.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg",
     "overview": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
     "releaseDate": "2026-02-11",
     "rating": 8,
