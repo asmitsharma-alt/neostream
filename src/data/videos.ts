@@ -1160,7 +1160,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Secret Agent",
     "overview": "Brazil, 1977. Marcelo, a technology expert in his early 40s, is on the run. Hoping to reunite with his son, he travels to Recife during Carnival but soon realizes that the city is not the safe haven he was expecting.",
     "releaseDate": "2025-07-23",
-    "rating": 7.1,
+    "rating": 7.2,
     "genre": "Movies"
   },
   {
@@ -1174,7 +1174,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Secret Agent",
     "overview": "Brazil, 1977. Marcelo, a technology expert in his early 40s, is on the run. Hoping to reunite with his son, he travels to Recife during Carnival but soon realizes that the city is not the safe haven he was expecting.",
     "releaseDate": "2025-07-23",
-    "rating": 7.1,
+    "rating": 7.2,
     "genre": "Movies"
   },
   {
@@ -4688,7 +4688,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "3BHK",
     "overview": "A middle-class family battles financial hurdles and personal setbacks while pursuing their dream of owning a home in the bustling city.",
     "releaseDate": "2025-07-04",
-    "rating": 7,
+    "rating": 7.1,
     "genre": "Movies"
   },
   {
@@ -4702,7 +4702,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "3BHK",
     "overview": "A middle-class family battles financial hurdles and personal setbacks while pursuing their dream of owning a home in the bustling city.",
     "releaseDate": "2025-07-04",
-    "rating": 7,
+    "rating": 7.1,
     "genre": "Movies"
   },
   {
@@ -7269,7 +7269,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/eeGRpU64sIrRApjWXvTpK5Lep2K.jpg",
     "overview": "Brazil, 1977. Marcelo, a technology expert in his early 40s, is on the run. Hoping to reunite with his son, he travels to Recife during Carnival but soon realizes that the city is not the safe haven he was expecting.",
     "releaseDate": "2025-07-23",
-    "rating": 7.1,
+    "rating": 7.2,
     "episodes": [
       {
         "id": "18dJkOmGdGcTxjTL62Mgk7SSR_Kjr_Ja3",
@@ -8805,7 +8805,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/kCC8cxu23zctMenwXIS3EC2hJnn.jpg",
     "overview": "A middle-class family battles financial hurdles and personal setbacks while pursuing their dream of owning a home in the bustling city.",
     "releaseDate": "2025-07-04",
-    "rating": 7,
+    "rating": 7.1,
     "episodes": [
       {
         "id": "1pp0Gsr3mgkYZs5s2ANk1OJhwi7ypUXu1",
