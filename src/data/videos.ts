@@ -1160,7 +1160,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Secret Agent",
     "overview": "Brazil, 1977. Marcelo, a technology expert in his early 40s, is on the run. Hoping to reunite with his son, he travels to Recife during Carnival but soon realizes that the city is not the safe haven he was expecting.",
     "releaseDate": "2025-07-23",
-    "rating": 7.2,
+    "rating": 7.1,
     "genre": "Movies"
   },
   {
@@ -1174,7 +1174,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Secret Agent",
     "overview": "Brazil, 1977. Marcelo, a technology expert in his early 40s, is on the run. Hoping to reunite with his son, he travels to Recife during Carnival but soon realizes that the city is not the safe haven he was expecting.",
     "releaseDate": "2025-07-23",
-    "rating": 7.2,
+    "rating": 7.1,
     "genre": "Movies"
   },
   {
@@ -1762,7 +1762,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sarvam Maya",
     "overview": "An atheist priest's life is upended after performing an exorcism, bonding with a charming spirit who helps him pursue music and heal his past.",
     "releaseDate": "2025-12-25",
-    "rating": 7.8,
+    "rating": 7.9,
     "genre": "Movies"
   },
   {
@@ -1776,7 +1776,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sarvam Maya",
     "overview": "An atheist priest's life is upended after performing an exorcism, bonding with a charming spirit who helps him pursue music and heal his past.",
     "releaseDate": "2025-12-25",
-    "rating": 7.8,
+    "rating": 7.9,
     "genre": "Movies"
   },
   {
@@ -7269,7 +7269,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/eeGRpU64sIrRApjWXvTpK5Lep2K.jpg",
     "overview": "Brazil, 1977. Marcelo, a technology expert in his early 40s, is on the run. Hoping to reunite with his son, he travels to Recife during Carnival but soon realizes that the city is not the safe haven he was expecting.",
     "releaseDate": "2025-07-23",
-    "rating": 7.2,
+    "rating": 7.1,
     "episodes": [
       {
         "id": "18dJkOmGdGcTxjTL62Mgk7SSR_Kjr_Ja3",
@@ -7462,7 +7462,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/6Zn4PaLwLHFJ2bw7s6B10fHiuAD.jpg",
     "overview": "An atheist priest's life is upended after performing an exorcism, bonding with a charming spirit who helps him pursue music and heal his past.",
     "releaseDate": "2025-12-25",
-    "rating": 7.8,
+    "rating": 7.9,
     "episodes": [
       {
         "id": "1IFqEPOkbkq71uHyYOo1TFc5-v1eMyATJ",
