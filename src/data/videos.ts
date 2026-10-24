@@ -2784,7 +2784,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.2,
+    "rating": 5,
     "genre": "Movies"
   },
   {
@@ -2798,7 +2798,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.2,
+    "rating": 5,
     "genre": "Movies"
   },
   {
@@ -2812,7 +2812,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.2,
+    "rating": 5,
     "genre": "Movies"
   },
   {
@@ -2826,7 +2826,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.2,
+    "rating": 5,
     "genre": "Movies"
   },
   {
@@ -4520,7 +4520,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Aaromaley",
     "overview": "Ajith, a romantic dreamer faces reality when forced to work at a matchmaking agency under Anjali,a pragmatic, grounded woman, devoid of dreamy illusions. Their conflicting ideologies become the foundation of a relationship that’s as charming as it is unfiltered.",
     "releaseDate": "2025-11-07",
-    "rating": 6.7,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -4534,7 +4534,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Aaromaley",
     "overview": "Ajith, a romantic dreamer faces reality when forced to work at a matchmaking agency under Anjali,a pragmatic, grounded woman, devoid of dreamy illusions. Their conflicting ideologies become the foundation of a relationship that’s as charming as it is unfiltered.",
     "releaseDate": "2025-11-07",
-    "rating": 6.7,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -7951,7 +7951,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.2,
+    "rating": 5,
     "episodes": [
       {
         "id": "1zyKdPixVwd0jDegdE-aZGzGdaav2DofZ",
@@ -8774,7 +8774,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/sBkt74K37VWbsAyuNe6Rk8PBvLm.jpg",
     "overview": "Ajith, a romantic dreamer faces reality when forced to work at a matchmaking agency under Anjali,a pragmatic, grounded woman, devoid of dreamy illusions. Their conflicting ideologies become the foundation of a relationship that’s as charming as it is unfiltered.",
     "releaseDate": "2025-11-07",
-    "rating": 6.7,
+    "rating": 6.8,
     "episodes": [
       {
         "id": "1_PLDsOhZ65Ld4mmJ4fTdJlu1gtoAUt2g",
