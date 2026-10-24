@@ -2546,7 +2546,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Madharaasi",
     "overview": "A man with a psychological disorder overcomes trauma and confronts his nemesis in a fast-paced action film with romance and unique elements, exploring themes of resilience and redemption.",
     "releaseDate": "2025-09-04",
-    "rating": 6.8,
+    "rating": 6.9,
     "genre": "Movies"
   },
   {
@@ -2560,7 +2560,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Madharaasi",
     "overview": "A man with a psychological disorder overcomes trauma and confronts his nemesis in a fast-paced action film with romance and unique elements, exploring themes of resilience and redemption.",
     "releaseDate": "2025-09-04",
-    "rating": 6.8,
+    "rating": 6.9,
     "genre": "Movies"
   },
   {
@@ -7695,7 +7695,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/nmPzYjRPAd3iVOgrLXlvh6HuvRN.jpg",
     "overview": "A man with a psychological disorder overcomes trauma and confronts his nemesis in a fast-paced action film with romance and unique elements, exploring themes of resilience and redemption.",
     "releaseDate": "2025-09-04",
-    "rating": 6.8,
+    "rating": 6.9,
     "episodes": [
       {
         "id": "1A8FkaulQzTyDmectRU3Ih5Ipoi0yjC2Z",
