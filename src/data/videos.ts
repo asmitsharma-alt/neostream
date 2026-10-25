@@ -4520,7 +4520,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Aaromaley",
     "overview": "Ajith, a romantic dreamer faces reality when forced to work at a matchmaking agency under Anjali,a pragmatic, grounded woman, devoid of dreamy illusions. Their conflicting ideologies become the foundation of a relationship that’s as charming as it is unfiltered.",
     "releaseDate": "2025-11-07",
-    "rating": 6.8,
+    "rating": 6.9,
     "genre": "Movies"
   },
   {
@@ -4534,7 +4534,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Aaromaley",
     "overview": "Ajith, a romantic dreamer faces reality when forced to work at a matchmaking agency under Anjali,a pragmatic, grounded woman, devoid of dreamy illusions. Their conflicting ideologies become the foundation of a relationship that’s as charming as it is unfiltered.",
     "releaseDate": "2025-11-07",
-    "rating": 6.8,
+    "rating": 6.9,
     "genre": "Movies"
   },
   {
@@ -8774,7 +8774,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/sBkt74K37VWbsAyuNe6Rk8PBvLm.jpg",
     "overview": "Ajith, a romantic dreamer faces reality when forced to work at a matchmaking agency under Anjali,a pragmatic, grounded woman, devoid of dreamy illusions. Their conflicting ideologies become the foundation of a relationship that’s as charming as it is unfiltered.",
     "releaseDate": "2025-11-07",
-    "rating": 6.8,
+    "rating": 6.9,
     "episodes": [
       {
         "id": "1_PLDsOhZ65Ld4mmJ4fTdJlu1gtoAUt2g",
