@@ -796,7 +796,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Love Insurance Kompany",
     "overview": "In 2040, an app premised on ensuring romance for all is used widely by the population. When the voice behind the app's AI realizes its misconception to true love, he embarks on a quest to prove that love does not come from a screen.",
     "releaseDate": "2026-04-10",
-    "rating": 4.2,
+    "rating": 4,
     "genre": "Movies"
   },
   {
@@ -1496,7 +1496,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Bengal Files",
     "overview": "A criminal investigator uncovers a web of corruption during a missing person investigation, while a figure connected to the case reflects on the communal violence which broke out ahead of India's partition.",
     "releaseDate": "2025-09-05",
-    "rating": 5.9,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -1510,7 +1510,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Bengal Files",
     "overview": "A criminal investigator uncovers a web of corruption during a missing person investigation, while a figure connected to the case reflects on the communal violence which broke out ahead of India's partition.",
     "releaseDate": "2025-09-05",
-    "rating": 5.9,
+    "rating": 6.1,
     "genre": "Movies"
   },
   {
@@ -7014,7 +7014,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/woos7rldBAKG99HmcbNZNpMjwNk.jpg",
     "overview": "In 2040, an app premised on ensuring romance for all is used widely by the population. When the voice behind the app's AI realizes its misconception to true love, he embarks on a quest to prove that love does not come from a screen.",
     "releaseDate": "2026-04-10",
-    "rating": 4.2,
+    "rating": 4,
     "episodes": [
       {
         "id": "1wM52nAg3HZCLrgJHAPp9ox4DJnc-W6v7",
@@ -7362,7 +7362,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/ncvfuh7OZG46Ohiw73RQfKVNecO.jpg",
     "overview": "A criminal investigator uncovers a web of corruption during a missing person investigation, while a figure connected to the case reflects on the communal violence which broke out ahead of India's partition.",
     "releaseDate": "2025-09-05",
-    "rating": 5.9,
+    "rating": 6.1,
     "episodes": [
       {
         "id": "119qdq-gK_pBwARkwAYjZ0dh2fzwv6bUI",
