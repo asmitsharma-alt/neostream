@@ -866,7 +866,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Nukkad Naatak",
     "overview": "After being caught robbing the college canteen, best friends Molshri and Shivang are expelled. To be reinstated, they must enroll five children from an impoverished slum into a local school.",
     "releaseDate": "2026-02-27",
-    "rating": null,
+    "rating": 10,
     "genre": "Movies"
   },
   {
@@ -3904,7 +3904,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Eko",
     "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
     "releaseDate": "2025-11-21",
-    "rating": 7.3,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -3918,7 +3918,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Eko",
     "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
     "releaseDate": "2025-11-21",
-    "rating": 7.3,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -7060,7 +7060,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/mvPs3asYSbVYobQAMw7kDaQQsxO.jpg",
     "overview": "After being caught robbing the college canteen, best friends Molshri and Shivang are expelled. To be reinstated, they must enroll five children from an impoverished slum into a local school.",
     "releaseDate": "2026-02-27",
-    "rating": null,
+    "rating": 10,
     "episodes": [
       {
         "id": "1UrrctYBzRnc94iw7Rj-JNcvIY2v07aX0",
@@ -8309,7 +8309,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/1NegG8bZRn3Fc1wluAbMeR19rym.jpg",
     "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
     "releaseDate": "2025-11-21",
-    "rating": 7.3,
+    "rating": 7.4,
     "episodes": [
       {
         "id": "1dJ-m2hiKbM9lUR4KJNQ4yA50ulKAToAK",
