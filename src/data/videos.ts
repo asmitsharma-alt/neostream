@@ -2728,7 +2728,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Kalamkaval",
     "overview": "Early 2010s. A routine Kerala Police inquiry in the quiet village of Kottayikonam takes an unexpected turn when a trail of seemingly minor clues unravels into a string of disturbing cases. The investigation soon crosses into Tamil Nadu, revealing unsolved mysteries that have lingered for years.",
     "releaseDate": "2025-12-05",
-    "rating": 6.4,
+    "rating": 6.3,
     "genre": "Movies"
   },
   {
@@ -2742,7 +2742,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Kalamkaval",
     "overview": "Early 2010s. A routine Kerala Police inquiry in the quiet village of Kottayikonam takes an unexpected turn when a trail of seemingly minor clues unravels into a string of disturbing cases. The investigation soon crosses into Tamil Nadu, revealing unsolved mysteries that have lingered for years.",
     "releaseDate": "2025-12-05",
-    "rating": 6.4,
+    "rating": 6.3,
     "genre": "Movies"
   },
   {
@@ -7889,7 +7889,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/iF0gpj1HFRCi7VcWnJTg90ApYBW.jpg",
     "overview": "Early 2010s. A routine Kerala Police inquiry in the quiet village of Kottayikonam takes an unexpected turn when a trail of seemingly minor clues unravels into a string of disturbing cases. The investigation soon crosses into Tamil Nadu, revealing unsolved mysteries that have lingered for years.",
     "releaseDate": "2025-12-05",
-    "rating": 6.4,
+    "rating": 6.3,
     "episodes": [
       {
         "id": "1_oLPlI26jSXgWS-vrha_gNiXMTCUa1He",
