@@ -2840,7 +2840,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -2854,7 +2854,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -2868,7 +2868,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -2882,7 +2882,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -2896,7 +2896,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -2910,7 +2910,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -2924,7 +2924,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -2938,7 +2938,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -2952,7 +2952,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -2966,7 +2966,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -2980,7 +2980,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -2994,7 +2994,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -3008,7 +3008,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -3022,7 +3022,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -3036,7 +3036,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -3050,7 +3050,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "IT: Welcome to Derry",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -6038,7 +6038,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "overview": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives.",
     "releaseDate": "2025-10-26",
-    "rating": 8.2,
+    "rating": 8.3,
     "episodes": [
       {
         "id": "1eF9Z2nSD2ggcvMXw_TgRgt9bJngFZGBg",
