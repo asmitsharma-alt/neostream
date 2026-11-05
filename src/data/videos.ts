@@ -3927,12 +3927,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Dude.2025.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/17RgqHWQlpDMel5zmEUx3_5aPwwQNvZmN",
     "color": "bg-[#ffafcc]",
-    "poster": "https://image.tmdb.org/t/p/w500/oLUbL4RtynlTtKd1byseeOCkIZO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/kDRkOFPkjYjubhiIcvurBKuLSRI.jpg",
-    "displayTitle": "Dude",
-    "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
-    "releaseDate": "2025-10-17",
-    "rating": 5.5,
+    "poster": "https://image.tmdb.org/t/p/w500/iIu3lFsgojXY1SAEzMw4fGKu2BY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/yFXoud0ujlnqVMaVYmyMbXfXxaC.jpg",
+    "displayTitle": "Dude Duck",
+    "overview": "Donald is vacationing at a dude ranch. After all the beautiful women pick the best horses, Donald ends up with the sad sack Rover Boy. But Rover Boy wants nothing to do with Donald.",
+    "releaseDate": "1951-03-02",
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -3941,12 +3941,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Dude.2025.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1W7YJvScGqSW7p68ncKhw_yw56P914PFo/view?usp=drivesdk",
     "color": "bg-[#ffc8dd]",
-    "poster": "https://image.tmdb.org/t/p/w500/oLUbL4RtynlTtKd1byseeOCkIZO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/kDRkOFPkjYjubhiIcvurBKuLSRI.jpg",
-    "displayTitle": "Dude",
-    "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
-    "releaseDate": "2025-10-17",
-    "rating": 5.5,
+    "poster": "https://image.tmdb.org/t/p/w500/iIu3lFsgojXY1SAEzMw4fGKu2BY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/yFXoud0ujlnqVMaVYmyMbXfXxaC.jpg",
+    "displayTitle": "Dude Duck",
+    "overview": "Donald is vacationing at a dude ranch. After all the beautiful women pick the best horses, Donald ends up with the sad sack Rover Boy. But Rover Boy wants nothing to do with Donald.",
+    "releaseDate": "1951-03-02",
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -4352,7 +4352,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
     "overview": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
     "releaseDate": "2025-09-19",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "Anime"
   },
   {
@@ -4366,7 +4366,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
     "overview": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
     "releaseDate": "2025-09-19",
-    "rating": 8.5,
+    "rating": 8.6,
     "genre": "Anime"
   },
   {
@@ -4903,7 +4903,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
     "overview": "In a brutal war between devils, hunters, and secret enemies, a mysterious girl named Reze has stepped into Denji's world, and he faces his deadliest battle yet, fueled by love in a world where survival knows no rules.",
     "releaseDate": "2025-09-19",
-    "rating": 8.5,
+    "rating": 8.6,
     "episodes": [
       {
         "id": "1XlTIlKyde6o7AOsXzGx0L4dXhUPw0Ego",
@@ -8333,14 +8333,14 @@ export const ALL_SERIES: SeriesEntry[] = [
     "id": "series-dude",
     "type": "folder",
     "title": "Dude",
-    "displayTitle": "Dude",
+    "displayTitle": "Dude Duck",
     "color": "bg-[#ffde00]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/oLUbL4RtynlTtKd1byseeOCkIZO.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/kDRkOFPkjYjubhiIcvurBKuLSRI.jpg",
-    "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
-    "releaseDate": "2025-10-17",
-    "rating": 5.5,
+    "poster": "https://image.tmdb.org/t/p/w500/iIu3lFsgojXY1SAEzMw4fGKu2BY.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/yFXoud0ujlnqVMaVYmyMbXfXxaC.jpg",
+    "overview": "Donald is vacationing at a dude ranch. After all the beautiful women pick the best horses, Donald ends up with the sad sack Rover Boy. But Rover Boy wants nothing to do with Donald.",
+    "releaseDate": "1951-03-02",
+    "rating": 6.8,
     "episodes": [
       {
         "id": "17RgqHWQlpDMel5zmEUx3_5aPwwQNvZmN",
