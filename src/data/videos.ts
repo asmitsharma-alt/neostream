@@ -82,7 +82,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Possible Love",
     "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
     "releaseDate": "2026-09-23",
-    "rating": 7.5,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -3955,12 +3955,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Eko.2025.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1dJ-m2hiKbM9lUR4KJNQ4yA50ulKAToAK",
     "color": "bg-[#90f1ef]",
-    "poster": "https://image.tmdb.org/t/p/w500/tXdFEmtqLm8tewIErDJgnbTS9qs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/1NegG8bZRn3Fc1wluAbMeR19rym.jpg",
-    "displayTitle": "Eko",
-    "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
-    "releaseDate": "2025-11-21",
-    "rating": 7.4,
+    "poster": "https://image.tmdb.org/t/p/w500/1P7UpnT1qUIsHK3w0SXHrPBaBvi.jpg",
+    "backdrop": null,
+    "displayTitle": "EKO Series",
+    "overview": "Shirouyasu Suzuki's first short films shot on 8mm.",
+    "releaseDate": "1963-02-19",
+    "rating": null,
     "genre": "Movies"
   },
   {
@@ -3969,12 +3969,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Eko.2025.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1u5-Acxx61PeaWOC_cmoAxzZh0jG9WlGC/view?usp=drivesdk",
     "color": "bg-[#ff70a6]",
-    "poster": "https://image.tmdb.org/t/p/w500/tXdFEmtqLm8tewIErDJgnbTS9qs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/1NegG8bZRn3Fc1wluAbMeR19rym.jpg",
-    "displayTitle": "Eko",
-    "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
-    "releaseDate": "2025-11-21",
-    "rating": 7.4,
+    "poster": "https://image.tmdb.org/t/p/w500/1P7UpnT1qUIsHK3w0SXHrPBaBvi.jpg",
+    "backdrop": null,
+    "displayTitle": "EKO Series",
+    "overview": "Shirouyasu Suzuki's first short films shot on 8mm.",
+    "releaseDate": "1963-02-19",
+    "rating": null,
     "genre": "Movies"
   },
   {
@@ -6625,7 +6625,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
     "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
     "releaseDate": "2026-09-23",
-    "rating": 7.5,
+    "rating": 7.4,
     "episodes": [
       {
         "id": "1rnPYegZ8xI9495td_VMSOcRcfRMvpT9q",
@@ -8420,14 +8420,14 @@ export const ALL_SERIES: SeriesEntry[] = [
     "id": "series-eko",
     "type": "folder",
     "title": "Eko",
-    "displayTitle": "Eko",
+    "displayTitle": "EKO Series",
     "color": "bg-[#cdb4db]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/tXdFEmtqLm8tewIErDJgnbTS9qs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/1NegG8bZRn3Fc1wluAbMeR19rym.jpg",
-    "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
-    "releaseDate": "2025-11-21",
-    "rating": 7.4,
+    "poster": "https://image.tmdb.org/t/p/w500/1P7UpnT1qUIsHK3w0SXHrPBaBvi.jpg",
+    "backdrop": null,
+    "overview": "Shirouyasu Suzuki's first short films shot on 8mm.",
+    "releaseDate": "1963-02-19",
+    "rating": null,
     "episodes": [
       {
         "id": "1dJ-m2hiKbM9lUR4KJNQ4yA50ulKAToAK",
