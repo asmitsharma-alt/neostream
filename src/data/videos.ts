@@ -35,7 +35,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Odyssey.2026.iMAX.2160p.UHD.BluRay.REMUX.HDR.HEVC.DTS-HD.MA.5.1-4KHDHub.com.mkv",
     "url": "https://drive.google.com/file/d/1NDxAZwrGzg9zTvP7so4zgQV7BZJp4Y1Q/view?usp=drivesdk",
     "color": "bg-[#90f1ef]",
-    "poster": "https://image.tmdb.org/t/p/w500/krVa7rKCQb4OBfsr2LTJv4rTz5q.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
     "displayTitle": "The Odyssey",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
@@ -49,7 +49,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Odyssey.2026.iMAX.1080p.BluRay.REMUX.AVC.DTS-HD.MA.5.1-4KHDHub.com.mkv",
     "url": "https://drive.google.com/file/d/1A3WtQvuQC_Y97-GcekhAoTjPbcdUQm0C/view?usp=drivesdk",
     "color": "bg-[#ff70a6]",
-    "poster": "https://image.tmdb.org/t/p/w500/krVa7rKCQb4OBfsr2LTJv4rTz5q.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
     "displayTitle": "The Odyssey",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
@@ -63,7 +63,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "The.Odyssey.2026.1080p.iMAX.BluRay.HIN-TAM-TEL-Line-English.5.1.ESubs.x264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1OeReta4FpalJjSSqCjkokeZ3JjxEWDtm/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
-    "poster": "https://image.tmdb.org/t/p/w500/krVa7rKCQb4OBfsr2LTJv4rTz5q.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
     "displayTitle": "The Odyssey",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
@@ -1790,7 +1790,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sentenced to Be a Hero",
     "overview": "In a world where heroism is a punishment, Xylo Forbartz, a condemned goddess killer, battles endless hordes of monstrous abominations as part of Penal Hero Unit 9004. Death is no escape, only a cycle of resurrection and relentless combat. But when Xylo encounters a mysterious new goddess, their unlikely alliance sparks a rebellion that could shatter the chains of eternal punishment.",
     "releaseDate": "2026-01-03",
-    "rating": 8.3,
+    "rating": 8.2,
     "genre": "TV Series"
   },
   {
@@ -1804,7 +1804,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Sentenced to Be a Hero",
     "overview": "In a world where heroism is a punishment, Xylo Forbartz, a condemned goddess killer, battles endless hordes of monstrous abominations as part of Penal Hero Unit 9004. Death is no escape, only a cycle of resurrection and relentless combat. But when Xylo encounters a mysterious new goddess, their unlikely alliance sparks a rebellion that could shatter the chains of eternal punishment.",
     "releaseDate": "2026-01-03",
-    "rating": 8.3,
+    "rating": 8.2,
     "genre": "TV Series"
   },
   {
@@ -4352,7 +4352,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Colour Photo",
     "overview": "Jayakrishna is a dark-skinned guy who falls head over heels on Deepu but keeps his feelings to himself. As time passes by, a gang in his college beats him up and this issue brings Deepu closer to him. Slowly the friendship turns into love and this does not go well with Deepu’s brother Rama Raju. The rest of the story is as to how the couple reunites after facing several problems.",
     "releaseDate": "2020-10-23",
-    "rating": 7.5,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -4366,7 +4366,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Colour Photo",
     "overview": "Jayakrishna is a dark-skinned guy who falls head over heels on Deepu but keeps his feelings to himself. As time passes by, a gang in his college beats him up and this issue brings Deepu closer to him. Slowly the friendship turns into love and this does not go well with Deepu’s brother Rama Raju. The rest of the story is as to how the couple reunites after facing several problems.",
     "releaseDate": "2020-10-23",
-    "rating": 7.5,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -5794,7 +5794,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/k8uBEraJWZf9o7oJbaVHrECwvjC.jpg",
     "overview": "In a world where heroism is a punishment, Xylo Forbartz, a condemned goddess killer, battles endless hordes of monstrous abominations as part of Penal Hero Unit 9004. Death is no escape, only a cycle of resurrection and relentless combat. But when Xylo encounters a mysterious new goddess, their unlikely alliance sparks a rebellion that could shatter the chains of eternal punishment.",
     "releaseDate": "2026-01-03",
-    "rating": 8.3,
+    "rating": 8.2,
     "episodes": [
       {
         "id": "1Dbsryto3znx4qZcjLp9dD9vVP8fqjCX5",
@@ -6582,7 +6582,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "displayTitle": "The Odyssey",
     "color": "bg-[#90f1ef]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/krVa7rKCQb4OBfsr2LTJv4rTz5q.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "releaseDate": "2026-07-15",
@@ -8645,7 +8645,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/nV0LSOcrdjPtTc4NmR1x33Wc64U.jpg",
     "overview": "Jayakrishna is a dark-skinned guy who falls head over heels on Deepu but keeps his feelings to himself. As time passes by, a gang in his college beats him up and this issue brings Deepu closer to him. Slowly the friendship turns into love and this does not go well with Deepu’s brother Rama Raju. The rest of the story is as to how the couple reunites after facing several problems.",
     "releaseDate": "2020-10-23",
-    "rating": 7.5,
+    "rating": 7.4,
     "episodes": [
       {
         "id": "17s36MEjJL79cjtPfmQUyAONuYJji7c-1",
