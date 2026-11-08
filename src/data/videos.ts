@@ -82,7 +82,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Possible Love",
     "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
     "releaseDate": "2026-09-23",
-    "rating": 7.4,
+    "rating": 7.6,
     "genre": "Movies"
   },
   {
@@ -166,7 +166,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Mollywood Times",
     "overview": "Vineeth Madhavan tries hard to become Malayalam cinema's greatest horror filmmaker, but will the toxic industry affect his dream?",
     "releaseDate": "2026-06-05",
-    "rating": 6.5,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -6625,7 +6625,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
     "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
     "releaseDate": "2026-09-23",
-    "rating": 7.4,
+    "rating": 7.6,
     "episodes": [
       {
         "id": "1rnPYegZ8xI9495td_VMSOcRcfRMvpT9q",
@@ -6740,7 +6740,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wQwbainQ5CtPWbnwXX144rMIS4E.jpg",
     "overview": "Vineeth Madhavan tries hard to become Malayalam cinema's greatest horror filmmaker, but will the toxic industry affect his dream?",
     "releaseDate": "2026-06-05",
-    "rating": 6.5,
+    "rating": 6.6,
     "episodes": [
       {
         "id": "18OtGXIM5xbFzf-uCmQTcdCp3t5E4oArT",
