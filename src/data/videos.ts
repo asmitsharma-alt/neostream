@@ -36,7 +36,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1NDxAZwrGzg9zTvP7so4zgQV7BZJp4Y1Q/view?usp=drivesdk",
     "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/krVa7rKCQb4OBfsr2LTJv4rTz5q.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
     "displayTitle": "The Odyssey",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "releaseDate": "2026-07-15",
@@ -50,7 +50,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1A3WtQvuQC_Y97-GcekhAoTjPbcdUQm0C/view?usp=drivesdk",
     "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/krVa7rKCQb4OBfsr2LTJv4rTz5q.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
     "displayTitle": "The Odyssey",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "releaseDate": "2026-07-15",
@@ -64,7 +64,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1OeReta4FpalJjSSqCjkokeZ3JjxEWDtm/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/krVa7rKCQb4OBfsr2LTJv4rTz5q.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
     "displayTitle": "The Odyssey",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "releaseDate": "2026-07-15",
@@ -2840,7 +2840,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.1,
+    "rating": 5,
     "genre": "Movies"
   },
   {
@@ -2854,7 +2854,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.1,
+    "rating": 5,
     "genre": "Movies"
   },
   {
@@ -2868,7 +2868,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.1,
+    "rating": 5,
     "genre": "Movies"
   },
   {
@@ -2882,7 +2882,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.1,
+    "rating": 5,
     "genre": "Movies"
   },
   {
@@ -6583,7 +6583,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#90f1ef]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/krVa7rKCQb4OBfsr2LTJv4rTz5q.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "releaseDate": "2026-07-15",
     "rating": 8,
@@ -8069,7 +8069,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.1,
+    "rating": 5,
     "episodes": [
       {
         "id": "1zyKdPixVwd0jDegdE-aZGzGdaav2DofZ",
