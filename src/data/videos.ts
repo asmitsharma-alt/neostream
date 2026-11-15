@@ -134,7 +134,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1GIwqNG462omTjV_oCNsvY5Aixk1DoCjH/view?usp=drivesdk",
     "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/58v1KFe3rxvHrYM1hLH5ScpwqNR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/31o1Ufd7bStD5dGEcpzapOjwaqx.jpg",
     "displayTitle": "VisionQuest",
     "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
     "releaseDate": "2026-10-13",
@@ -194,7 +194,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Possible Love",
     "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
     "releaseDate": "2026-09-23",
-    "rating": 7.3,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -5122,7 +5122,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#bde0fe]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/58v1KFe3rxvHrYM1hLH5ScpwqNR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/31o1Ufd7bStD5dGEcpzapOjwaqx.jpg",
     "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
     "releaseDate": "2026-10-13",
     "rating": 8.3,
@@ -6891,7 +6891,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
     "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
     "releaseDate": "2026-09-23",
-    "rating": 7.3,
+    "rating": 7.4,
     "episodes": [
       {
         "id": "1rnPYegZ8xI9495td_VMSOcRcfRMvpT9q",
