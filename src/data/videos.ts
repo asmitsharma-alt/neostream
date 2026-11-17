@@ -194,7 +194,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Possible Love",
     "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
     "releaseDate": "2026-09-23",
-    "rating": 7.3,
+    "rating": 7.2,
     "genre": "Movies"
   },
   {
@@ -4585,12 +4585,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "BadAss-RaviKumar.2025.1080p.Hindi.DS4K.WEB-DL.5.1.HC-ESub.x264-HDHub4u.Tv",
     "url": "https://drive.google.com/drive/folders/1ghRevlGesH59bDHhVpBZD3JtZMtY2lRc",
     "color": "bg-[#bde0fe]",
-    "poster": null,
-    "backdrop": null,
-    "displayTitle": "Badass-ravikumar",
-    "overview": "",
-    "releaseDate": "2025-01-01",
-    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/kqdb3ffSsyRlRjddG0XPpssy5ok.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uw8XD7pck9LChp1QbNuTzMY7YuT.jpg",
+    "displayTitle": "Badass Ravi Kumar",
+    "overview": "The Xpose franchise now goes to the next level  with Himesh Reshammiya doing a spin off from his iconic character Ravi Kumar.\r A rogue cop takes on a dangerous crime syndicate, using his own over-the-top methods to deliver justice in a high-octane, stylized action world.",
+    "releaseDate": "2025-02-07",
+    "rating": 4.4,
     "genre": "Movies"
   },
   {
@@ -4599,12 +4599,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "BadAss-RaviKumar.2025.1080p.Hindi.DS4K.WEB-DL.5.1.HC-ESub.x264-HDHub4u.Tv.mkv",
     "url": "https://drive.google.com/file/d/17r7rjZYw8ladb9g-OFtw05aZcUUSLVHb/view?usp=drivesdk",
     "color": "bg-[#ffafcc]",
-    "poster": null,
-    "backdrop": null,
-    "displayTitle": "Badass-ravikumar",
-    "overview": "",
-    "releaseDate": "2025-01-01",
-    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/kqdb3ffSsyRlRjddG0XPpssy5ok.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uw8XD7pck9LChp1QbNuTzMY7YuT.jpg",
+    "displayTitle": "Badass Ravi Kumar",
+    "overview": "The Xpose franchise now goes to the next level  with Himesh Reshammiya doing a spin off from his iconic character Ravi Kumar.\r A rogue cop takes on a dangerous crime syndicate, using his own over-the-top methods to deliver justice in a high-octane, stylized action world.",
+    "releaseDate": "2025-02-07",
+    "rating": 4.4,
     "genre": "Movies"
   },
   {
@@ -6891,7 +6891,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
     "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
     "releaseDate": "2026-09-23",
-    "rating": 7.3,
+    "rating": 7.2,
     "episodes": [
       {
         "id": "1rnPYegZ8xI9495td_VMSOcRcfRMvpT9q",
@@ -9020,14 +9020,14 @@ export const ALL_SERIES: SeriesEntry[] = [
     "id": "series-badass-ravikumar",
     "type": "folder",
     "title": "Badass-ravikumar",
-    "displayTitle": "Badass-ravikumar",
+    "displayTitle": "Badass Ravi Kumar",
     "color": "bg-[#bde0fe]",
     "genre": "Movies",
-    "poster": null,
-    "backdrop": null,
-    "overview": "",
-    "releaseDate": "2025-01-01",
-    "rating": null,
+    "poster": "https://image.tmdb.org/t/p/w500/kqdb3ffSsyRlRjddG0XPpssy5ok.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uw8XD7pck9LChp1QbNuTzMY7YuT.jpg",
+    "overview": "The Xpose franchise now goes to the next level  with Himesh Reshammiya doing a spin off from his iconic character Ravi Kumar.\r A rogue cop takes on a dangerous crime syndicate, using his own over-the-top methods to deliver justice in a high-octane, stylized action world.",
+    "releaseDate": "2025-02-07",
+    "rating": 4.4,
     "episodes": [
       {
         "id": "1ghRevlGesH59bDHhVpBZD3JtZMtY2lRc",
