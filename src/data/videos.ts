@@ -138,7 +138,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "VisionQuest",
     "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
     "releaseDate": "2026-10-13",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "TV Series"
   },
   {
@@ -5125,7 +5125,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
     "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
     "releaseDate": "2026-10-13",
-    "rating": 8.2,
+    "rating": 8.3,
     "episodes": [
       {
         "id": "1GIwqNG462omTjV_oCNsvY5Aixk1DoCjH",
