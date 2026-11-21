@@ -148,7 +148,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1NDxAZwrGzg9zTvP7so4zgQV7BZJp4Y1Q/view?usp=drivesdk",
     "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/dZI4Ek4qc2Fib2G1zFkGhKKuc6j.jpg",
     "displayTitle": "The Odyssey",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "releaseDate": "2026-07-15",
@@ -162,7 +162,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1A3WtQvuQC_Y97-GcekhAoTjPbcdUQm0C/view?usp=drivesdk",
     "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/dZI4Ek4qc2Fib2G1zFkGhKKuc6j.jpg",
     "displayTitle": "The Odyssey",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "releaseDate": "2026-07-15",
@@ -176,7 +176,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1OeReta4FpalJjSSqCjkokeZ3JjxEWDtm/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/dZI4Ek4qc2Fib2G1zFkGhKKuc6j.jpg",
     "displayTitle": "The Odyssey",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "releaseDate": "2026-07-15",
@@ -194,7 +194,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Possible Love",
     "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
     "releaseDate": "2026-09-23",
-    "rating": 7.2,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -6849,7 +6849,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#ffafcc]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/dZI4Ek4qc2Fib2G1zFkGhKKuc6j.jpg",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "releaseDate": "2026-07-15",
     "rating": 8,
@@ -6891,7 +6891,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
     "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
     "releaseDate": "2026-09-23",
-    "rating": 7.2,
+    "rating": 7.3,
     "episodes": [
       {
         "id": "1rnPYegZ8xI9495td_VMSOcRcfRMvpT9q",
