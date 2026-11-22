@@ -68,7 +68,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Vibe",
     "overview": "Two inseparable friends' ordinary, unassuming lives spiral into an unpredictable, high-energy adventure that pushes their survival instincts and friendship to the limit.",
     "releaseDate": "2026-09-17",
-    "rating": 5.7,
+    "rating": 5.8,
     "genre": "Movies"
   },
   {
@@ -6798,7 +6798,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/paZuQDNYwuD0WBwZERfvgSNQZDz.jpg",
     "overview": "Two inseparable friends' ordinary, unassuming lives spiral into an unpredictable, high-energy adventure that pushes their survival instincts and friendship to the limit.",
     "releaseDate": "2026-09-17",
-    "rating": 5.7,
+    "rating": 5.8,
     "episodes": [
       {
         "id": "1TO_C5-mCvGwBzWHvHu19Tk4bIZ7RFVrG",
