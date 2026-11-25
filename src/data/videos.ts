@@ -63,10 +63,10 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Vibe.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1TO_C5-mCvGwBzWHvHu19Tk4bIZ7RFVrG/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
-    "poster": "https://image.tmdb.org/t/p/w500/1K2cYaK42vcQkg1iITxF6xcbJrs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/paZuQDNYwuD0WBwZERfvgSNQZDz.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/y6S1EYJvM8r2kz11RmPa72XLe8S.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/40Ta26H37lc67c5HXjD8TyDo3CM.jpg",
     "displayTitle": "Vibe",
-    "overview": "Two inseparable friends' ordinary, unassuming lives spiral into an unpredictable, high-energy adventure that pushes their survival instincts and friendship to the limit.",
+    "overview": "A clueless slacker and his by-the-book best friend -- two men who can barely manage their own lives -- find the fate of the nation in their hands when they accidentally stumble into a terrorist conspiracy.",
     "releaseDate": "2026-09-17",
     "rating": 6,
     "genre": "Movies"
@@ -432,7 +432,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Iron Lung",
     "overview": "In a post-apocalyptic future where an event known as \"The Quiet Rapture\" caused all known stars and habitable planets in the universe to disappear, a convict is sent to search an ocean of blood discovered on a desolate moon, using a small submarine nicknamed the \"Iron Lung\".",
     "releaseDate": "2026-01-30",
-    "rating": 6.8,
+    "rating": 6.7,
     "genre": "Movies"
   },
   {
@@ -6794,9 +6794,9 @@ export const ALL_SERIES: SeriesEntry[] = [
     "displayTitle": "Vibe",
     "color": "bg-[#ffde00]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/1K2cYaK42vcQkg1iITxF6xcbJrs.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/paZuQDNYwuD0WBwZERfvgSNQZDz.jpg",
-    "overview": "Two inseparable friends' ordinary, unassuming lives spiral into an unpredictable, high-energy adventure that pushes their survival instincts and friendship to the limit.",
+    "poster": "https://image.tmdb.org/t/p/w500/y6S1EYJvM8r2kz11RmPa72XLe8S.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/40Ta26H37lc67c5HXjD8TyDo3CM.jpg",
+    "overview": "A clueless slacker and his by-the-book best friend -- two men who can barely manage their own lives -- find the fate of the nation in their hands when they accidentally stumble into a terrorist conspiracy.",
     "releaseDate": "2026-09-17",
     "rating": 6,
     "episodes": [
@@ -7075,7 +7075,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/seuG9UslSFybML8C4enbrE6Hsyz.jpg",
     "overview": "In a post-apocalyptic future where an event known as \"The Quiet Rapture\" caused all known stars and habitable planets in the universe to disappear, a convict is sent to search an ocean of blood discovered on a desolate moon, using a small submarine nicknamed the \"Iron Lung\".",
     "releaseDate": "2026-01-30",
-    "rating": 6.8,
+    "rating": 6.7,
     "episodes": [
       {
         "id": "150ysdPFhrVMPR48IxDszR6sOVXo55k_6",
