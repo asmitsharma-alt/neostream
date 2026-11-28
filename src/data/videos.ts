@@ -40,7 +40,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "You Can See Everything",
     "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
     "releaseDate": "2026-10-16",
-    "rating": 8.6,
+    "rating": 8.5,
     "genre": "Movies"
   },
   {
@@ -6758,7 +6758,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
     "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
     "releaseDate": "2026-10-16",
-    "rating": 8.6,
+    "rating": 8.5,
     "episodes": [
       {
         "id": "1xOPi70WIeKd0I8IuYTbWNT_s9EQcZK8h",
