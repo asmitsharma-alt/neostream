@@ -1394,7 +1394,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/drive/folders/1bQS23JbtkTKFHhNOHpm9F_BF4Q0XwQeQ",
     "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/kwNIQW7egAmI66sb0zIugMbpCfU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
     "displayTitle": "The Rip",
     "overview": "Trust frays when a team of Miami cops discovers millions in cash inside a run-down stash house, calling everyone — and everything — into question.",
     "releaseDate": "2026-01-13",
@@ -1408,7 +1408,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1Hiq7nigQAQ4bZiNr9a1fwL07brJ_oyLt/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/kwNIQW7egAmI66sb0zIugMbpCfU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
     "displayTitle": "The Rip",
     "overview": "Trust frays when a team of Miami cops discovers millions in cash inside a run-down stash house, calling everyone — and everything — into question.",
     "releaseDate": "2026-01-13",
@@ -2938,7 +2938,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jolly LLB 3",
     "overview": "The third part of the Jolly LLB trilogy brings back Jagdish Tyagi and Jagdishwar Mishra for the biggest face-off as penurious widow Janki Devi Solanki awaits justice against business tycoon Haribhai Khaitan in a satire on the judiciary, justice and the gulf between the privileged and the people on the other side of the spectrum.",
     "releaseDate": "2025-09-19",
-    "rating": 6.5,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -2952,7 +2952,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jolly LLB 3",
     "overview": "The third part of the Jolly LLB trilogy brings back Jagdish Tyagi and Jagdishwar Mishra for the biggest face-off as penurious widow Janki Devi Solanki awaits justice against business tycoon Haribhai Khaitan in a satire on the judiciary, justice and the gulf between the privileged and the people on the other side of the spectrum.",
     "releaseDate": "2025-09-19",
-    "rating": 6.5,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -7749,7 +7749,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/kwNIQW7egAmI66sb0zIugMbpCfU.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
     "overview": "Trust frays when a team of Miami cops discovers millions in cash inside a run-down stash house, calling everyone — and everything — into question.",
     "releaseDate": "2026-01-13",
     "rating": 7.1,
@@ -8341,7 +8341,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/gC1kJpDPtaogbq7N543si20jC0w.jpg",
     "overview": "The third part of the Jolly LLB trilogy brings back Jagdish Tyagi and Jagdishwar Mishra for the biggest face-off as penurious widow Janki Devi Solanki awaits justice against business tycoon Haribhai Khaitan in a satire on the judiciary, justice and the gulf between the privileged and the people on the other side of the spectrum.",
     "releaseDate": "2025-09-19",
-    "rating": 6.5,
+    "rating": 6.6,
     "episodes": [
       {
         "id": "17Q7VysJjT9vHiAzxiAltqFqk7ySDqJaV",
