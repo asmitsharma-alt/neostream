@@ -1,6 +1,27 @@
 const COOKIE_NAME = 'smoc_auth';
 const SESSION_MAX_AGE = 60 * 60 * 24 * 7;
 
+const RATE_LIMIT_WINDOW_MS = 15 * 60 * 1000;
+const RATE_LIMIT_MAX_ATTEMPTS = 10;
+const loginAttempts = new Map<string, { count: number; firstAttempt: number }>();
+
+function isRateLimited(ip: string): boolean {
+  const now = Date.now();
+  const record = loginAttempts.get(ip);
+  if (!record || now - record.firstAttempt > RATE_LIMIT_WINDOW_MS) {
+    loginAttempts.set(ip, { count: 1, firstAttempt: now });
+    return false;
+  }
+  record.count++;
+  return record.count > RATE_LIMIT_MAX_ATTEMPTS;
+}
+
+function getClientIp(request: Request): string {
+  return request.headers.get('x-forwarded-for')?.split(',')[0]?.trim()
+    || request.headers.get('x-real-ip')
+    || 'unknown';
+}
+
 declare const Deno: {
   env: {
     get(name: string): string | undefined;
@@ -24,9 +45,13 @@ async function getToken(password: string): Promise<string> {
   return sha256(`${password}:${secret}`);
 }
 
+function escapeRegExp(str: string): string {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
 function getCookie(request: Request, name: string): string | null {
   const cookie = request.headers.get('cookie') || '';
-  const match = cookie.match(new RegExp(`(?:^|; )${name}=([^;]*)`));
+  const match = cookie.match(new RegExp(`(?:^|; )${escapeRegExp(name)}=([^;]*)`));
   return match ? decodeURIComponent(match[1]) : null;
 }
 
@@ -121,20 +146,32 @@ export default async (request: Request, context: { next: () => Promise<Response>
   }
 
   if (url.pathname === '/__auth' && request.method === 'POST') {
+    const clientIp = getClientIp(request);
+    if (isRateLimited(clientIp)) {
+      return new Response('Too many login attempts. Please try again later.', {
+        status: 429,
+        headers: {
+          'content-type': 'text/plain; charset=utf-8',
+          'retry-after': '900',
+        },
+      });
+    }
+
     const form = await request.formData();
     const password = String(form.get('password') || '');
-    const nextPath = String(form.get('next') || '/');
+    const rawNext = String(form.get('next') || '/');
+    const nextPath = rawNext.startsWith('/') && !rawNext.startsWith('//') ? rawNext : '/';
     if (password === sitePassword) {
       return new Response(null, {
         status: 303,
         headers: {
-          location: nextPath.startsWith('/') ? nextPath : '/',
+          location: nextPath,
           'set-cookie': `${COOKIE_NAME}=${encodeURIComponent(expectedToken)}; Path=/; Max-Age=${SESSION_MAX_AGE}; HttpOnly; Secure; SameSite=Lax`,
           'cache-control': 'no-store',
         },
       });
     }
-    return loginPage(nextPath, true);
+    return loginPage(rawNext, true);
   }
 
   if (url.pathname === '/__auth') {
