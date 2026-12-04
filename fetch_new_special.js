@@ -5,7 +5,10 @@ async function run() {
     const match = text.match(/<title>(.*?)<\/title>/);
     console.log(`Title: ${match ? match[1].replace(' - Google Drive', '') : 'Unknown'}`);
   } catch (e) {
-    console.log(`Error`);
+    console.error(`Error fetching Drive title: ${e.message}`);
   }
 }
-run();
+run().catch((err) => {
+  console.error('Fatal error in fetch_new_special script:', err);
+  process.exit(1);
+});

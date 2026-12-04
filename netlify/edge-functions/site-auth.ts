@@ -121,7 +121,15 @@ export default async (request: Request, context: { next: () => Promise<Response>
   }
 
   if (url.pathname === '/__auth' && request.method === 'POST') {
-    const form = await request.formData();
+    let form: FormData;
+    try {
+      form = await request.formData();
+    } catch {
+      return new Response('Bad request: could not parse form data.', {
+        status: 400,
+        headers: { 'content-type': 'text/plain; charset=utf-8' },
+      });
+    }
     const password = String(form.get('password') || '');
     const nextPath = String(form.get('next') || '/');
     if (password === sitePassword) {
