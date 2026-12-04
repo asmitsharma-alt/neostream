@@ -48,6 +48,7 @@ function escapeCsvField(value) {
   return value;
 }
 
+// Drive URL construction — mirrors src/utils/driveUrls.ts
 function getDriveUrl(file) {
   if (file.mimeType === 'application/vnd.google-apps.folder') {
     return `https://drive.google.com/drive/folders/${file.id}`;

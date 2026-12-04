@@ -19,17 +19,27 @@ if (!TMDB_API_KEY || TMDB_API_KEY === 'YOUR_TMDB_API_KEY_HERE') {
 
 const VIDEOS_PATH = path.resolve(__dirname, '../src/data/videos.ts');
 
+// Title-cleaning regex patterns shared with src/utils/titleCleaner.ts
+const FILE_EXT_RE = /\.(mkv|mp4|avi|mov)$/i;
+const RESOLUTION_RE = /\s+1080p|\s+720p|\s+480p|\s+2160p|\s+4K/gi;
+const SOURCE_RE = /\s+BluRay|\s+WEB[-\s]?DL|\s+WEBRip|\s+AMZN|\s+NF|\s+DSNP|\s+CRAV|\s+HMAX|\s+MAX/gi;
+const CODEC_RE = /\s+10Bit|\s+x265|\s+HEVC|\s+H\.264|\s+X264|\s+x264/gi;
+const AUDIO_RE = /\s+DDP\d+\.?\d*|\s+AAC\d?\.?\d*|\s+FLAC|\s+DD5\.1|\s+EAC3|\s+Dual Audio|\s+Multi Audio|\s+Multi/gi;
+const SUBS_RE = /\s+Esubs|\s+Msubs|\s+ESubs|\s+Subs/gi;
+const BRACKETS_RE = /\[.*?\]/g;
+const BRACES_RE = /\{.*?\}/g;
+
 function cleanTitleForSearch(raw) {
   let cleaned = raw
-    .replace(/\.(mkv|mp4|avi|mov)$/i, '')
+    .replace(FILE_EXT_RE, '')
     .replace(/\./g, ' ')
-    .replace(/\s+1080p|\s+720p|\s+480p|\s+2160p|\s+4K/gi, '')
-    .replace(/\s+BluRay|\s+WEB[-\s]?DL|\s+WEBRip|\s+AMZN|\s+NF|\s+DSNP|\s+CRAV|\s+HMAX|\s+MAX/gi, '')
-    .replace(/\s+10Bit|\s+x265|\s+HEVC|\s+H\.264|\s+X264|\s+x264/gi, '')
-    .replace(/\s+DDP\d+\.?\d*|\s+AAC\d?\.?\d*|\s+FLAC|\s+DD5\.1|\s+EAC3|\s+Dual Audio|\s+Multi Audio|\s+Multi/gi, '')
-    .replace(/\s+Esubs|\s+Msubs|\s+ESubs|\s+Subs/gi, '')
-    .replace(/\[.*?\]/g, '')
-    .replace(/\{.*?\}/g, '')
+    .replace(RESOLUTION_RE, '')
+    .replace(SOURCE_RE, '')
+    .replace(CODEC_RE, '')
+    .replace(AUDIO_RE, '')
+    .replace(SUBS_RE, '')
+    .replace(BRACKETS_RE, '')
+    .replace(BRACES_RE, '')
     .replace(/\s+/g, ' ')
     .trim();
   
