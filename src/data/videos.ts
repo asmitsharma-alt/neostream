@@ -68,7 +68,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Scene",
     "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
     "releaseDate": "2026-11-05",
-    "rating": 7.9,
+    "rating": 7.7,
     "genre": "Movies"
   },
   {
@@ -82,7 +82,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Scene",
     "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
     "releaseDate": "2026-11-05",
-    "rating": 7.9,
+    "rating": 7.7,
     "genre": "Movies"
   },
   {
@@ -96,7 +96,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Scene",
     "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
     "releaseDate": "2026-11-05",
-    "rating": 7.9,
+    "rating": 7.7,
     "genre": "Movies"
   },
   {
@@ -166,7 +166,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Baththa",
     "overview": "In 1986 Madras, a timid eight-year-old boy accidentally traps a feared gangster inside a deserted school toilet. As the gangster is forced to confront hunger, loneliness and his own vulnerability, an unlikely bond begins to grow between the two.",
     "releaseDate": "2026-10-01",
-    "rating": 8.1,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -194,7 +194,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Vibe",
     "overview": "A clueless slacker and his by-the-book best friend -- two men who can barely manage their own lives -- find the fate of the nation in their hands when they accidentally stumble into a terrorist conspiracy.",
     "releaseDate": "2026-09-17",
-    "rating": 6.2,
+    "rating": 6,
     "genre": "Movies"
   },
   {
@@ -222,7 +222,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jailer 2",
     "overview": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
     "releaseDate": "2026-10-14",
-    "rating": 7.8,
+    "rating": 7.7,
     "genre": "Movies"
   },
   {
@@ -236,7 +236,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jailer 2",
     "overview": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
     "releaseDate": "2026-10-14",
-    "rating": 7.8,
+    "rating": 7.7,
     "genre": "Movies"
   },
   {
@@ -320,7 +320,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Possible Love",
     "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
     "releaseDate": "2026-09-23",
-    "rating": 7.2,
+    "rating": 7.1,
     "genre": "Movies"
   },
   {
@@ -376,7 +376,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Satluj",
     "overview": "Triggered by the search for his missing aunt, human rights activist Jaswant Singh Khalra takes on a broken system in a courageous fight to uncover the conspiracy behind thousands of disappearances and extrajudicial killings during the nadir of Punjab’s period of insurgency.",
     "releaseDate": "2026-07-03",
-    "rating": 8,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -404,7 +404,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Mollywood Times",
     "overview": "Vineeth Madhavan tries hard to become Malayalam cinema's greatest horror filmmaker, but will the toxic industry affect his dream?",
     "releaseDate": "2026-06-05",
-    "rating": 6.5,
+    "rating": 6.3,
     "genre": "Movies"
   },
   {
@@ -488,7 +488,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Obsession",
     "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
     "releaseDate": "2026-05-13",
-    "rating": 8.2,
+    "rating": 8.1,
     "genre": "Movies"
   },
   {
@@ -3078,7 +3078,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5,
+    "rating": 5.1,
     "genre": "Movies"
   },
   {
@@ -3092,7 +3092,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5,
+    "rating": 5.1,
     "genre": "Movies"
   },
   {
@@ -3106,7 +3106,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5,
+    "rating": 5.1,
     "genre": "Movies"
   },
   {
@@ -3120,7 +3120,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5,
+    "rating": 5.1,
     "genre": "Movies"
   },
   {
@@ -4982,7 +4982,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "3BHK",
     "overview": "A middle-class family battles financial hurdles and personal setbacks while pursuing their dream of owning a home in the bustling city.",
     "releaseDate": "2025-07-04",
-    "rating": 7.1,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -4996,7 +4996,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "3BHK",
     "overview": "A middle-class family battles financial hurdles and personal setbacks while pursuing their dream of owning a home in the bustling city.",
     "releaseDate": "2025-07-04",
-    "rating": 7.1,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -6940,7 +6940,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
     "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
     "releaseDate": "2026-11-05",
-    "rating": 7.9,
+    "rating": 7.7,
     "episodes": [
       {
         "id": "1to_XIWXcnhpfGB-Ue7vV8oR_aMc7RgA7",
@@ -7002,7 +7002,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
     "overview": "In 1986 Madras, a timid eight-year-old boy accidentally traps a feared gangster inside a deserted school toilet. As the gangster is forced to confront hunger, loneliness and his own vulnerability, an unlikely bond begins to grow between the two.",
     "releaseDate": "2026-10-01",
-    "rating": 8.1,
+    "rating": 7.8,
     "episodes": [
       {
         "id": "1xMxFqncYBm4Adg8ApceMBZlvnVcyYnH1",
@@ -7056,7 +7056,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/40Ta26H37lc67c5HXjD8TyDo3CM.jpg",
     "overview": "A clueless slacker and his by-the-book best friend -- two men who can barely manage their own lives -- find the fate of the nation in their hands when they accidentally stumble into a terrorist conspiracy.",
     "releaseDate": "2026-09-17",
-    "rating": 6.2,
+    "rating": 6,
     "episodes": [
       {
         "id": "1TO_C5-mCvGwBzWHvHu19Tk4bIZ7RFVrG",
@@ -7079,7 +7079,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
     "overview": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
     "releaseDate": "2026-10-14",
-    "rating": 7.8,
+    "rating": 7.7,
     "episodes": [
       {
         "id": "1mFRvBNRGdepi85o2TtEfF7aog1JAH43D",
@@ -7149,7 +7149,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
     "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
     "releaseDate": "2026-09-23",
-    "rating": 7.2,
+    "rating": 7.1,
     "episodes": [
       {
         "id": "1rnPYegZ8xI9495td_VMSOcRcfRMvpT9q",
@@ -7218,7 +7218,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/lPUgBm8wwxvRA8hRmfQiHfnACTW.jpg",
     "overview": "Triggered by the search for his missing aunt, human rights activist Jaswant Singh Khalra takes on a broken system in a courageous fight to uncover the conspiracy behind thousands of disappearances and extrajudicial killings during the nadir of Punjab’s period of insurgency.",
     "releaseDate": "2026-07-03",
-    "rating": 8,
+    "rating": 7.8,
     "episodes": [
       {
         "id": "1v_IJT-ukQG2Chq8aTJqxVpNIy6tf8530",
@@ -7264,7 +7264,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wQwbainQ5CtPWbnwXX144rMIS4E.jpg",
     "overview": "Vineeth Madhavan tries hard to become Malayalam cinema's greatest horror filmmaker, but will the toxic industry affect his dream?",
     "releaseDate": "2026-06-05",
-    "rating": 6.5,
+    "rating": 6.3,
     "episodes": [
       {
         "id": "18OtGXIM5xbFzf-uCmQTcdCp3t5E4oArT",
@@ -7287,7 +7287,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
     "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
     "releaseDate": "2026-05-13",
-    "rating": 8.2,
+    "rating": 8.1,
     "episodes": [
       {
         "id": "1ksZC4BjmgWjrJFKHDyh_kOU9MmydJPjk",
@@ -8593,7 +8593,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5,
+    "rating": 5.1,
     "episodes": [
       {
         "id": "1zyKdPixVwd0jDegdE-aZGzGdaav2DofZ",
@@ -9447,7 +9447,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/kCC8cxu23zctMenwXIS3EC2hJnn.jpg",
     "overview": "A middle-class family battles financial hurdles and personal setbacks while pursuing their dream of owning a home in the bustling city.",
     "releaseDate": "2025-07-04",
-    "rating": 7.1,
+    "rating": 6.8,
     "episodes": [
       {
         "id": "1pp0Gsr3mgkYZs5s2ANk1OJhwi7ypUXu1",
