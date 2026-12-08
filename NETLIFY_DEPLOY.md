@@ -33,8 +33,8 @@ In Netlify:
 4. Add:
 
 ```txt
-SITE_PASSWORD=SMOC@6969
-SITE_AUTH_SECRET=choose-a-long-random-secret
+SITE_PASSWORD=<choose-a-strong-password>
+SITE_AUTH_SECRET=<choose-a-long-random-secret>
 ```
 
 You can also use `.env.netlify.example` as the reference for the exact variable names.
