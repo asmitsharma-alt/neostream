@@ -64,7 +64,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1tzB16KpYK8l4AEo_fNpn_HPMBZC9Tj5w/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
     "displayTitle": "Clayface",
     "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
     "releaseDate": "2026-10-19",
@@ -78,7 +78,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1lrASgVrl2Cnz88S3Wofj34hDR8UEw0d7/view?usp=drivesdk",
     "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
     "displayTitle": "Clayface",
     "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
     "releaseDate": "2026-10-19",
@@ -96,7 +96,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Scene",
     "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
     "releaseDate": "2026-11-05",
-    "rating": 7.7,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -110,7 +110,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Scene",
     "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
     "releaseDate": "2026-11-05",
-    "rating": 7.7,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -124,7 +124,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Scene",
     "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
     "releaseDate": "2026-11-05",
-    "rating": 7.7,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -222,7 +222,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Vibe",
     "overview": "A clueless slacker and his by-the-book best friend -- two men who can barely manage their own lives -- find the fate of the nation in their hands when they accidentally stumble into a terrorist conspiracy.",
     "releaseDate": "2026-09-17",
-    "rating": 6,
+    "rating": 6.2,
     "genre": "Movies"
   },
   {
@@ -250,7 +250,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jailer 2",
     "overview": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
     "releaseDate": "2026-10-14",
-    "rating": 7.6,
+    "rating": 7.7,
     "genre": "Movies"
   },
   {
@@ -264,7 +264,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jailer 2",
     "overview": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
     "releaseDate": "2026-10-14",
-    "rating": 7.6,
+    "rating": 7.7,
     "genre": "Movies"
   },
   {
@@ -288,7 +288,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1GIwqNG462omTjV_oCNsvY5Aixk1DoCjH/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
     "displayTitle": "VisionQuest",
     "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
     "releaseDate": "2026-10-13",
@@ -302,7 +302,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1NDxAZwrGzg9zTvP7so4zgQV7BZJp4Y1Q/view?usp=drivesdk",
     "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
     "displayTitle": "The Odyssey",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "releaseDate": "2026-07-15",
@@ -316,7 +316,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1A3WtQvuQC_Y97-GcekhAoTjPbcdUQm0C/view?usp=drivesdk",
     "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
     "displayTitle": "The Odyssey",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "releaseDate": "2026-07-15",
@@ -330,7 +330,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1OeReta4FpalJjSSqCjkokeZ3JjxEWDtm/view?usp=drivesdk",
     "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
     "displayTitle": "The Odyssey",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "releaseDate": "2026-07-15",
@@ -404,7 +404,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Satluj",
     "overview": "Triggered by the search for his missing aunt, human rights activist Jaswant Singh Khalra takes on a broken system in a courageous fight to uncover the conspiracy behind thousands of disappearances and extrajudicial killings during the nadir of Punjab’s period of insurgency.",
     "releaseDate": "2026-07-03",
-    "rating": 7.8,
+    "rating": 8,
     "genre": "Movies"
   },
   {
@@ -432,7 +432,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Mollywood Times",
     "overview": "Vineeth Madhavan tries hard to become Malayalam cinema's greatest horror filmmaker, but will the toxic industry affect his dream?",
     "releaseDate": "2026-06-05",
-    "rating": 6.3,
+    "rating": 6.5,
     "genre": "Movies"
   },
   {
@@ -5315,7 +5315,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#ffde00]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
     "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
     "releaseDate": "2026-10-13",
     "rating": 8.1,
@@ -6965,7 +6965,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
     "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
     "releaseDate": "2026-10-19",
     "rating": 7.7,
@@ -6999,7 +6999,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
     "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
     "releaseDate": "2026-11-05",
-    "rating": 7.7,
+    "rating": 7.8,
     "episodes": [
       {
         "id": "1to_XIWXcnhpfGB-Ue7vV8oR_aMc7RgA7",
@@ -7115,7 +7115,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/40Ta26H37lc67c5HXjD8TyDo3CM.jpg",
     "overview": "A clueless slacker and his by-the-book best friend -- two men who can barely manage their own lives -- find the fate of the nation in their hands when they accidentally stumble into a terrorist conspiracy.",
     "releaseDate": "2026-09-17",
-    "rating": 6,
+    "rating": 6.2,
     "episodes": [
       {
         "id": "1TO_C5-mCvGwBzWHvHu19Tk4bIZ7RFVrG",
@@ -7138,7 +7138,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
     "overview": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
     "releaseDate": "2026-10-14",
-    "rating": 7.6,
+    "rating": 7.7,
     "episodes": [
       {
         "id": "1mFRvBNRGdepi85o2TtEfF7aog1JAH43D",
@@ -7166,7 +7166,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
     "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
     "releaseDate": "2026-07-15",
     "rating": 8,
@@ -7277,7 +7277,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/lPUgBm8wwxvRA8hRmfQiHfnACTW.jpg",
     "overview": "Triggered by the search for his missing aunt, human rights activist Jaswant Singh Khalra takes on a broken system in a courageous fight to uncover the conspiracy behind thousands of disappearances and extrajudicial killings during the nadir of Punjab’s period of insurgency.",
     "releaseDate": "2026-07-03",
-    "rating": 7.8,
+    "rating": 8,
     "episodes": [
       {
         "id": "1v_IJT-ukQG2Chq8aTJqxVpNIy6tf8530",
@@ -7323,7 +7323,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wQwbainQ5CtPWbnwXX144rMIS4E.jpg",
     "overview": "Vineeth Madhavan tries hard to become Malayalam cinema's greatest horror filmmaker, but will the toxic industry affect his dream?",
     "releaseDate": "2026-06-05",
-    "rating": 6.3,
+    "rating": 6.5,
     "episodes": [
       {
         "id": "18OtGXIM5xbFzf-uCmQTcdCp3t5E4oArT",
