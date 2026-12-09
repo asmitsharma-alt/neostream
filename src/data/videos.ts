@@ -96,7 +96,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Scene",
     "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
     "releaseDate": "2026-11-05",
-    "rating": 7.6,
+    "rating": 7.7,
     "genre": "Movies"
   },
   {
@@ -110,7 +110,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Scene",
     "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
     "releaseDate": "2026-11-05",
-    "rating": 7.6,
+    "rating": 7.7,
     "genre": "Movies"
   },
   {
@@ -124,7 +124,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Scene",
     "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
     "releaseDate": "2026-11-05",
-    "rating": 7.6,
+    "rating": 7.7,
     "genre": "Movies"
   },
   {
@@ -194,7 +194,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Baththa",
     "overview": "In 1986 Madras, a timid eight-year-old boy accidentally traps a feared gangster inside a deserted school toilet. As the gangster is forced to confront hunger, loneliness and his own vulnerability, an unlikely bond begins to grow between the two.",
     "releaseDate": "2026-10-01",
-    "rating": 7.8,
+    "rating": 8.1,
     "genre": "Movies"
   },
   {
@@ -992,7 +992,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhurandhar: The Revenge",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.2,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -3106,7 +3106,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.1,
+    "rating": 5,
     "genre": "Movies"
   },
   {
@@ -3120,7 +3120,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.1,
+    "rating": 5,
     "genre": "Movies"
   },
   {
@@ -3134,7 +3134,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.1,
+    "rating": 5,
     "genre": "Movies"
   },
   {
@@ -3148,7 +3148,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jana Nayagan",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.1,
+    "rating": 5,
     "genre": "Movies"
   },
   {
@@ -4394,7 +4394,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhurandhar: The Revenge",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.2,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -4408,7 +4408,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dhurandhar: The Revenge",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.2,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -5010,7 +5010,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "3BHK",
     "overview": "A middle-class family battles financial hurdles and personal setbacks while pursuing their dream of owning a home in the bustling city.",
     "releaseDate": "2025-07-04",
-    "rating": 6.8,
+    "rating": 7.1,
     "genre": "Movies"
   },
   {
@@ -5024,7 +5024,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "3BHK",
     "overview": "A middle-class family battles financial hurdles and personal setbacks while pursuing their dream of owning a home in the bustling city.",
     "releaseDate": "2025-07-04",
-    "rating": 6.8,
+    "rating": 7.1,
     "genre": "Movies"
   },
   {
@@ -6999,7 +6999,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
     "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
     "releaseDate": "2026-11-05",
-    "rating": 7.6,
+    "rating": 7.7,
     "episodes": [
       {
         "id": "1to_XIWXcnhpfGB-Ue7vV8oR_aMc7RgA7",
@@ -7061,7 +7061,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
     "overview": "In 1986 Madras, a timid eight-year-old boy accidentally traps a feared gangster inside a deserted school toilet. As the gangster is forced to confront hunger, loneliness and his own vulnerability, an unlikely bond begins to grow between the two.",
     "releaseDate": "2026-10-01",
-    "rating": 7.8,
+    "rating": 8.1,
     "episodes": [
       {
         "id": "1xMxFqncYBm4Adg8ApceMBZlvnVcyYnH1",
@@ -7614,7 +7614,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
     "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
     "releaseDate": "2026-03-18",
-    "rating": 7.2,
+    "rating": 7.3,
     "episodes": [
       {
         "id": "1N-HZaLYZCZQJrefz8fP4CeVAIoijgC3N",
@@ -8652,7 +8652,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "overview": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
     "releaseDate": "2026-07-22",
-    "rating": 5.1,
+    "rating": 5,
     "episodes": [
       {
         "id": "1zyKdPixVwd0jDegdE-aZGzGdaav2DofZ",
@@ -9506,7 +9506,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/kCC8cxu23zctMenwXIS3EC2hJnn.jpg",
     "overview": "A middle-class family battles financial hurdles and personal setbacks while pursuing their dream of owning a home in the bustling city.",
     "releaseDate": "2025-07-04",
-    "rating": 6.8,
+    "rating": 7.1,
     "episodes": [
       {
         "id": "1pp0Gsr3mgkYZs5s2ANk1OJhwi7ypUXu1",
