@@ -40,7 +40,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Wildwood",
     "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
     "releaseDate": "2026-10-22",
-    "rating": 8.4,
+    "rating": 8.3,
     "genre": "Movies"
   },
   {
@@ -54,7 +54,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Wildwood",
     "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
     "releaseDate": "2026-10-22",
-    "rating": 8.4,
+    "rating": 8.3,
     "genre": "Movies"
   },
   {
@@ -64,7 +64,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1tzB16KpYK8l4AEo_fNpn_HPMBZC9Tj5w/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
     "displayTitle": "Clayface",
     "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
     "releaseDate": "2026-10-19",
@@ -78,7 +78,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1lrASgVrl2Cnz88S3Wofj34hDR8UEw0d7/view?usp=drivesdk",
     "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
     "displayTitle": "Clayface",
     "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
     "releaseDate": "2026-10-19",
@@ -250,7 +250,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jailer 2",
     "overview": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
     "releaseDate": "2026-10-14",
-    "rating": 7.7,
+    "rating": 7.6,
     "genre": "Movies"
   },
   {
@@ -264,7 +264,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Jailer 2",
     "overview": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
     "releaseDate": "2026-10-14",
-    "rating": 7.7,
+    "rating": 7.6,
     "genre": "Movies"
   },
   {
@@ -1072,7 +1072,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/10kdcp1tezwgURhFSxpeElvaqGm5d2Rho/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
     "displayTitle": "Project Hail Mary",
     "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
     "releaseDate": "2026-03-15",
@@ -1086,7 +1086,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1Zo63eYHGLPxz7AYLvw30YuHtG8dmxhKp/view?usp=drivesdk",
     "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
     "displayTitle": "Project Hail Mary",
     "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
     "releaseDate": "2026-03-15",
@@ -3582,7 +3582,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Hridayapoorvam",
     "overview": "Sandeep, a middle-aged bachelor who recently got a heart transplant, travels to Pune to attend the engagement of his heart-donor’s daughter, Haritha. Her engagement gets broken and Sandeep injures his back on the same day, forcing him to stay back in Pune for a few weeks, in his heart-donor’s house – who was an adventurous Colonel.",
     "releaseDate": "2025-08-28",
-    "rating": 6.7,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -3596,7 +3596,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Hridayapoorvam",
     "overview": "Sandeep, a middle-aged bachelor who recently got a heart transplant, travels to Pune to attend the engagement of his heart-donor’s daughter, Haritha. Her engagement gets broken and Sandeep injures his back on the same day, forcing him to stay back in Pune for a few weeks, in his heart-donor’s house – who was an adventurous Colonel.",
     "releaseDate": "2025-08-28",
-    "rating": 6.7,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -4254,7 +4254,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dude",
     "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
     "releaseDate": "2025-10-17",
-    "rating": 5.4,
+    "rating": 5.5,
     "genre": "Movies"
   },
   {
@@ -4268,7 +4268,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Dude",
     "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
     "releaseDate": "2025-10-17",
-    "rating": 5.4,
+    "rating": 5.5,
     "genre": "Movies"
   },
   {
@@ -5062,7 +5062,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1tIrCNE6Iv7YGpTY94_C1euuPMq4ZI6D-/view?usp=drivesdk",
     "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
     "displayTitle": "Project Hail Mary",
     "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
     "releaseDate": "2026-03-15",
@@ -6937,7 +6937,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
     "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
     "releaseDate": "2026-10-22",
-    "rating": 8.4,
+    "rating": 8.3,
     "episodes": [
       {
         "id": "18IkLWGDVQZ5OftxBSAnuqaMzcXc8QMJw",
@@ -6965,7 +6965,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
     "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
     "releaseDate": "2026-10-19",
     "rating": 7.7,
@@ -7138,7 +7138,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
     "overview": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
     "releaseDate": "2026-10-14",
-    "rating": 7.7,
+    "rating": 7.6,
     "episodes": [
       {
         "id": "1mFRvBNRGdepi85o2TtEfF7aog1JAH43D",
@@ -7673,7 +7673,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#ffafcc]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
     "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
     "releaseDate": "2026-03-15",
     "rating": 8.6,
@@ -8761,7 +8761,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/7HATFCB88pCbTyFytbUM48aZtpy.jpg",
     "overview": "Sandeep, a middle-aged bachelor who recently got a heart transplant, travels to Pune to attend the engagement of his heart-donor’s daughter, Haritha. Her engagement gets broken and Sandeep injures his back on the same day, forcing him to stay back in Pune for a few weeks, in his heart-donor’s house – who was an adventurous Colonel.",
     "releaseDate": "2025-08-28",
-    "rating": 6.7,
+    "rating": 6.6,
     "episodes": [
       {
         "id": "1SqKfjN10VVjxsGPgWwFcG3s5H9CLwJQd",
@@ -9041,7 +9041,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/kDRkOFPkjYjubhiIcvurBKuLSRI.jpg",
     "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
     "releaseDate": "2025-10-17",
-    "rating": 5.4,
+    "rating": 5.5,
     "episodes": [
       {
         "id": "17RgqHWQlpDMel5zmEUx3_5aPwwQNvZmN",
