@@ -64,9 +64,9 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/18IkLWGDVQZ5OftxBSAnuqaMzcXc8QMJw/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/9nj4hBccBXBIrUpW7HHvrsownz2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
     "displayTitle": "Wildwood",
-    "overview": "After her baby brother is abducted by a murder of crows, a headstrong teenager and her unlikely companion must risk everything by entering a darkly magical forest teeming with talking animals, bandits, and powerful forces to bring him home.",
+    "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
     "releaseDate": "2026-10-22",
     "rating": 8.3,
     "genre": "Movies"
@@ -78,9 +78,9 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1ssoMjIsrZXwbRkRDJwFtWLdZkE7Swfrb/view?usp=drivesdk",
     "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/9nj4hBccBXBIrUpW7HHvrsownz2.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
     "displayTitle": "Wildwood",
-    "overview": "After her baby brother is abducted by a murder of crows, a headstrong teenager and her unlikely companion must risk everything by entering a darkly magical forest teeming with talking animals, bandits, and powerful forces to bring him home.",
+    "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
     "releaseDate": "2026-10-22",
     "rating": 8.3,
     "genre": "Movies"
@@ -2840,7 +2840,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Manjummel Boys",
     "overview": "A carefree vacation turns into a desperate race against time when a group of lifelong friends must unite to save one of their own from a notoriously perilous, uncharted abyss deep within the Guna Caves.",
     "releaseDate": "2024-02-22",
-    "rating": 7.9,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -2854,7 +2854,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Manjummel Boys",
     "overview": "A carefree vacation turns into a desperate race against time when a group of lifelong friends must unite to save one of their own from a notoriously perilous, uncharted abyss deep within the Guna Caves.",
     "releaseDate": "2024-02-22",
-    "rating": 7.9,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -4254,7 +4254,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Eko",
     "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
     "releaseDate": "2025-11-21",
-    "rating": 7.4,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -4268,7 +4268,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Eko",
     "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
     "releaseDate": "2025-11-21",
-    "rating": 7.4,
+    "rating": 7.3,
     "genre": "Movies"
   },
   {
@@ -7016,8 +7016,8 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#ffde00]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/9nj4hBccBXBIrUpW7HHvrsownz2.jpg",
-    "overview": "After her baby brother is abducted by a murder of crows, a headstrong teenager and her unlikely companion must risk everything by entering a darkly magical forest teeming with talking animals, bandits, and powerful forces to bring him home.",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+    "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
     "releaseDate": "2026-10-22",
     "rating": 8.3,
     "episodes": [
@@ -8393,7 +8393,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/zGsHpuMN412VyzJZZnQeq4lMdjF.jpg",
     "overview": "A carefree vacation turns into a desperate race against time when a group of lifelong friends must unite to save one of their own from a notoriously perilous, uncharted abyss deep within the Guna Caves.",
     "releaseDate": "2024-02-22",
-    "rating": 7.9,
+    "rating": 7.8,
     "episodes": [
       {
         "id": "1iEf_rnpE1UExP9IERcLIeupAqTcgAgOd",
@@ -9069,7 +9069,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/1NegG8bZRn3Fc1wluAbMeR19rym.jpg",
     "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
     "releaseDate": "2025-11-21",
-    "rating": 7.4,
+    "rating": 7.3,
     "episodes": [
       {
         "id": "1dJ-m2hiKbM9lUR4KJNQ4yA50ulKAToAK",
