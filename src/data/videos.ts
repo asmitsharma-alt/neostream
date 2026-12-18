@@ -54,7 +54,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "O.M: Operation Mole",
     "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
     "releaseDate": "2026-11-19",
-    "rating": 7.6,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -7030,7 +7030,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wG2KOxljS6wG5J1s6PGkIPhRLSV.jpg",
     "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
     "releaseDate": "2026-11-19",
-    "rating": 7.6,
+    "rating": 7.4,
     "episodes": [
       {
         "id": "1T2zihxrba6x-dcmDsSlV3AxwkWldFzsn",
