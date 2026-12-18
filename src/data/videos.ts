@@ -36,11 +36,11 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1njyhCGCUnsPMCLWgOyMHbd8ljEd9s5y_/view?usp=drivesdk",
     "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
     "displayTitle": "Ray Gunn",
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "releaseDate": "2026-12-02",
-    "rating": 8.2,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -306,7 +306,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Vibe",
     "overview": "A clueless slacker and his by-the-book best friend -- two men who can barely manage their own lives -- find the fate of the nation in their hands when they accidentally stumble into a terrorist conspiracy.",
     "releaseDate": "2026-09-17",
-    "rating": 6.2,
+    "rating": 6.4,
     "genre": "Movies"
   },
   {
@@ -7018,10 +7018,10 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#90f1ef]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "releaseDate": "2026-12-02",
-    "rating": 8.2,
+    "rating": 7.8,
     "episodes": [
       {
         "id": "1njyhCGCUnsPMCLWgOyMHbd8ljEd9s5y_",
@@ -7322,7 +7322,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/40Ta26H37lc67c5HXjD8TyDo3CM.jpg",
     "overview": "A clueless slacker and his by-the-book best friend -- two men who can barely manage their own lives -- find the fate of the nation in their hands when they accidentally stumble into a terrorist conspiracy.",
     "releaseDate": "2026-09-17",
-    "rating": 6.2,
+    "rating": 6.4,
     "episodes": [
       {
         "id": "1TO_C5-mCvGwBzWHvHu19Tk4bIZ7RFVrG",
