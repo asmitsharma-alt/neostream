@@ -40,7 +40,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Ray Gunn",
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "releaseDate": "2026-12-02",
-    "rating": 7.9,
+    "rating": 8,
     "genre": "Movies"
   },
   {
@@ -64,7 +64,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1T2zihxrba6x-dcmDsSlV3AxwkWldFzsn/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/tDJZJYT3GMpO0UbpSdmsBUM5fFH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/ohyzHC7naW2Cnq4rNYjYTy2FVcb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
     "displayTitle": "O.M: Operation Mole",
     "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
     "releaseDate": "2026-11-19",
@@ -7021,7 +7021,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "releaseDate": "2026-12-02",
-    "rating": 7.9,
+    "rating": 8,
     "episodes": [
       {
         "id": "1njyhCGCUnsPMCLWgOyMHbd8ljEd9s5y_",
@@ -7064,7 +7064,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#ffde00]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/tDJZJYT3GMpO0UbpSdmsBUM5fFH.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/ohyzHC7naW2Cnq4rNYjYTy2FVcb.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
     "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
     "releaseDate": "2026-11-19",
     "rating": 7.7,
