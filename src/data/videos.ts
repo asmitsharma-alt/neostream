@@ -306,7 +306,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Vibe",
     "overview": "A clueless slacker and his by-the-book best friend -- two men who can barely manage their own lives -- find the fate of the nation in their hands when they accidentally stumble into a terrorist conspiracy.",
     "releaseDate": "2026-09-17",
-    "rating": 6.4,
+    "rating": 6.6,
     "genre": "Movies"
   },
   {
@@ -7322,7 +7322,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/40Ta26H37lc67c5HXjD8TyDo3CM.jpg",
     "overview": "A clueless slacker and his by-the-book best friend -- two men who can barely manage their own lives -- find the fate of the nation in their hands when they accidentally stumble into a terrorist conspiracy.",
     "releaseDate": "2026-09-17",
-    "rating": 6.4,
+    "rating": 6.6,
     "episodes": [
       {
         "id": "1TO_C5-mCvGwBzWHvHu19Tk4bIZ7RFVrG",
