@@ -68,7 +68,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "O.M: Operation Mole",
     "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
     "releaseDate": "2026-11-19",
-    "rating": 7.6,
+    "rating": 7.5,
     "genre": "Movies"
   },
   {
@@ -1156,7 +1156,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/10kdcp1tezwgURhFSxpeElvaqGm5d2Rho/view?usp=drivesdk",
     "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg",
     "displayTitle": "Project Hail Mary",
     "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
     "releaseDate": "2026-03-15",
@@ -1170,7 +1170,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1Zo63eYHGLPxz7AYLvw30YuHtG8dmxhKp/view?usp=drivesdk",
     "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg",
     "displayTitle": "Project Hail Mary",
     "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
     "releaseDate": "2026-03-15",
@@ -5146,7 +5146,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1tIrCNE6Iv7YGpTY94_C1euuPMq4ZI6D-/view?usp=drivesdk",
     "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg",
     "displayTitle": "Project Hail Mary",
     "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
     "releaseDate": "2026-03-15",
@@ -7067,7 +7067,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
     "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
     "releaseDate": "2026-11-19",
-    "rating": 7.6,
+    "rating": 7.5,
     "episodes": [
       {
         "id": "1T2zihxrba6x-dcmDsSlV3AxwkWldFzsn",
@@ -7880,7 +7880,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg",
     "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
     "releaseDate": "2026-03-15",
     "rating": 8.6,
