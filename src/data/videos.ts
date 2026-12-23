@@ -40,7 +40,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Ray Gunn",
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "releaseDate": "2026-12-02",
-    "rating": 7.8,
+    "rating": 7.9,
     "genre": "Movies"
   },
   {
@@ -7021,7 +7021,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "releaseDate": "2026-12-02",
-    "rating": 7.8,
+    "rating": 7.9,
     "episodes": [
       {
         "id": "1njyhCGCUnsPMCLWgOyMHbd8ljEd9s5y_",
