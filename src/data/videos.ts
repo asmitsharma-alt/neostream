@@ -40,7 +40,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Ray Gunn",
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "releaseDate": "2026-12-02",
-    "rating": 7.9,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -63,12 +63,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "O.M-Operation.Mole.2026.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1T2zihxrba6x-dcmDsSlV3AxwkWldFzsn/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
-    "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tFjTBrdLbl1zjbDXGeBNNYnGytz.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
     "displayTitle": "O.M: Operation Mole",
     "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
     "releaseDate": "2026-11-19",
-    "rating": 7.5,
+    "rating": 7.6,
     "genre": "Movies"
   },
   {
@@ -4754,7 +4754,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/drive/folders/1XlTIlKyde6o7AOsXzGx0L4dXhUPw0Ego",
     "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/crBfxNvvsQV3rATX12EuX4W9ECo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/2tZkjvB5f4jCq1s8eDNM7Uo3MeK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
     "overview": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos.",
     "releaseDate": "2025-09-19",
@@ -4768,7 +4768,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1POyqg7ItuaVVi1eDiA0udIJmd7itEbhJ/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/crBfxNvvsQV3rATX12EuX4W9ECo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/2tZkjvB5f4jCq1s8eDNM7Uo3MeK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
     "overview": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos.",
     "releaseDate": "2025-09-19",
@@ -5306,7 +5306,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#a2d2ff]",
     "genre": "Anime",
     "poster": "https://image.tmdb.org/t/p/w500/crBfxNvvsQV3rATX12EuX4W9ECo.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/2tZkjvB5f4jCq1s8eDNM7Uo3MeK.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/gqTz24ZRsCP6AKjARmEivY7m0cK.jpg",
     "overview": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos.",
     "releaseDate": "2025-09-19",
     "rating": 8.6,
@@ -7021,7 +7021,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "releaseDate": "2026-12-02",
-    "rating": 7.9,
+    "rating": 7.8,
     "episodes": [
       {
         "id": "1njyhCGCUnsPMCLWgOyMHbd8ljEd9s5y_",
@@ -7063,11 +7063,11 @@ export const ALL_SERIES: SeriesEntry[] = [
     "displayTitle": "O.M: Operation Mole",
     "color": "bg-[#ffde00]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/tFjTBrdLbl1zjbDXGeBNNYnGytz.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
     "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
     "releaseDate": "2026-11-19",
-    "rating": 7.5,
+    "rating": 7.6,
     "episodes": [
       {
         "id": "1T2zihxrba6x-dcmDsSlV3AxwkWldFzsn",
