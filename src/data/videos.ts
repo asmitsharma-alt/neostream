@@ -54,7 +54,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Proxies",
     "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
     "releaseDate": "2026-12-11",
-    "rating": 7.9,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -7044,7 +7044,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
     "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
     "releaseDate": "2026-12-11",
-    "rating": 7.9,
+    "rating": 7.8,
     "episodes": [
       {
         "id": "11ev_Y7rIGP0oTekoPh-27pt1GDYhnfVI",
