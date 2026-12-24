@@ -82,7 +82,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "I Play Rocky",
     "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
     "releaseDate": "2026-11-06",
-    "rating": 8.1,
+    "rating": 8,
     "genre": "Movies"
   },
   {
@@ -7090,7 +7090,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
     "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
     "releaseDate": "2026-11-06",
-    "rating": 8.1,
+    "rating": 8,
     "episodes": [
       {
         "id": "12337HW3gIFQ9yWpdig_XONpgiwQkPK2j",
