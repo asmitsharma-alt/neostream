@@ -40,7 +40,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Ray Gunn",
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "releaseDate": "2026-12-02",
-    "rating": 7.9,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -82,7 +82,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "I Play Rocky",
     "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
     "releaseDate": "2026-11-06",
-    "rating": 8,
+    "rating": 8.1,
     "genre": "Movies"
   },
   {
@@ -1074,7 +1074,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "poster": "https://image.tmdb.org/t/p/w500/ov8vrRLZGoXHpYjSY9Vpv1tHJX7.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
     "displayTitle": "Dhurandhar: The Revenge",
-    "overview": "",
+    "overview": "As rivals close in, the mission spirals into a personal war, spurring a bloodbath in Lyari. Navigating maddening power, a long-kept cover is now at stake!",
     "releaseDate": "2026-03-18",
     "rating": 7.3,
     "genre": "Movies"
@@ -4476,7 +4476,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "poster": "https://image.tmdb.org/t/p/w500/ov8vrRLZGoXHpYjSY9Vpv1tHJX7.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
     "displayTitle": "Dhurandhar: The Revenge",
-    "overview": "",
+    "overview": "As rivals close in, the mission spirals into a personal war, spurring a bloodbath in Lyari. Navigating maddening power, a long-kept cover is now at stake!",
     "releaseDate": "2026-03-18",
     "rating": 7.3,
     "genre": "Movies"
@@ -4490,7 +4490,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "poster": "https://image.tmdb.org/t/p/w500/ov8vrRLZGoXHpYjSY9Vpv1tHJX7.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
     "displayTitle": "Dhurandhar: The Revenge",
-    "overview": "",
+    "overview": "As rivals close in, the mission spirals into a personal war, spurring a bloodbath in Lyari. Navigating maddening power, a long-kept cover is now at stake!",
     "releaseDate": "2026-03-18",
     "rating": 7.3,
     "genre": "Movies"
@@ -7021,7 +7021,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "releaseDate": "2026-12-02",
-    "rating": 7.9,
+    "rating": 7.8,
     "episodes": [
       {
         "id": "1njyhCGCUnsPMCLWgOyMHbd8ljEd9s5y_",
@@ -7090,7 +7090,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
     "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
     "releaseDate": "2026-11-06",
-    "rating": 8,
+    "rating": 8.1,
     "episodes": [
       {
         "id": "12337HW3gIFQ9yWpdig_XONpgiwQkPK2j",
@@ -7819,7 +7819,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/ov8vrRLZGoXHpYjSY9Vpv1tHJX7.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
-    "overview": "",
+    "overview": "As rivals close in, the mission spirals into a personal war, spurring a bloodbath in Lyari. Navigating maddening power, a long-kept cover is now at stake!",
     "releaseDate": "2026-03-18",
     "rating": 7.3,
     "episodes": [
