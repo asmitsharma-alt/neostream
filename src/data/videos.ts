@@ -36,11 +36,11 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1lT7VTK6w7ZxoDfNUZfz2ACZw7dsBNMCn/view?usp=drivesdk",
     "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/a6u8Q88S9iktsy1kvg6Xx4zXsUG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
     "displayTitle": "Aakasamlo Oka Tara",
     "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
     "releaseDate": "2026-11-20",
-    "rating": 8.8,
+    "rating": 8.7,
     "genre": "Movies"
   },
   {
@@ -1328,7 +1328,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "They Will Kill You",
     "overview": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult.",
     "releaseDate": "2026-03-25",
-    "rating": 6.9,
+    "rating": 6.8,
     "genre": "Movies"
   },
   {
@@ -3176,7 +3176,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Kennedy",
     "overview": "An insomniac former cop, Kennedy has been presumed dead for years. Yet, in secret, he continues to serve a corrupt system while seeking redemption. Halfway between thriller and film noir, Kennedy chronicles a violent and bloody vendetta in the dark streets of Mumbai. At the rate of the murders, Kennedy's character reveals itself more and more and sinks into a spiral that seems to have no way out.",
     "releaseDate": "2023-05-24",
-    "rating": 6.3,
+    "rating": 6.2,
     "genre": "Movies"
   },
   {
@@ -3190,7 +3190,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Kennedy",
     "overview": "An insomniac former cop, Kennedy has been presumed dead for years. Yet, in secret, he continues to serve a corrupt system while seeking redemption. Halfway between thriller and film noir, Kennedy chronicles a violent and bloody vendetta in the dark streets of Mumbai. At the rate of the murders, Kennedy's character reveals itself more and more and sinks into a spiral that seems to have no way out.",
     "releaseDate": "2023-05-24",
-    "rating": 6.3,
+    "rating": 6.2,
     "genre": "Movies"
   },
   {
@@ -7135,10 +7135,10 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#90f1ef]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/a6u8Q88S9iktsy1kvg6Xx4zXsUG.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
     "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
     "releaseDate": "2026-11-20",
-    "rating": 8.8,
+    "rating": 8.7,
     "episodes": [
       {
         "id": "1lT7VTK6w7ZxoDfNUZfz2ACZw7dsBNMCn",
@@ -8085,7 +8085,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/qnTdOizsXBzYu3uIbfhHSfE29TE.jpg",
     "overview": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult.",
     "releaseDate": "2026-03-25",
-    "rating": 6.9,
+    "rating": 6.8,
     "episodes": [
       {
         "id": "1tJ6Gi51_g7oYW-Ow67NZx3FEVur09igX",
@@ -8906,7 +8906,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/AspsIxsgWYlV2hL2WD2FHQo9eVe.jpg",
     "overview": "An insomniac former cop, Kennedy has been presumed dead for years. Yet, in secret, he continues to serve a corrupt system while seeking redemption. Halfway between thriller and film noir, Kennedy chronicles a violent and bloody vendetta in the dark streets of Mumbai. At the rate of the murders, Kennedy's character reveals itself more and more and sinks into a spiral that seems to have no way out.",
     "releaseDate": "2023-05-24",
-    "rating": 6.3,
+    "rating": 6.2,
     "episodes": [
       {
         "id": "1OcBJWoaYZOtRwgLStbz4rgSZwBKi6MYb",
