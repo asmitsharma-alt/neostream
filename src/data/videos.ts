@@ -106,7 +106,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1njyhCGCUnsPMCLWgOyMHbd8ljEd9s5y_/view?usp=drivesdk",
     "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
     "displayTitle": "Ray Gunn",
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "releaseDate": "2026-12-02",
@@ -334,7 +334,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "You Can See Everything",
     "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
     "releaseDate": "2026-10-16",
-    "rating": 8.3,
+    "rating": 8.2,
     "genre": "Movies"
   },
   {
@@ -7158,7 +7158,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#ffde00]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "releaseDate": "2026-12-02",
     "rating": 7.9,
@@ -7408,7 +7408,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
     "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
     "releaseDate": "2026-10-16",
-    "rating": 8.3,
+    "rating": 8.2,
     "episodes": [
       {
         "id": "1xOPi70WIeKd0I8IuYTbWNT_s9EQcZK8h",
