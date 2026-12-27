@@ -54,7 +54,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Harry Potter",
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "releaseDate": "2026-12-25",
-    "rating": 7.7,
+    "rating": 7.9,
     "genre": "TV Series"
   },
   {
@@ -68,7 +68,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Harry Potter",
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "releaseDate": "2026-12-25",
-    "rating": 7.7,
+    "rating": 7.9,
     "genre": "TV Series"
   },
   {
@@ -82,7 +82,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Harry Potter",
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "releaseDate": "2026-12-25",
-    "rating": 7.7,
+    "rating": 7.9,
     "genre": "TV Series"
   },
   {
@@ -96,7 +96,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Harry Potter",
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "releaseDate": "2026-12-25",
-    "rating": 7.7,
+    "rating": 7.9,
     "genre": "TV Series"
   },
   {
@@ -5410,7 +5410,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "releaseDate": "2026-12-25",
-    "rating": 7.7,
+    "rating": 7.9,
     "episodes": [
       {
         "id": "1lGhLc-2ateSCHM2mRlGeSRTU58-YQ0LN",
