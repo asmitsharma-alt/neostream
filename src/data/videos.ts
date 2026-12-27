@@ -40,7 +40,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Aakasamlo Oka Tara",
     "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
     "releaseDate": "2026-11-20",
-    "rating": 8.7,
+    "rating": 8.9,
     "genre": "Movies"
   },
   {
@@ -54,7 +54,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Harry Potter",
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "releaseDate": "2026-12-25",
-    "rating": 7.4,
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -68,7 +68,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Harry Potter",
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "releaseDate": "2026-12-25",
-    "rating": 7.4,
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -82,7 +82,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Harry Potter",
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "releaseDate": "2026-12-25",
-    "rating": 7.4,
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -96,7 +96,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Harry Potter",
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "releaseDate": "2026-12-25",
-    "rating": 7.4,
+    "rating": 7.7,
     "genre": "TV Series"
   },
   {
@@ -194,7 +194,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Wildwood",
     "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
     "releaseDate": "2026-10-22",
-    "rating": 8.3,
+    "rating": 8.2,
     "genre": "Movies"
   },
   {
@@ -208,7 +208,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Wildwood",
     "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
     "releaseDate": "2026-10-22",
-    "rating": 8.3,
+    "rating": 8.2,
     "genre": "Movies"
   },
   {
@@ -399,7 +399,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Jailer-2.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1mFRvBNRGdepi85o2TtEfF7aog1JAH43D/view?usp=drivesdk",
     "color": "bg-[#ffde00]",
-    "poster": "https://image.tmdb.org/t/p/w500/pe0waVwp4axDz02myzoYS2TrJbE.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
     "displayTitle": "Jailer 2",
     "overview": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
@@ -413,7 +413,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Jailer-2.2026.4K-2160p.SDR.AMZN.WEB-DL.Hindi-Multi.DDP5.1.HEVC.ESub.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1cDYTAwUVgrqPyyCD24LXW1iASWICjq5b/view?usp=drivesdk",
     "color": "bg-[#cdb4db]",
-    "poster": "https://image.tmdb.org/t/p/w500/pe0waVwp4axDz02myzoYS2TrJbE.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
     "displayTitle": "Jailer 2",
     "overview": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
@@ -5410,7 +5410,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "releaseDate": "2026-12-25",
-    "rating": 7.4,
+    "rating": 7.7,
     "episodes": [
       {
         "id": "1lGhLc-2ateSCHM2mRlGeSRTU58-YQ0LN",
@@ -7138,7 +7138,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
     "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
     "releaseDate": "2026-11-20",
-    "rating": 8.7,
+    "rating": 8.9,
     "episodes": [
       {
         "id": "1lT7VTK6w7ZxoDfNUZfz2ACZw7dsBNMCn",
@@ -7307,7 +7307,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
     "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
     "releaseDate": "2026-10-22",
-    "rating": 8.3,
+    "rating": 8.2,
     "episodes": [
       {
         "id": "18IkLWGDVQZ5OftxBSAnuqaMzcXc8QMJw",
@@ -7481,7 +7481,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "displayTitle": "Jailer 2",
     "color": "bg-[#90f1ef]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/pe0waVwp4axDz02myzoYS2TrJbE.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
     "overview": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
     "releaseDate": "2026-10-14",
