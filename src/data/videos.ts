@@ -68,7 +68,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Aakasamlo Oka Tara",
     "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
     "releaseDate": "2026-11-20",
-    "rating": 8.2,
+    "rating": 8.1,
     "genre": "Movies"
   },
   {
@@ -110,7 +110,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Aakasamlo Oka Tara",
     "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
     "releaseDate": "2026-11-20",
-    "rating": 8.2,
+    "rating": 8.1,
     "genre": "Movies"
   },
   {
@@ -404,7 +404,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "You Can See Everything",
     "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
     "releaseDate": "2026-10-16",
-    "rating": 8.3,
+    "rating": 8.2,
     "genre": "Movies"
   },
   {
@@ -7262,7 +7262,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
     "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
     "releaseDate": "2026-11-20",
-    "rating": 8.2,
+    "rating": 8.1,
     "episodes": [
       {
         "id": "1To3q2WoI2nYDswN7wSSNtX_UFubHhru_",
@@ -7563,7 +7563,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
     "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
     "releaseDate": "2026-10-16",
-    "rating": 8.3,
+    "rating": 8.2,
     "episodes": [
       {
         "id": "1xOPi70WIeKd0I8IuYTbWNT_s9EQcZK8h",
