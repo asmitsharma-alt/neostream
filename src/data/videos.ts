@@ -106,7 +106,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/14nh6O8OEv_Hf8599NH3sB1S40yoQQb1f/view?usp=drivesdk",
     "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/1Dpk5rfOwzegr9UvpHYpBEMdXSm.jpg",
     "displayTitle": "Club Kid",
     "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
     "releaseDate": "2026-11-04",
@@ -250,7 +250,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Baththa",
     "overview": "In 1986 Madras, a timid eight-year-old boy accidentally traps a feared gangster inside a deserted school toilet. As the gangster is forced to confront hunger, loneliness and his own vulnerability, an unlikely bond begins to grow between the two.",
     "releaseDate": "2026-10-01",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "Movies"
   },
   {
@@ -432,7 +432,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Baththa",
     "overview": "In 1986 Madras, a timid eight-year-old boy accidentally traps a feared gangster inside a deserted school toilet. As the gangster is forced to confront hunger, loneliness and his own vulnerability, an unlikely bond begins to grow between the two.",
     "releaseDate": "2026-10-01",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "Movies"
   },
   {
@@ -1632,7 +1632,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/drive/folders/17_EB2KVl6NsZ2JmVyt4NOs0O_MBE-u-n",
     "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/6XN1vxHc7kUSqNWtaQKN45J5x2v.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/eGljNfNCrPhFYG2RXXmmE0OKu5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5qTZGBHJNq6riBliYtOnH4yUN6x.jpg",
     "displayTitle": "Uncut Gems",
     "overview": "A charismatic New York City jeweler always on the lookout for the next big score makes a series of high-stakes bets that could lead to the windfall of a lifetime. Howard must perform a precarious high-wire act, balancing business, family, and encroaching adversaries on all sides in his relentless pursuit of the ultimate win.",
     "releaseDate": "2019-12-13",
@@ -1646,7 +1646,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1UnD_o3biX9gVfSswu1VgoRMkNivN5__H/view?usp=drivesdk",
     "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/6XN1vxHc7kUSqNWtaQKN45J5x2v.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/eGljNfNCrPhFYG2RXXmmE0OKu5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5qTZGBHJNq6riBliYtOnH4yUN6x.jpg",
     "displayTitle": "Uncut Gems",
     "overview": "A charismatic New York City jeweler always on the lookout for the next big score makes a series of high-stakes bets that could lead to the windfall of a lifetime. Howard must perform a precarious high-wire act, balancing business, family, and encroaching adversaries on all sides in his relentless pursuit of the ultimate win.",
     "releaseDate": "2019-12-13",
@@ -7327,7 +7327,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#a2d2ff]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/1Dpk5rfOwzegr9UvpHYpBEMdXSm.jpg",
     "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
     "releaseDate": "2026-11-04",
     "rating": 7.7,
@@ -7445,7 +7445,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
     "overview": "In 1986 Madras, a timid eight-year-old boy accidentally traps a feared gangster inside a deserted school toilet. As the gangster is forced to confront hunger, loneliness and his own vulnerability, an unlikely bond begins to grow between the two.",
     "releaseDate": "2026-10-01",
-    "rating": 8.2,
+    "rating": 8.3,
     "episodes": [
       {
         "id": "1cWuxXZkNhmdEa8PHGcws1U6RMXjRPwof",
@@ -8444,7 +8444,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/6XN1vxHc7kUSqNWtaQKN45J5x2v.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/eGljNfNCrPhFYG2RXXmmE0OKu5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/5qTZGBHJNq6riBliYtOnH4yUN6x.jpg",
     "overview": "A charismatic New York City jeweler always on the lookout for the next big score makes a series of high-stakes bets that could lead to the windfall of a lifetime. Howard must perform a precarious high-wire act, balancing business, family, and encroaching adversaries on all sides in his relentless pursuit of the ultimate win.",
     "releaseDate": "2019-12-13",
     "rating": 7.2,
