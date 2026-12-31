@@ -82,7 +82,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Aakasamlo Oka Tara",
     "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
     "releaseDate": "2026-11-20",
-    "rating": 8.2,
+    "rating": 8.1,
     "genre": "Movies"
   },
   {
@@ -124,7 +124,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Aakasamlo Oka Tara",
     "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
     "releaseDate": "2026-11-20",
-    "rating": 8.2,
+    "rating": 8.1,
     "genre": "Movies"
   },
   {
@@ -418,7 +418,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "You Can See Everything",
     "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
     "releaseDate": "2026-10-16",
-    "rating": 8.2,
+    "rating": 8.3,
     "genre": "Movies"
   },
   {
@@ -4487,12 +4487,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Dude.2025.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/17RgqHWQlpDMel5zmEUx3_5aPwwQNvZmN",
     "color": "bg-[#ffafcc]",
-    "poster": "https://image.tmdb.org/t/p/w500/mtQyt1Tx3ppR18BZRUCQQ9VUPZW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/o8kdF2dZNzjEzuVZfgaSLUSVqNH.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/oLUbL4RtynlTtKd1byseeOCkIZO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/kDRkOFPkjYjubhiIcvurBKuLSRI.jpg",
     "displayTitle": "Dude",
-    "overview": "Four best friends negotiate loss and major life changes during the last two weeks of high school.",
-    "releaseDate": "2018-04-20",
-    "rating": 5.5,
+    "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
+    "releaseDate": "2025-10-17",
+    "rating": 5.6,
     "genre": "Movies"
   },
   {
@@ -4501,12 +4501,12 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "title": "Dude.2025.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1W7YJvScGqSW7p68ncKhw_yw56P914PFo/view?usp=drivesdk",
     "color": "bg-[#ffc8dd]",
-    "poster": "https://image.tmdb.org/t/p/w500/mtQyt1Tx3ppR18BZRUCQQ9VUPZW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/o8kdF2dZNzjEzuVZfgaSLUSVqNH.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/oLUbL4RtynlTtKd1byseeOCkIZO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/kDRkOFPkjYjubhiIcvurBKuLSRI.jpg",
     "displayTitle": "Dude",
-    "overview": "Four best friends negotiate loss and major life changes during the last two weeks of high school.",
-    "releaseDate": "2018-04-20",
-    "rating": 5.5,
+    "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
+    "releaseDate": "2025-10-17",
+    "rating": 5.6,
     "genre": "Movies"
   },
   {
@@ -7299,7 +7299,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
     "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
     "releaseDate": "2026-11-20",
-    "rating": 8.2,
+    "rating": 8.1,
     "episodes": [
       {
         "id": "1To3q2WoI2nYDswN7wSSNtX_UFubHhru_",
@@ -7600,7 +7600,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
     "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
     "releaseDate": "2026-10-16",
-    "rating": 8.2,
+    "rating": 8.3,
     "episodes": [
       {
         "id": "1xOPi70WIeKd0I8IuYTbWNT_s9EQcZK8h",
@@ -9576,11 +9576,11 @@ export const ALL_SERIES: SeriesEntry[] = [
     "displayTitle": "Dude",
     "color": "bg-[#ffde00]",
     "genre": "Movies",
-    "poster": "https://image.tmdb.org/t/p/w500/mtQyt1Tx3ppR18BZRUCQQ9VUPZW.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/o8kdF2dZNzjEzuVZfgaSLUSVqNH.jpg",
-    "overview": "Four best friends negotiate loss and major life changes during the last two weeks of high school.",
-    "releaseDate": "2018-04-20",
-    "rating": 5.5,
+    "poster": "https://image.tmdb.org/t/p/w500/oLUbL4RtynlTtKd1byseeOCkIZO.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/kDRkOFPkjYjubhiIcvurBKuLSRI.jpg",
+    "overview": "Childhood friends Agan and Kural are inseparable. When Kural encounters romantic troubles, Agan must balance his hidden feelings for her with his desire to ensure her happiness.",
+    "releaseDate": "2025-10-17",
+    "rating": 5.6,
     "episodes": [
       {
         "id": "17RgqHWQlpDMel5zmEUx3_5aPwwQNvZmN",
