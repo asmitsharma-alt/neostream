@@ -30,11 +30,25 @@ export interface SeriesEntry {
 
 export const FLAT_VIDEOS: VideoEntry[] = [
   {
+    "id": "1lFZmwQFkbVUqI-lxoO3L-dBNjvQ5WCil",
+    "type": "file",
+    "title": "Khiladi.786.2012.1080p.Hindi.BluRay.5.1.ESub.x264-HDHub4u.Tv.mkv",
+    "url": "https://drive.google.com/file/d/1lFZmwQFkbVUqI-lxoO3L-dBNjvQ5WCil/view?usp=drivesdk",
+    "color": "bg-[#90f1ef]",
+    "poster": "https://image.tmdb.org/t/p/w500/3chNHVi7j0jmUvJ1k7n2EYPfFmC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/rhk371OPZApJHQzKfXQBs0twK61.jpg",
+    "displayTitle": "Khiladi 786",
+    "overview": "A father who runs a marriage bureau believes that his son is a failure in life. In order to prove him wrong, his son takes on the task of finding a match for a gangster's sister.",
+    "releaseDate": "2012-12-07",
+    "rating": 4.9,
+    "genre": "Movies"
+  },
+  {
     "id": "17ppYYn_8LuFWSC_R2lv-8mQVEur64oOe",
     "type": "file",
     "title": "Dune-Part.Three.2026.720p.HDTC.Hindi-CLEAN.x264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/17ppYYn_8LuFWSC_R2lv-8mQVEur64oOe/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
     "displayTitle": "Dune: Part Three",
@@ -48,7 +62,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "SAMPLE-Avengers-Doomsday.2026.1080p.WEBRip.HI-TA-TE.LiNE-ENG.5.1.ESub.x264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1huhQTCt8Vj0zAbaW4suRaKc-HtXA_Qem/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": null,
     "backdrop": null,
     "displayTitle": "Sample-avengers-doomsday",
@@ -62,7 +76,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Avengers-Doomsday.2026.1080p.WEBRip.HI-TA-TE.LiNE-ENG.5.1.ESub.x264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1G4NUa8IvKlO0VOAqWEDWFdwW6CHEA-ls/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": null,
     "backdrop": null,
     "displayTitle": "Sample-avengers-doomsday",
@@ -76,7 +90,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "LA.BOLA.NEGRA.2026.1080p.NF.WEB-DL.Es-Es.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1622e7hLuq2Rsr3E5wiBsYP7zShjttzB3/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
     "displayTitle": "LA BOLA NEGRA",
@@ -90,7 +104,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "ENE.Repeat.2026.1080p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1Id53Q7IJTQg3merfbyB-Yy7bOnt9NbPs/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
     "displayTitle": "ENE Repeat",
@@ -104,7 +118,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Scene.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1pdg4Hw-BLsyLRq56ATa_JBKeQZZMFiHD/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/1vjVJKpdT6gha7cpkmDJODpk8mU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
     "displayTitle": "Scene",
@@ -118,7 +132,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Spider-Man.Brand.New.Day.Extended.Cut.2026.1080p.NF.WEB-DL.MULTi.DDP5.1-AAC5.1.AV1-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/15GhjTRJ-xsliddnQ78SEfPiv8ChjkFp_/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
     "displayTitle": "Spider-Man: Brand New Day",
@@ -132,7 +146,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Dorothy.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1QxPyBUqcjcVarhhqIrkZyP7E12bv9GEX/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/o3r5DmWhOKdFmeIUoRJj4CvCqOP.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wlJmF47IHYwzVpG1qA6aYA0UHj.jpg",
     "displayTitle": "Dorothy",
@@ -146,7 +160,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Digger.2026.1080p.10Bit.English.WEB-DL.5.1.HEVC.ESub.x265-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1J8sHF8zb-2voisu6zKaW0lcGhayOZHQ1/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
     "displayTitle": "Digger",
@@ -160,7 +174,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Aakasam.Lo.Oka.Tara.2026.1080p.HEVC.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x265-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1To3q2WoI2nYDswN7wSSNtX_UFubHhru_/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
     "displayTitle": "Aakasamlo Oka Tara",
@@ -174,7 +188,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Digger.2026.1080p.AMZN.WEB-DL.English.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1BW0sZHkJRm0AhZU_HUiRlbQwjgcNlnRY/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
     "displayTitle": "Digger",
@@ -188,7 +202,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Club.Kid.2026.1080p.AMZN.WEB-DL.English.DDP.5.1.x264-4kHDHub.com.mkv",
     "url": "https://drive.google.com/file/d/14nh6O8OEv_Hf8599NH3sB1S40yoQQb1f/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
     "displayTitle": "Club Kid",
@@ -202,7 +216,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Aakasam.Lo.Oka.Tara.2026.1080p.NF.WEB-DL.MULTi.DDP5.1.H.264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1lT7VTK6w7ZxoDfNUZfz2ACZw7dsBNMCn/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
     "displayTitle": "Aakasamlo Oka Tara",
@@ -216,7 +230,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Harry Potter S01E02 1080p AMZN WEB-DL [Hindi-Tamil-Telugu JHS AAC 2.0 + English DDPA 5.1] x264 (DEV1L-4kHdHub).mkv",
     "url": "https://drive.google.com/file/d/1h_kCHVHVlbCpiGaHwWkGr9qMYyC14stw/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
     "displayTitle": "Harry Potter",
@@ -230,7 +244,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Harry Potter S01E01 1080p AMZN WEB-DL [Hindi-Tamil-Telugu JHS AAC 2.0 + English DDPA 5.1] x264 (DEV1L-4kHdHub).mkv",
     "url": "https://drive.google.com/file/d/1lGhLc-2ateSCHM2mRlGeSRTU58-YQ0LN/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
     "displayTitle": "Harry Potter",
@@ -244,7 +258,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Harry.Potter.and.the.Philosophers.Stone.S01E02.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1ak9QRrnU2spDvoDnsXorGarol5VYHa0B/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
     "displayTitle": "Harry Potter",
@@ -258,7 +272,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Harry.Potter.and.the.Philosophers.Stone.S01E01.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1zWRRxTIrq1WP2-9fC9lCF7hoct35AHci/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
     "displayTitle": "Harry Potter",
@@ -272,7 +286,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Ray.Gunn.2026.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1njyhCGCUnsPMCLWgOyMHbd8ljEd9s5y_/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
     "displayTitle": "Ray Gunn",
@@ -286,7 +300,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Proxies.2027.2160p.NF.WEB-DL.MULTi.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/11ev_Y7rIGP0oTekoPh-27pt1GDYhnfVI/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
     "displayTitle": "Proxies",
@@ -300,7 +314,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "O.M-Operation.Mole.2026.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1T2zihxrba6x-dcmDsSlV3AxwkWldFzsn/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
     "displayTitle": "O.M: Operation Mole",
@@ -314,11 +328,11 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "I.Play.Rocky.2026.2160p.iTunes.WEB-DL.DoVi.HDR.English.DDP.5.1.Atmos.x265-4kHDHub.com.mkv",
     "url": "https://drive.google.com/file/d/12337HW3gIFQ9yWpdig_XONpgiwQkPK2j/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
     "displayTitle": "I Play Rocky",
-    "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+    "overview": "An unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, refusing to let anyone else play the lead against seemingly impossible odds. The result is the ultimate underdog story behind the ultimate underdog movie.",
     "releaseDate": "2026-11-06",
     "rating": 8.2,
     "genre": "Movies"
@@ -328,7 +342,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Baththa.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1cWuxXZkNhmdEa8PHGcws1U6RMXjRPwof/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/A1lp9gdy1kr3HtmNBUPGxSydiBJ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
     "displayTitle": "Baththa",
@@ -342,7 +356,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Heart.of.the.Beast.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.AV1-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1XCjUFXD7ejVYxoMR4dl-sXgmtNVALeoI/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
     "displayTitle": "Heart of the Beast",
@@ -356,7 +370,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Wildwood.2026.1080p.iT.WEB-DL.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/18IkLWGDVQZ5OftxBSAnuqaMzcXc8QMJw/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
     "displayTitle": "Wildwood",
@@ -370,7 +384,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Wildwood.2026.1080p.iT.WEB-DL.DDP5.1.Atmos.DV.HDR10P.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1ssoMjIsrZXwbRkRDJwFtWLdZkE7Swfrb/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
     "displayTitle": "Wildwood",
@@ -384,7 +398,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Clayface.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1tzB16KpYK8l4AEo_fNpn_HPMBZC9Tj5w/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
     "displayTitle": "Clayface",
@@ -398,7 +412,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Clayface.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1.English.DDP.5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1lrASgVrl2Cnz88S3Wofj34hDR8UEw0d7/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
     "displayTitle": "Clayface",
@@ -412,7 +426,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Scene.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1to_XIWXcnhpfGB-Ue7vV8oR_aMc7RgA7/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/1vjVJKpdT6gha7cpkmDJODpk8mU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
     "displayTitle": "Scene",
@@ -426,7 +440,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Scene.2026.1080p.HEVC.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x265-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/10gnUCTgQ0GRACGPUxhxRVvMmS6PdZRBh/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/1vjVJKpdT6gha7cpkmDJODpk8mU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
     "displayTitle": "Scene",
@@ -440,7 +454,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Scene.2026.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1Gr3ZaMwwkuRN8eP3RxyVeZfnxEmuOMGo/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/1vjVJKpdT6gha7cpkmDJODpk8mU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
     "displayTitle": "Scene",
@@ -454,7 +468,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Panchayat.S05E03.1080p.AMZN.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1-r6wag6g7u4xk4ea_TasJqwmzdQlp9Vd/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
     "displayTitle": "Panchayat",
@@ -468,7 +482,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Panchayat.S05E02.1080p.AMZN.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1gBqrUGZl60IlqWtOdA_kjCA0QI-xnAAc/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
     "displayTitle": "Panchayat",
@@ -482,7 +496,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Panchayat.S05E01.1080p.AMZN.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/152Q74Xkn7dnE9V7P3EV4Y9gxgVr1yOJ_/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
     "displayTitle": "Panchayat",
@@ -496,7 +510,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "You.Can.See.Everything.2026.1080p.AMZN.WEB-DL.English.DDP.5.1.x264-4kHDHub.com.mkv",
     "url": "https://drive.google.com/file/d/1xOPi70WIeKd0I8IuYTbWNT_s9EQcZK8h/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
     "displayTitle": "You Can See Everything",
@@ -510,7 +524,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Baththa.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1xMxFqncYBm4Adg8ApceMBZlvnVcyYnH1/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/A1lp9gdy1kr3HtmNBUPGxSydiBJ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
     "displayTitle": "Baththa",
@@ -524,7 +538,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Last.Man.In.Tower.2026.1080p.ZEE5.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/14AbOde_NGhmorgh7Nb2_XYd6IeUNSBfp/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/8PHu0eeZABZCT0HrX79UoDAHivi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/A9O4E94jK0vbQne8us5OmoOnelz.jpg",
     "displayTitle": "Last Man in Tower",
@@ -538,7 +552,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Vibe.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1TO_C5-mCvGwBzWHvHu19Tk4bIZ7RFVrG/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/y6S1EYJvM8r2kz11RmPa72XLe8S.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/40Ta26H37lc67c5HXjD8TyDo3CM.jpg",
     "displayTitle": "Vibe",
@@ -552,7 +566,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Indias.Got.Latent.S02E09.NF.Exclusive.Ep.1080p.NF.WEB-DL.Hindi.AAC2.0.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1EUk1Z2WLPC6pbRIvknkunO79AE2qKyOI/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/8jcdd5HqW4nhF2upVGFS0KJ6hdY.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/3qS74RxSO4K9TaxSSHPHc1vCGFW.jpg",
     "displayTitle": "India's Got Latent",
@@ -566,7 +580,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Jailer-2.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1mFRvBNRGdepi85o2TtEfF7aog1JAH43D/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
     "displayTitle": "Jailer 2",
@@ -580,7 +594,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Jailer-2.2026.4K-2160p.SDR.AMZN.WEB-DL.Hindi-Multi.DDP5.1.HEVC.ESub.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1cDYTAwUVgrqPyyCD24LXW1iASWICjq5b/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
     "displayTitle": "Jailer 2",
@@ -594,7 +608,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Last.Man.In.Tower.2026.4K.2160p.SDR.ZEE5.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1o-qZd97jLkHa_SWpJ4r8UlD7fUjXla-J/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/8PHu0eeZABZCT0HrX79UoDAHivi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/A9O4E94jK0vbQne8us5OmoOnelz.jpg",
     "displayTitle": "Last Man in Tower",
@@ -608,7 +622,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "VisionQuest.S01E08.Forever.2160p.DSNP.WEB-DL.Multi.DDP5.1.Atmos.VP9-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1GIwqNG462omTjV_oCNsvY5Aixk1DoCjH/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
     "displayTitle": "VisionQuest",
@@ -622,7 +636,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Odyssey.2026.iMAX.2160p.UHD.BluRay.REMUX.HDR.HEVC.DTS-HD.MA.5.1-4KHDHub.com.mkv",
     "url": "https://drive.google.com/file/d/1NDxAZwrGzg9zTvP7so4zgQV7BZJp4Y1Q/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
     "displayTitle": "The Odyssey",
@@ -636,7 +650,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Odyssey.2026.iMAX.1080p.BluRay.REMUX.AVC.DTS-HD.MA.5.1-4KHDHub.com.mkv",
     "url": "https://drive.google.com/file/d/1A3WtQvuQC_Y97-GcekhAoTjPbcdUQm0C/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
     "displayTitle": "The Odyssey",
@@ -650,7 +664,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Odyssey.2026.1080p.iMAX.BluRay.HIN-TAM-TEL-Line-English.5.1.ESubs.x264-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1OeReta4FpalJjSSqCjkokeZ3JjxEWDtm/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
     "displayTitle": "The Odyssey",
@@ -664,7 +678,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Possible.Love.2026.1080p.NF.WEB-DL.Multi.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1rnPYegZ8xI9495td_VMSOcRcfRMvpT9q/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
     "displayTitle": "Possible Love",
@@ -678,7 +692,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Troy (2004) [Directors Cut] 1080p 10bit BluRay HEVC x265 [Hindi VCD DDP 2.0 224Kbps + English DD 5.1] ESub-(z97-4kHdHub).mkv",
     "url": "https://drive.google.com/file/d/1BwqN-X_Af-z3ax6baJLS7ZgJNwuINHG6/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg",
     "displayTitle": "Troy",
@@ -692,7 +706,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Furious.2026.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.265-4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1uFamWLXIhH6H7LOTFmjHQ0Bhks1KErwL/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
     "displayTitle": "The Furious",
@@ -706,7 +720,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "House.of.the.Dragon.S03E03.1080p.AMZN.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.H.264-4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1g6H-tL_nTnU4hqvkhckGjB4b553ImfnY/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
     "displayTitle": "House of the Dragon",
@@ -720,7 +734,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Satluj.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1v_IJT-ukQG2Chq8aTJqxVpNIy6tf8530/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/4hBI1IHMVgisZkiBPjIH9MgyNzK.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/lPUgBm8wwxvRA8hRmfQiHfnACTW.jpg",
     "displayTitle": "Satluj",
@@ -734,7 +748,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Blast.2026.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1anaLgqBgYmkDw2ss0FU0EgNVxY6Zy2lI/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/mZZBUaAXSeEeO3RovqJssBQyxfK.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/xsoKAonKy1zk5XoQoUG1dUXDCKH.jpg",
     "displayTitle": "Blast",
@@ -748,7 +762,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Mollywood.Times.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Malayam.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/18OtGXIM5xbFzf-uCmQTcdCp3t5E4oArT/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/zUBCBtMsQ8dxnhJhhng4C8U80IU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wQwbainQ5CtPWbnwXX144rMIS4E.jpg",
     "displayTitle": "Mollywood Times",
@@ -762,7 +776,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "X-Men.97.S02E03.Rise.of.Apocalypse.Part.1.1080p.DSNP.WEB-DL.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1bLC9JvBpQQMwKavy5YRFs-F2dj38DvKv/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg",
     "displayTitle": "X-Men '97",
@@ -776,7 +790,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "X-Men.97.S02E03.Rise.of.Apocalypse.Part.1.1080p.DSNP.WEB-DL.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1HjLnsg9WPz8iaqdug5o8z03YXXt1cGkK/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg",
     "displayTitle": "X-Men '97",
@@ -790,7 +804,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "X-Men.97.S02E02.A.Force.to.Be.Reckoned.With.1080p.DSNP.WEB-DL.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/117bTsx6oNB0AC9fQeDji4q-vzUaa8m9p/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg",
     "displayTitle": "X-Men '97",
@@ -804,7 +818,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "X-Men.97.S02E01.Days.of.Past.Future.1080p.DSNP.WEB-DL.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1svPOuCgORVUfGKcnyY68kn6iDIxKLzvB/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg",
     "displayTitle": "X-Men '97",
@@ -818,7 +832,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "X-Men.97.S02E03.Rise.of.Apocalypse.Part.1.1080p.DSNP.WEB-DL.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1r_A_HPa8Zokm6kO5C34bESLQsj7vMt7e/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg",
     "displayTitle": "X-Men '97",
@@ -832,7 +846,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Obsession.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264-KyoGo-4kHdHub.mkv",
     "url": "https://drive.google.com/file/d/1ksZC4BjmgWjrJFKHDyh_kOU9MmydJPjk/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
     "displayTitle": "Obsession",
@@ -846,7 +860,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "House.of.the.Dragon.S03E02.1080p.CRAV.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.H.265-4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1jrVLIyL675iza7SX0QzIViiBWeyx3M8S/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
     "displayTitle": "House of the Dragon",
@@ -860,7 +874,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "FROM.S04E10.If.A.Tree.Falls.In.The.Forest.2160p.MGMP.WEB-DL.English.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1pFunAMu4n8hY7b0GGLLNngfJCS87yRqC/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
     "backdrop": null,
     "displayTitle": "From",
@@ -874,7 +888,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Widows.Bay.2026.S01E08.Your.Baggage.1080p.ATV.WEB-DL.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1B6XtBBdrvZQig6cUrrme7w5vqEdjfNrx/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
     "displayTitle": "Widow's Bay",
@@ -888,7 +902,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Hoppers (2026) 1080p BluRay 10bit HEVC [Hindi DDPA 5.1 + English DDP 7.1] x265 (Silence-4kHDHub).mkv",
     "url": "https://drive.google.com/file/d/1n4Qii4q-lzASyFCzsnyO3BJrBwKuP00G/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/pBDLAQTS2dvQ2lWMLX1NXXnWU0t.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
     "displayTitle": "Hoppers",
@@ -902,7 +916,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Iron.Lung.2026.1080p.PLAY.WEB-DL.DDP5.1.H.264-4kHDHub.com.mkv",
     "url": "https://drive.google.com/file/d/150ysdPFhrVMPR48IxDszR6sOVXo55k_6/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/sIwakdbMGS1krtgendTWpxTY9Hw.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/seuG9UslSFybML8C4enbrE6Hsyz.jpg",
     "displayTitle": "Iron Lung",
@@ -916,7 +930,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Euphoria.S03E07.Rain.or.Shine.1080p.CRAV.WEB-DL.DD5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/14gYVSU3Dq5ZFFHn2OAL7WD3_ae2fiGVw/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg",
     "backdrop": null,
     "displayTitle": "Euphoria",
@@ -930,7 +944,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "FROM.S04E06.The.Heart.Is.A.Lonely.Hunter.2160p.MGMP.WEB-DL.English.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1wV9xG4lyQY8S1G45iCCDzuIpUqTO58eW/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
     "backdrop": null,
     "displayTitle": "From",
@@ -944,7 +958,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "FROM.S04E06.The.Heart.Is.A.Lonely.Hunter.2160p.MGMP.WEB-DL.English.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1Oowz_qB_TZDYbsbPN4u3MlzrQrkRHEBM/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
     "backdrop": null,
     "displayTitle": "From",
@@ -958,7 +972,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "FROM.S04E06.The.Heart.Is.A.Lonely.Hunter.2160p.MGMP.WEB-DL.English.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1LHo8z2ZYBcMJcbjbAvRji9dmk5aG7a74/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
     "backdrop": null,
     "displayTitle": "From",
@@ -972,7 +986,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "FROM.S04E06.The.Heart.Is.A.Lonely.Hunter.1080p.MGMP.WEB-DL.English.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/11MEM-2gD1TW8UZhCq_dEMmDqzay4Ohyt/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
     "backdrop": null,
     "displayTitle": "From",
@@ -986,7 +1000,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1DQy8bbVGVcH98zHt3eCmzxRuU4GjP4rM",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1000,7 +1014,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E22.Hostage.Crisis.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1iDfcg5HeMyBou3ISalmfePqWw8ah5swv/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1014,7 +1028,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E21.Liberty.on.Ryloth.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1S4dEzL9DdfUWDekuTHa_Oi6pxcNu0IiD/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1028,7 +1042,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E20.Innocents.of.Ryloth.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1XW9VZuuRtAdjeRX4HzFVmIeInU-SOtLg/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1042,7 +1056,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E19.Storm.Over.Ryloth.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1Q3YiBix_bzQhCyL72ggINozri4eVk5ul/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1056,7 +1070,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E18.Mystery.of.the.Thousand.Moons.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1qJ2dv1zp2OogFchDANK3N1KmP6_2FmJz/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1070,7 +1084,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E17.Blue.Shadow.Virus.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1hhQQDitDmNN13E_R9iVMVWaWmaDy3CWH/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1084,7 +1098,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E16.The.Hidden.Enemy.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1UPtF6FBfD34hFZqpQt1oXeTogDgOF82G/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1098,7 +1112,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E15.Trespass.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/18Cyn2VvxFIZIYowpVPrCjQzFpcHaNoow/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1112,7 +1126,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E14.Defenders.of.Peace.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1B5L6Azjmj342bDw7EG5hdtPcuGIeV_Fc/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1126,7 +1140,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E13.Jedi.Crash.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/17c01fDza5HCyZQGsmXSrr-ynXUyvvsEZ/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1140,7 +1154,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E12.The.Gungan.General.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1kVZS-xUaEKPMvy1lcYzksqU918o-XNN5/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1154,7 +1168,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E11.Dooku.Captured.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1tWqYIWLLCCHc1qRdB7Mps-ejExOZOZh_/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1168,7 +1182,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E10.Lair.of.Grievous.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1vHcYOj2mR2J9E_FJSsLFNkJMJNrw_88L/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1182,7 +1196,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E09.Cloak.of.Darkness.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1F2iDsL3KYg1JZV2etLrxaecr1e4tQQpg/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1196,7 +1210,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E08.Bombad.Jedi.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1GCa0fz_iO8fWWz5g2IDwuJDsCwmTlFeK/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1210,7 +1224,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E07.Duel.of.the.Droids.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1bjwh5lAYZ15rjJ99ZWFCe-kKUW46XIko/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1224,7 +1238,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E06.Downfall.of.a.Droid.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1U0XcM8bkjZm0HJlH1Hf2N7aIKzB3fIDn/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1238,7 +1252,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E05.Rookies.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1hHjwlaRHVGaEupKRJg0RqRGngBycLj2D/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1252,7 +1266,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E04.Destroy.Malevolence.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/12z3TaCU9_aZ6o2u75uGJG25dPaA-d3X6/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1266,7 +1280,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E03.Shadow.of.Malevolence.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1-Lg5CMlFvGL65VA1pVVxUx7-E8CRCQQD/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1280,7 +1294,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E02.Rising.Malevolence.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1yEhTAQis43fldGguwT8_nbneIYIhmTfq/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1294,7 +1308,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.The.Clone.Wars.2008.S01E01.Ambush.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1EJKL_ENRux93FNk_Xvc94-AtwxEYIJgU/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
     "displayTitle": "Star Wars: The Clone Wars",
@@ -1308,7 +1322,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Dhurandhar-The.Revenge.2026.1080p.10Bit.HEVC.Hindi.DS4K.WEB-DL.5.1.ESub.x265-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1N-HZaLYZCZQJrefz8fP4CeVAIoijgC3N/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/ov8vrRLZGoXHpYjSY9Vpv1tHJX7.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/gRoZG3Z0zJxgElmTsVHOl2dNYXe.jpg",
     "displayTitle": "Dhurandhar: The Revenge",
@@ -1322,7 +1336,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Boys.S05E08.Blood.and.Bone.2160p.AMZN.WEB-DL.DUAL.DDP5.1.Atmos.DV.HDR10+.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/15iINfwHlbXWjnIvQAcYlz04ayzksUpmQ/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
     "backdrop": null,
     "displayTitle": "The Boys",
@@ -1336,7 +1350,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "FROM.S04E05.What.A.Long.Strange.Trip.Its.Been.2160p.MGMP.WEB-DL.English.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1-RNQu9Log50EFq5sL27Jq3FNKezEPJjn/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
     "backdrop": null,
     "displayTitle": "From",
@@ -1350,7 +1364,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Boys.S05E07.The.Frenchman.the.Female.and.the.Man.Called.Mothers.Milk.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/163EYIIzM-at5MpKs_V7nzHiycyEqWLC-/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
     "backdrop": null,
     "displayTitle": "The Boys",
@@ -1364,7 +1378,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Boys.S05E07.The.Frenchman.the.Female.and.the.Man.Called.Mothers.Milk.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/18bC6Q7knzT2VOXnDbSVzZf6i-eERvBp_/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
     "backdrop": null,
     "displayTitle": "The Boys",
@@ -1378,7 +1392,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "A.Marvel.Television.Special.Presentation.--.The.Punisher.One.Last.Kill.2026.2160p.DSNP.WEB-DL.DDP5.1.Atmos.DV.HDR10P.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1V5ztPgKyCGjeOVC9tOM3pAOicBdCLlyR/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg",
     "displayTitle": "The Punisher: One Last Kill",
@@ -1392,7 +1406,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Project Hail Mary (2026) 2160p iT WEB-DL DV HDR 10bit HEVC [Hindi-Tamil-Telugu YTM DDP 5.1 + English DDPA 5.1] x265 (BYNDR-4kHDHub).mkv",
     "url": "https://drive.google.com/file/d/10kdcp1tezwgURhFSxpeElvaqGm5d2Rho/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
     "displayTitle": "Project Hail Mary",
@@ -1406,7 +1420,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Project.Hail.Mary.2026.iMAX.1080p.10Bit.HEVC.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x265-HDHub4u.Ag.mkv",
     "url": "https://drive.google.com/file/d/1Zo63eYHGLPxz7AYLvw30YuHtG8dmxhKp/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
     "displayTitle": "Project Hail Mary",
@@ -1420,7 +1434,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "FROM.S04E04.Of.Myths.and.Monsters.1080p.MGMP.WEB-DL.English.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1XHR7BvuvLfegpfuO5JHU7h6DlPrh-woe/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
     "backdrop": null,
     "displayTitle": "From",
@@ -1434,7 +1448,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Love.Insurance.Kompany.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1wM52nAg3HZCLrgJHAPp9ox4DJnc-W6v7/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/pOWlTPQtU7sBHaNyQtQS4pwLGuf.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/woos7rldBAKG99HmcbNZNpMjwNk.jpg",
     "displayTitle": "Love Insurance Kompany",
@@ -1448,7 +1462,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Boys.S05E05.One-Shots.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1GRZy4w6LuMfG0KXEdO-s1pKPjlfFKDhe/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
     "backdrop": null,
     "displayTitle": "The Boys",
@@ -1462,7 +1476,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Boys.S05E05.One-Shots.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1MkCoaxGzTAT1yIHzmleSFHOOhgJzgcF1/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
     "backdrop": null,
     "displayTitle": "The Boys",
@@ -1476,7 +1490,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Daredevil.Born.Again.S02E07.The.Hateful.Darkness.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1h1cja0yMgout2956FpIODjfOOoPPGfHx/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
     "backdrop": null,
     "displayTitle": "Daredevil Born Again",
@@ -1490,7 +1504,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "They.will.Kill.You.2026.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.265-4kHDHub.com.mkv",
     "url": "https://drive.google.com/file/d/1tJ6Gi51_g7oYW-Ow67NZx3FEVur09igX/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/6oI4oQKTWMVUlr8Ivqydp28Ruu6.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/qnTdOizsXBzYu3uIbfhHSfE29TE.jpg",
     "displayTitle": "They Will Kill You",
@@ -1504,7 +1518,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Nukkad.Naatak.2026.1080p.NF.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1UrrctYBzRnc94iw7Rj-JNcvIY2v07aX0/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/ouT4jOENHVyQ1tvrVK78CP9CBoq.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/mvPs3asYSbVYobQAMw7kDaQQsxO.jpg",
     "displayTitle": "Nukkad Naatak",
@@ -1518,7 +1532,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Daredevil.Born.Again.S02E06.Requiem.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1elP6rpt7ajD8UxKS1Qq4Ha6LC3MhNmTp/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
     "backdrop": null,
     "displayTitle": "Daredevil Born Again",
@@ -1532,7 +1546,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "TAYUAN.2023.1080p.VMX.WEB-DL.AAC2.0.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1xW3PmQVlk-jv5oVi65YwYqNfenV5V7sU/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/ovg8gQ0tWA27oO1VRFdfeAcEbhM.jpg",
     "backdrop": null,
     "displayTitle": "Tayuan",
@@ -1546,7 +1560,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "FROM.S04E01.The.Arrival.1080p.MGMP.WEB-DL.English.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1YgyYVoBh41_stK12dWLNdK5fgDSQyKW0/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
     "backdrop": null,
     "displayTitle": "From",
@@ -1560,7 +1574,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Daredevil.Born.Again.S02E05.The.Grand.Design.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1hMouvmOWpWNGEmX4NcBGXgBGoBrTic8a/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
     "backdrop": null,
     "displayTitle": "Daredevil Born Again",
@@ -1574,7 +1588,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Daredevil.Born.Again.S02E05.The.Grand.Design.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1uiKmOHGq1K5XIVBxLNAzdDP17z6sVKZf/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
     "backdrop": null,
     "displayTitle": "Daredevil Born Again",
@@ -1588,7 +1602,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Invincible.S04E07.DONT.DO.ANYTHING.RASH.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1G-AB-b7nu_c2Mp4zrPeJzaLh3vGc57he/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
     "backdrop": null,
     "displayTitle": "Invincible",
@@ -1602,7 +1616,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Boys.S05E03.Every.One.of.You.Sons.of.Bitches.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1baklk6Ma246VGl5n1S_EM76852UXUdmb/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
     "backdrop": null,
     "displayTitle": "The Boys",
@@ -1616,7 +1630,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Wuthering.Heights.2026.1080p.AMZN.WEB-DL.English.DDP5.1.Atmos.H.265-4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/1g4_lK2Qa6Y5NKbTi7q1GA3wV97gyvvtp",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/3YBce6dTh1D5oCMITXk2S5QhPt.jpg",
     "backdrop": null,
     "displayTitle": "Wuthering Heights",
@@ -1630,7 +1644,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Wuthering.Heights.2026.1080p.AMZN.WEB-DL.English.DDP5.1.Atmos.H.265-4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1CxBmFdVepVoZt6jTqXJDTJi1s4_xVXmZ/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/3YBce6dTh1D5oCMITXk2S5QhPt.jpg",
     "backdrop": null,
     "displayTitle": "Wuthering Heights",
@@ -1644,7 +1658,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Wonder.Man.S01.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.264-4kHDHub",
     "url": "https://drive.google.com/drive/folders/1dW1wooUkeT5EwwB0F1LpZARErPf2jbVk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/6yy9nQlFt2l6UVWzrfhszFCaZ5C.jpg",
     "backdrop": null,
     "displayTitle": "Wonder Man",
@@ -1658,7 +1672,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "With.Love.2026.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/10ohmQZYRm_xilYEHyCvMqaCQMvwbr3oo",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/ifOkjnZ9Ggn8ZkintmXs8tJC8Oe.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/y2gAw8N9OnWr0clWFHLBJHEDxxb.jpg",
     "displayTitle": "From Russia with Love",
@@ -1672,7 +1686,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "With.Love.2026.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1FQzvomdtlbaX7JXKByA2GqHKAWLv3nds/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/ifOkjnZ9Ggn8ZkintmXs8tJC8Oe.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/y2gAw8N9OnWr0clWFHLBJHEDxxb.jpg",
     "displayTitle": "From Russia with Love",
@@ -1686,7 +1700,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "With.Love.2026.1080p.10Bit.HEVC.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/16yTPKHUTQVgUHz0Cl5wLx7Z4BRlnauYi",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/ifOkjnZ9Ggn8ZkintmXs8tJC8Oe.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/y2gAw8N9OnWr0clWFHLBJHEDxxb.jpg",
     "displayTitle": "From Russia with Love",
@@ -1700,7 +1714,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "With.Love.2026.1080p.10Bit.HEVC.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1B2iXgPezka65zaAgFO4xEz4FA9NoCU-e/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/ifOkjnZ9Ggn8ZkintmXs8tJC8Oe.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/y2gAw8N9OnWr0clWFHLBJHEDxxb.jpg",
     "displayTitle": "From Russia with Love",
@@ -1714,7 +1728,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Uncut Gems (2019) 1080p 10bit BluRay HEVC [Hindi DDP 5.1 + English AAC 5.1] H.265 (SkumDog-4kHdHub.com)",
     "url": "https://drive.google.com/drive/folders/17_EB2KVl6NsZ2JmVyt4NOs0O_MBE-u-n",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/6XN1vxHc7kUSqNWtaQKN45J5x2v.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/5qTZGBHJNq6riBliYtOnH4yUN6x.jpg",
     "displayTitle": "Uncut Gems",
@@ -1728,7 +1742,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Uncut Gems (2019) 1080p 10bit BluRay HEVC [Hindi DDP 5.1 + English AAC 5.1] H.265 (SkumDog-4kHdHub.com).mkv",
     "url": "https://drive.google.com/file/d/1UnD_o3biX9gVfSswu1VgoRMkNivN5__H/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/6XN1vxHc7kUSqNWtaQKN45J5x2v.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/5qTZGBHJNq6riBliYtOnH4yUN6x.jpg",
     "displayTitle": "Uncut Gems",
@@ -1742,7 +1756,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Train Dreams (2025) 2160p NF 10bit WEB-DL SDR HEVC [Hindi DDP 5.1 + English DDPA 5.1] H.265 (CHDWEB-Ionicboy)",
     "url": "https://drive.google.com/drive/folders/1nPyXsELeuW5rVEyZmrPT1oG2RONOv7EE",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/jnaOmD9PmAkNjgVtCn17o7clOYe.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/u5NWHVhZ6HWc1fXnqn82cMar5St.jpg",
     "displayTitle": "Train Dreams",
@@ -1756,7 +1770,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Train Dreams (2025) 2160p NF 10bit WEB-DL SDR HEVC [Hindi DDP 5.1 + English DDPA 5.1] H.265 (CHDWEB-Ionicboy).mkv",
     "url": "https://drive.google.com/file/d/1oB724nDH4sp0Tw64KtWxslxQmNItzEjz/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/jnaOmD9PmAkNjgVtCn17o7clOYe.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/u5NWHVhZ6HWc1fXnqn82cMar5St.jpg",
     "displayTitle": "Train Dreams",
@@ -1770,7 +1784,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Sore.A.Wife.From.The.Future.2025.2160p.LBXD.WEB-DL.AAC5.1.H.264-WADU-4kHdHub",
     "url": "https://drive.google.com/drive/folders/1L9Q9XvPd_gtc6jD0ac4Mc_RM58Iq4gJV",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/wukOWaIn8VXWywiQjjCHlYhimIv.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/cX0BeteF2eCbvpXwvaXAKdjoD8v.jpg",
     "displayTitle": "Sore: Istri dari Masa Depan",
@@ -1784,7 +1798,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Sore.A.Wife.From.The.Future.2025.2160p.LBXD.WEB-DL.AAC5.1.H.264-WADU-4kHdHub.mkv",
     "url": "https://drive.google.com/file/d/1kIq6pxaUFRMp44u150Grlf0LiU13kjxM/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/wukOWaIn8VXWywiQjjCHlYhimIv.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/cX0BeteF2eCbvpXwvaXAKdjoD8v.jpg",
     "displayTitle": "Sore: Istri dari Masa Depan",
@@ -1798,7 +1812,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Secret.Agent.2025.1080p.AMZN.WEB-DL.DDP5.1.H.264-4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/18dJkOmGdGcTxjTL62Mgk7SSR_Kjr_Ja3",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/iLE2YOmeboeTDC7GlOp1dzh1VFo.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eeGRpU64sIrRApjWXvTpK5Lep2K.jpg",
     "displayTitle": "The Secret Agent",
@@ -1812,7 +1826,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Secret.Agent.2025.1080p.AMZN.WEB-DL.DDP5.1.H.264-4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1MM53H-JiZECm8jXxQkOq-KqdZFOXpCWK/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/iLE2YOmeboeTDC7GlOp1dzh1VFo.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eeGRpU64sIrRApjWXvTpK5Lep2K.jpg",
     "displayTitle": "The Secret Agent",
@@ -1826,7 +1840,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Running.Man.2025.1080p.AMZN.WEB-DL.Hindi.DDP5.1.English.DDP5.1.H.265-4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/1RZaA02qRPJX8JMDwrWhsAwkt8WaZPG8C",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/dKL78O9zxczVgjtNcQ9UkbYLzqX.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/8fMOzkMoTB7IR1z50yeOv40NOUU.jpg",
     "displayTitle": "The Running Man",
@@ -1840,7 +1854,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Running.Man.2025.1080p.AMZN.WEB-DL.Hindi.DDP5.1.English.DDP5.1.H.265-4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/19iKH_f9o4fCPLYF1FBNLFCrQNqnBbGht/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/dKL78O9zxczVgjtNcQ9UkbYLzqX.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/8fMOzkMoTB7IR1z50yeOv40NOUU.jpg",
     "displayTitle": "The Running Man",
@@ -1854,7 +1868,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Rip.2026.1080p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.264-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1bQS23JbtkTKFHhNOHpm9F_BF4Q0XwQeQ",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
     "displayTitle": "The Rip",
@@ -1868,7 +1882,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Rip.2026.1080p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1Hiq7nigQAQ4bZiNr9a1fwL07brJ_oyLt/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
     "displayTitle": "The Rip",
@@ -1882,7 +1896,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Pitt.S02E01.700.A.M.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.DV.HDR.H.265-4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/12x4emO45TIVhZS8gkQE9t9G9HzulEPCi",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
     "displayTitle": "The Pitt",
@@ -1896,7 +1910,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Pitt.S02E01.700.A.M.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.DV.HDR.H.265-4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1EW7ia9nZkmrwRBQzeM2wfZLY6EAaumvN/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
     "displayTitle": "The Pitt",
@@ -1910,7 +1924,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Family.Man.S03E07.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1z9ZqXq5YVIv6h9w1ZHK_m9jhfXBJVP23",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
@@ -1924,7 +1938,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Family.Man.S03E07.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1W_ds-yO-QTo_6ut4ZJkiDNXlO6hzcv5q/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
@@ -1938,7 +1952,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Family.Man.S03E06.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/12xppUmo9wLRCw5PSLkw0VM4jO3jOQX-k",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
@@ -1952,7 +1966,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Family.Man.S03E06.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1a_TAwTqoB4VJwWZnnsJ4uIP7oYj0awaZ/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
@@ -1966,7 +1980,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Family.Man.S03E05.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1dylII5JzafZmnOQVsEqsPOZCqoqL7TXk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
@@ -1980,7 +1994,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Family.Man.S03E05.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1NeIrjZRT7G-rcLjvcTao1wOkx5msA5rJ/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
@@ -1994,7 +2008,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Family.Man.S03E04.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1YA-WXaRei4R86_f3AX1I8ormyaPwckG1",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
@@ -2008,7 +2022,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Family.Man.S03E04.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1FVziXks8mfWfXvhhhervHLpuSIVE_G3O/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
@@ -2022,7 +2036,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Family.Man.S03E03.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1KY6-bSL9QvvvpdL4-XxYD5MOY0qSJt9w",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
@@ -2036,7 +2050,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Family.Man.S03E03.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1Xr9oDDFkhW9BVFY2jOV-RzKzUrGBHYsg/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
@@ -2050,7 +2064,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Family.Man.S03E02.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/10EUBLCp2Nf2SReOOl6VHPuE-ubDAEmZe",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
@@ -2064,7 +2078,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Family.Man.S03E02.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1cxa-kxWMcxrrohzbSaR063KFMIoa6SKR/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
@@ -2078,7 +2092,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Family.Man.S03E01.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1ePv9kNnXriBpzIMuZ6kDGEkrUxz3TTJy",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
@@ -2092,7 +2106,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Family.Man.S03E01.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1oOooEDGSm7gJINFFpBWkydRKvMQ6OVvg/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
     "displayTitle": "The Family Man",
@@ -2106,7 +2120,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Boys.S05E02.Teenage.Kix.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1sj0FEgC5TLSmbhT3O9KdgHuvRK2epGcA",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
     "backdrop": null,
     "displayTitle": "The Boys",
@@ -2120,7 +2134,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Boys.S05E02.Teenage.Kix.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/17zBkrPgRdg9qDyAn6iIovKM0GRW4eYWO/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
     "backdrop": null,
     "displayTitle": "The Boys",
@@ -2134,7 +2148,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Bengal.Files.2025.UNCUT.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/119qdq-gK_pBwARkwAYjZ0dh2fzwv6bUI",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/3gbZh1S735CLz7NwFRb7bycUWkP.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/ncvfuh7OZG46Ohiw73RQfKVNecO.jpg",
     "displayTitle": "The Bengal Files",
@@ -2148,7 +2162,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Bengal.Files.2025.UNCUT.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/17kSDS1vDKrWYQnoekVIRl78oetjyMsnl/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/3gbZh1S735CLz7NwFRb7bycUWkP.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/ncvfuh7OZG46Ohiw73RQfKVNecO.jpg",
     "displayTitle": "The Bengal Files",
@@ -2162,7 +2176,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "The.Ba---ds.of.Bollywood.S01.1080p.NF.WEB-DL.Hindi.DDPA5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1S4eDp0YVibnT5s58z1fA5zpPouKBWVFo",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": null,
     "backdrop": null,
     "displayTitle": "The Ba---ds Of Bollywood S01 Ddpa5 1 Esub -Hdhub4u Ms",
@@ -2176,7 +2190,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Stranger.Things.S05E06.Chapter.Six.Escape.from.Camazotz.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1-JAHPrT_48mNE4ntgCVfyCT3nu7xQja8",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "displayTitle": "Stranger Things",
@@ -2190,7 +2204,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Stranger.Things.S05E06.Chapter.Six.Escape.from.Camazotz.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1iyrllOFADISPoBREkjHQLDT-GxczOA0b/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "displayTitle": "Stranger Things",
@@ -2204,7 +2218,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Stranger.Things.S05E05.Chapter.Five.Shock.Jock.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1-Ei56UnO9W-SMpyQXbJMPi1D8BlD4A6C",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "displayTitle": "Stranger Things",
@@ -2218,7 +2232,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Stranger.Things.S05E05.Chapter.Five.Shock.Jock.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1DNnRPzax5i_ahCiTj41iA0yB10GS8iHP/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "displayTitle": "Stranger Things",
@@ -2232,7 +2246,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Stranger.Things.S05E04.Chapter.Four.Sorcerer.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1-YXD2ZozeOz2qEb3EsaI3-Tx7xUTg6Pk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "displayTitle": "Stranger Things",
@@ -2246,7 +2260,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Stranger.Things.S05E04.Chapter.Four.Sorcerer.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1AwypyBqju0jX6rg8by_2yuSJYfSNzOyh/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "displayTitle": "Stranger Things",
@@ -2260,7 +2274,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Stranger.Things.S05E03.Chapter.Three.The.Turnbow.Trap.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1Bay0EWGsMPJ8v2HOwifYXWIYqrg8Hgah",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "displayTitle": "Stranger Things",
@@ -2274,7 +2288,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Stranger.Things.S05E03.Chapter.Three.The.Turnbow.Trap.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1418I4xHoOEQ5e0WzXdyTdLrLbUeAjt28/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "displayTitle": "Stranger Things",
@@ -2288,7 +2302,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Stranger.Things.S05E02.Chapter.Two.The.Vanishing.of.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1vAVHUpAuwREH70-x-h5dH14NQCZCflQo",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "displayTitle": "Stranger Things",
@@ -2302,7 +2316,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Stranger.Things.S05E02.Chapter.Two.The.Vanishing.of.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1VxFD0hco2JnTF7Cyl9JBwvWQgfxRtadY/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "displayTitle": "Stranger Things",
@@ -2316,7 +2330,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Stranger.Things.S05E01.Chapter.One.The.Crawl.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/16eSRsEQHSsodzHHxK9sBgHLO7491lWfk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "displayTitle": "Stranger Things",
@@ -2330,7 +2344,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Stranger.Things.S05E01.Chapter.One.The.Crawl.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1jEo5UrNrq955cgsya7NbQbq_Gt1fV9oE/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
     "displayTitle": "Stranger Things",
@@ -2344,7 +2358,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Star.Wars.Andor.S01.1080p.10Bit.BluRay.Hindi.5.1-English.5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1XMSKxLB4p8NF-d7FUShNHrLvB5zoOF8H",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": null,
     "backdrop": null,
     "displayTitle": "Star Wars Andor S01 5 1- 5 1 -Hdhub4u Ms",
@@ -2358,7 +2372,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Severance.S01.1080p.WEB-DL.English.5.1.ESub.x264-HDHub4u.Tv",
     "url": "https://drive.google.com/drive/folders/1TLJwooS8eWF5wZr6R6aTknl0VDI6a4Xz",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": null,
     "backdrop": null,
     "displayTitle": "Severance S01 5 1 Esub -Hdhub4u Tv",
@@ -2372,7 +2386,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Sentenced.to.Be.a.Hero.S01E01.Sentence.Support.Retreat.From.Couveunge.Forest.1080p.AMZN.WEB-DL.Multi.DDP2.0.H.264-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1Dbsryto3znx4qZcjLp9dD9vVP8fqjCX5",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/kzyNxTZFcWjkYJU9T9aJ8vXTAFN.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/k8uBEraJWZf9o7oJbaVHrECwvjC.jpg",
     "displayTitle": "Sentenced to Be a Hero",
@@ -2386,7 +2400,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Sentenced.to.Be.a.Hero.S01E01.Sentence.Support.Retreat.From.Couveunge.Forest.1080p.AMZN.WEB-DL.Multi.DDP2.0.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1P_c-M_e_XfMmMg_E5f-kDM49eCSzCMeb/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/kzyNxTZFcWjkYJU9T9aJ8vXTAFN.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/k8uBEraJWZf9o7oJbaVHrECwvjC.jpg",
     "displayTitle": "Sentenced to Be a Hero",
@@ -2400,13 +2414,13 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Sarvam.Maya.2025.DS4K.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1IFqEPOkbkq71uHyYOo1TFc5-v1eMyATJ",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/ntyO3ngllfNxDMkZ2QxHytwFzxT.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7PKHa6bPXTJXcqdMsK4uwV5q96h.jpg",
     "displayTitle": "Sarvam Maya",
     "overview": "An atheist priest's life is upended after performing an exorcism, bonding with a charming spirit who helps him pursue music and heal his past.",
     "releaseDate": "2025-12-25",
-    "rating": 7.7,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -2414,13 +2428,13 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Sarvam.Maya.2025.DS4K.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1oRSAnWt8_1zRoqJkcDV299ovgUlV8V75/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/ntyO3ngllfNxDMkZ2QxHytwFzxT.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7PKHa6bPXTJXcqdMsK4uwV5q96h.jpg",
     "displayTitle": "Sarvam Maya",
     "overview": "An atheist priest's life is upended after performing an exorcism, bonding with a charming spirit who helps him pursue music and heal his past.",
     "releaseDate": "2025-12-25",
-    "rating": 7.7,
+    "rating": 7.8,
     "genre": "Movies"
   },
   {
@@ -2428,7 +2442,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Predator - Badlands (2025) 1080p BluRay 10bit HEVC [Hindi-Tamil-Telugu DDP 5.1 + English DDP 7.1] x265 (WiKi-4kHDHub)",
     "url": "https://drive.google.com/drive/folders/106Eo3LQIqlFOpbR5ix2snGxnITDpGtHT",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/pHpq9yNUIo6aDoCXEBzjSolywgz.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/82lM4GJ9uuNvNDOEpxFy77uv4Ak.jpg",
     "displayTitle": "Predator: Badlands",
@@ -2442,7 +2456,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Predator - Badlands (2025) 1080p BluRay 10bit HEVC [Hindi-Tamil-Telugu DDP 5.1 + English DDP 7.1] x265 (WiKi-4kHDHub).mkv",
     "url": "https://drive.google.com/file/d/1taKUaUH0Gx2_kucQPtDuoUWSL1UK43SG/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/pHpq9yNUIo6aDoCXEBzjSolywgz.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/82lM4GJ9uuNvNDOEpxFy77uv4Ak.jpg",
     "displayTitle": "Predator: Badlands",
@@ -2456,7 +2470,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E09.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com",
     "url": "https://drive.google.com/drive/folders/1rGXqROx8BTr947sLrhi38vG8goMmLgDv",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2470,7 +2484,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E09.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com.mkv",
     "url": "https://drive.google.com/file/d/1e7thzOXSXnf6xXMA_2OjtJQW0-A_LKDI/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2484,7 +2498,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E08.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com",
     "url": "https://drive.google.com/drive/folders/1GnPdEDSze6yVDvBSO_wzN-GXwAysSMVN",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2498,7 +2512,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E08.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com.mkv",
     "url": "https://drive.google.com/file/d/1KrrCCarGgB03CJbc8-v8l2qDCrSUOfCe/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2512,7 +2526,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E07.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1CXL3lPVtu4Er7SXdaWQUc7R1lDMjTq72",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2526,7 +2540,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E07.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/10snonzKSqWz2aBLNudLxOT_VgTiuX-Sx/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2540,7 +2554,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E06.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com",
     "url": "https://drive.google.com/drive/folders/1J_FbI9htybvyld80j1juCJGZ9iTRjBug",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2554,7 +2568,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E06.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com.mkv",
     "url": "https://drive.google.com/file/d/1uX8HOYshJxrGjZCyctspe-vlWatkjOZU/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2568,7 +2582,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E05.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1Of9nQePeVV2x2vwQgscDL3zOOEl6kU8_",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2582,7 +2596,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E05.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1yGyENTLVhDkvFAOn56Erg6nLH3Q-Pdc6/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2596,7 +2610,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E04.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com",
     "url": "https://drive.google.com/drive/folders/1qdsVahidXKR_ONec8ZRu948qx8uB3XUk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2610,7 +2624,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E04.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com.mkv",
     "url": "https://drive.google.com/file/d/1vv3bGfYs5jrvl7xRAXelAB3yNqv1QViI/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2624,7 +2638,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E03.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1vdKhjxd9ZSs8dysE9tv2fHuFIjXiJaCl",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2638,7 +2652,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E03.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1pEorJXEvWVsPC_s5eyT9Sspwm-XFX89E/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2652,7 +2666,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E02.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1Yu4eQ2l-vL0Ttf-0fsTw_qDGhAKsDM6W",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2666,7 +2680,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E02.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1xNxCRD6sc62iw03bCC1DKRgoP_8GKLbD/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2680,7 +2694,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E01.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1hfwzk1fD1t2HeMvxaLceQFIjEWmpE12S",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2694,7 +2708,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Pluribus.S01E01.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/114tTGi4r9v-JGh6LD0NnOfAIxw5ek3OX/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
     "displayTitle": "Pluribus",
@@ -2708,7 +2722,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Peacemaker S02E08 2160p CRAV WEB-DL SDR 10bit HEVC [Hindi DDP 2.0 + English DDP Atmos 5.1] x265 (PrimeFix-LUMiX)",
     "url": "https://drive.google.com/drive/folders/16fsiK_ujyA7Dx4xyoiPNceMBVHtUK-al",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/yb4F1Oocq8GfQt6iIuAgYEBokhG.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/aJcUU3LMlqMKBi8L3eaxGfAbd4G.jpg",
     "displayTitle": "Peacemaker",
@@ -2722,7 +2736,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Peacemaker S02E08 2160p CRAV WEB-DL SDR 10bit HEVC [Hindi DDP 2.0 + English DDP Atmos 5.1] x265 (PrimeFix-LUMiX).mkv",
     "url": "https://drive.google.com/file/d/1PH2NsF4iNioR5mKEz6ZImA-elADxpGBL/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/yb4F1Oocq8GfQt6iIuAgYEBokhG.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/aJcUU3LMlqMKBi8L3eaxGfAbd4G.jpg",
     "displayTitle": "Peacemaker",
@@ -2736,7 +2750,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Peacemaker S02E06 2160p HMAX WEB-DL DV HDR 10bit HEVC [Hindi DDP 2.0 + English DDP Atmos 5.1] x265 (FLUX-LUMiX)",
     "url": "https://drive.google.com/drive/folders/1LdNhE4QSAGIBjNNKLOXIKeloPa4yjO5M",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/yb4F1Oocq8GfQt6iIuAgYEBokhG.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/aJcUU3LMlqMKBi8L3eaxGfAbd4G.jpg",
     "displayTitle": "Peacemaker",
@@ -2750,7 +2764,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Peacemaker S02E06 2160p HMAX WEB-DL DV HDR 10bit HEVC [Hindi DDP 2.0 + English DDP Atmos 5.1] x265 (FLUX-LUMiX).mkv",
     "url": "https://drive.google.com/file/d/1uctpGcicoV0dB9xp3JZA6c3eh1eQTJjL/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/yb4F1Oocq8GfQt6iIuAgYEBokhG.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/aJcUU3LMlqMKBi8L3eaxGfAbd4G.jpg",
     "displayTitle": "Peacemaker",
@@ -2764,7 +2778,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Peacemaker S02E04 2160p CRAV WEB-DL SDR 10bit HEVC [Hindi DDP 2.0 + English DDP Atmos 5.1] x265 (WADU-LUMiX)",
     "url": "https://drive.google.com/drive/folders/1FI2MwW18760hnuK_x1Ll5IMDYllN2Rhr",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/yb4F1Oocq8GfQt6iIuAgYEBokhG.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/aJcUU3LMlqMKBi8L3eaxGfAbd4G.jpg",
     "displayTitle": "Peacemaker",
@@ -2778,7 +2792,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Peacemaker S02E04 2160p CRAV WEB-DL SDR 10bit HEVC [Hindi DDP 2.0 + English DDP Atmos 5.1] x265 (WADU-LUMiX).mkv",
     "url": "https://drive.google.com/file/d/17AKfCMjlIu6MNvhAqfkuynfSwU8u7btm/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/yb4F1Oocq8GfQt6iIuAgYEBokhG.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/aJcUU3LMlqMKBi8L3eaxGfAbd4G.jpg",
     "displayTitle": "Peacemaker",
@@ -2792,7 +2806,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "ONE.PIECE.S02E08.DEER.AND.LOATHING.IN.DRUM.KINGDOM.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1YPMm90fv2Vt48MyAVPDRSOknGQY9pBhF",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
     "backdrop": null,
     "displayTitle": "One Piece",
@@ -2806,7 +2820,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "ONE.PIECE.S02E08.DEER.AND.LOATHING.IN.DRUM.KINGDOM.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/13badxM69BePNJPJOusfqVtCn9WcGTMA2/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
     "backdrop": null,
     "displayTitle": "One Piece",
@@ -2820,7 +2834,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "ONE.PIECE.S02E07.REINDEER.SHAMES.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1-p3QohyTPizuhXDRZhNzxhSK6ZyJPHyU",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
     "backdrop": null,
     "displayTitle": "One Piece",
@@ -2834,7 +2848,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "ONE.PIECE.S02E07.REINDEER.SHAMES.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1V0Xhkd0aOxkBQ_qR76dlQIgviBHUBN-g/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
     "backdrop": null,
     "displayTitle": "One Piece",
@@ -2848,7 +2862,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "ONE.PIECE.S02E06.NAMI.DEEREST.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/193Zx-YhWBfPXnIOsRFuWHQl_jycAHjtf",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
     "backdrop": null,
     "displayTitle": "One Piece",
@@ -2862,7 +2876,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "ONE.PIECE.S02E06.NAMI.DEEREST.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1w0zZAH4TuVFqsJkSK28Moh8b08jG9vN2/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
     "backdrop": null,
     "displayTitle": "One Piece",
@@ -2876,7 +2890,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "ONE.PIECE.S02E05.WAX.ON.WAX.OFF.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1XIAvAzS3VWXgK26DRwefgZbYdfG2Gfp1",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
     "backdrop": null,
     "displayTitle": "One Piece",
@@ -2890,7 +2904,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "ONE.PIECE.S02E05.WAX.ON.WAX.OFF.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com (1).mkv",
     "url": "https://drive.google.com/file/d/1GRZagfufIqNzlHrE9H3uyrikkhOTAVRU/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
     "backdrop": null,
     "displayTitle": "One Piece",
@@ -2904,7 +2918,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "ONE.PIECE.S02E05.WAX.ON.WAX.OFF.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1N7zsEWs2JpKMCsGAvla7dUNSLyu93yfO/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
     "backdrop": null,
     "displayTitle": "One Piece",
@@ -2918,7 +2932,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "ONE.PIECE.S02E05.WAX.ON.WAX.OFF.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com (1)",
     "url": "https://drive.google.com/drive/folders/1uSDJQNMhj5O2MTwG19DEQx9wumbOB-X_",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
     "backdrop": null,
     "displayTitle": "One Piece",
@@ -2932,7 +2946,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "ONE.PIECE.S02E04.BIG.TROUBLE.IN.LITTLE.GARDEN.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1HOrDpwsb4RMUM6wrNYl-iH9Jm5_LfCPG",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
     "backdrop": null,
     "displayTitle": "One Piece",
@@ -2946,7 +2960,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "ONE.PIECE.S02E04.BIG.TROUBLE.IN.LITTLE.GARDEN.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1n9PIqcYkjlUbEfX4mV7ApZqg0Sg3piCD/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
     "backdrop": null,
     "displayTitle": "One Piece",
@@ -2960,7 +2974,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "One.Battle.After.Another.2025.1080p.AMZN.WEB-DL.English.DDP5.1.H.264-4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/12ZP_t8pd4tB2n2npsDrEstCkdcPXT7iE",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
     "backdrop": null,
     "displayTitle": "One Battle After Another",
@@ -2974,7 +2988,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "One.Battle.After.Another.2025.1080p.AMZN.WEB-DL.English.DDP5.1.H.264-4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1HLmjB6p4jJ0him8U5ijcyE1uzn9zUaPB/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
     "backdrop": null,
     "displayTitle": "One Battle After Another",
@@ -2988,7 +3002,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "No Other Choice 2025 1080p WEB-DL Korean AAC2.0 x264 - 4kHDHub.com",
     "url": "https://drive.google.com/drive/folders/1zIhH_nziWiBLB5FKRi8tgnYPk3TDuNc6",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/sBpxTGLzKnvPSVtL5yQYpSxvKEb.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1ktHy4yBupG3JzYoFsQ8DFoqZh4.jpg",
     "displayTitle": "No Other Choice",
@@ -3002,7 +3016,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "No Other Choice 2025 1080p WEB-DL Korean AAC2.0 x264 - 4kHDHub.com (1).mkv",
     "url": "https://drive.google.com/file/d/1hmAkmalBIyxNBzayalZFv7wzPd2WTVmH/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/sBpxTGLzKnvPSVtL5yQYpSxvKEb.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1ktHy4yBupG3JzYoFsQ8DFoqZh4.jpg",
     "displayTitle": "No Other Choice",
@@ -3016,7 +3030,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "No Other Choice 2025 1080p WEB-DL Korean AAC2.0 x264 - 4kHDHub.com.mkv",
     "url": "https://drive.google.com/file/d/110F12W-zQtqhivTqeKt4Uj34MxsHoTii/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/sBpxTGLzKnvPSVtL5yQYpSxvKEb.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1ktHy4yBupG3JzYoFsQ8DFoqZh4.jpg",
     "displayTitle": "No Other Choice",
@@ -3030,7 +3044,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "No Other Choice 2025 1080p WEB-DL Korean AAC2.0 x264 - 4kHDHub.com (1)",
     "url": "https://drive.google.com/drive/folders/1LVfqtKKdYAZJeb89-I-iv4s4TqQ5tEZj",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/sBpxTGLzKnvPSVtL5yQYpSxvKEb.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1ktHy4yBupG3JzYoFsQ8DFoqZh4.jpg",
     "displayTitle": "No Other Choice",
@@ -3044,7 +3058,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Monarch.Legacy.of.Monsters.S02E02.Resonance.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/12ApdHeMynDxmqoXTm91fIXLMF3k7Awjl",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/7LBbaEaLSbqdviBYaSS1rRPMnrs.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/n5FGEUmId87nZAdFiOFmCKXynmT.jpg",
     "displayTitle": "Monarch: Legacy of Monsters",
@@ -3058,7 +3072,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Monarch.Legacy.of.Monsters.S02E02.Resonance.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1Ix_VwVZ64KSucjbb2Rnmd-HXOIVGf4fO/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/7LBbaEaLSbqdviBYaSS1rRPMnrs.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/n5FGEUmId87nZAdFiOFmCKXynmT.jpg",
     "displayTitle": "Monarch: Legacy of Monsters",
@@ -3072,7 +3086,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Monarch.Legacy.of.Monsters.S02E01.Cause.and.Effect.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1c88L9fuEZnFWS_ZTYXioT_8VbUrKy55x",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/7LBbaEaLSbqdviBYaSS1rRPMnrs.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/n5FGEUmId87nZAdFiOFmCKXynmT.jpg",
     "displayTitle": "Monarch: Legacy of Monsters",
@@ -3086,7 +3100,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Monarch.Legacy.of.Monsters.S02E01.Cause.and.Effect.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1i1rzGCcqAT6CYE-1N8W8_Dz3AnWKm7p6/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/7LBbaEaLSbqdviBYaSS1rRPMnrs.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/n5FGEUmId87nZAdFiOFmCKXynmT.jpg",
     "displayTitle": "Monarch: Legacy of Monsters",
@@ -3100,7 +3114,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Maranamass.2025.1080p.SLiV.WEB-DL.Hindi.DDP5.1-Multi.DDP5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1aiBSMpHGcrL2z0JXDgARQO1P2puIiHli",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/erU6DGyYGEFrnE4reiGX3pytU2e.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/hzUZ7MQjLhI3ucx33gPSgV9mMW1.jpg",
     "displayTitle": "Maranamass",
@@ -3114,7 +3128,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Maranamass.2025.1080p.SLiV.WEB-DL.Hindi.DDP5.1-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1sdelp7wKkybKzajIeiATSZlzxCKi3aO5/view?usp=drivesdk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/erU6DGyYGEFrnE4reiGX3pytU2e.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/hzUZ7MQjLhI3ucx33gPSgV9mMW1.jpg",
     "displayTitle": "Maranamass",
@@ -3128,7 +3142,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Manjummel.Boys.2024.1080p.WEB-DL.HIN-MAL.DDP5.1.Atmos.H.264-HDHub4u.Tv",
     "url": "https://drive.google.com/drive/folders/1iEf_rnpE1UExP9IERcLIeupAqTcgAgOd",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/bswrtewwthpsh6nABiqKevU4UBI.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/zGsHpuMN412VyzJZZnQeq4lMdjF.jpg",
     "displayTitle": "Manjummel Boys",
@@ -3142,7 +3156,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Manjummel.Boys.2024.1080p.WEB-DL.HIN-MAL.DDP5.1.Atmos.H.264-HDHub4u.Tv.mkv",
     "url": "https://drive.google.com/file/d/19rkJW6jekU9y4S5sbYaj-BXhSq5ri0Gh/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/bswrtewwthpsh6nABiqKevU4UBI.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/zGsHpuMN412VyzJZZnQeq4lMdjF.jpg",
     "displayTitle": "Manjummel Boys",
@@ -3156,7 +3170,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Mahavatar.Narsimha.2025.1080p.NF.WEB-DL.MULTi.DDP5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1psVmh5268suINxdJ66hzcYqTdpRGr-lz",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/wfGTnnP35bWCd8iOtmKa2Hy7MAQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/xFjk2l1SGgvrMYlFIHGiP7BfvEY.jpg",
     "displayTitle": "Mahavatar Narsimha",
@@ -3170,7 +3184,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Mahavatar.Narsimha.2025.1080p.NF.WEB-DL.MULTi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1Buu46kkT4XKQbBCOMcVhPDzpIDIWhogc/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/wfGTnnP35bWCd8iOtmKa2Hy7MAQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/xFjk2l1SGgvrMYlFIHGiP7BfvEY.jpg",
     "displayTitle": "Mahavatar Narsimha",
@@ -3184,7 +3198,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Madharaasi.2025.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1A8FkaulQzTyDmectRU3Ih5Ipoi0yjC2Z",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/dw3Dllz1gV7186m7clqNDnI9R28.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/nmPzYjRPAd3iVOgrLXlvh6HuvRN.jpg",
     "displayTitle": "Madharaasi",
@@ -3198,7 +3212,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Madharaasi.2025.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1cofeI3Iry5Bcxrf1IVSX9OD6lNCMUESS/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/dw3Dllz1gV7186m7clqNDnI9R28.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/nmPzYjRPAd3iVOgrLXlvh6HuvRN.jpg",
     "displayTitle": "Madharaasi",
@@ -3212,7 +3226,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Maamla.Legal.Hai.S02.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1H13gZcVqUyJXI4R9daHe9JvtZUS9PadK",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": null,
     "backdrop": null,
     "displayTitle": "Maamla Legal Hai S02 5 1 Esub -Hdhub4u Ms",
@@ -3226,7 +3240,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Lokah.Chapter.1-Chandra.2025.720p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1Q3t88Jqw2kCcKsIJ5gaOZGoO1df7YeCW",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/nRn6is4m5sikO1rSoCoRT2rYtXB.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tkRZ8BpIlvQIFBQWwEHuAlxczyb.jpg",
     "displayTitle": "Lokah Chapter 1: Chandra",
@@ -3240,7 +3254,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Lokah.Chapter.1-Chandra.2025.720p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/18ssUG2e9-sZrNqGI2ICKPI1aFvjy86xo/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/nRn6is4m5sikO1rSoCoRT2rYtXB.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tkRZ8BpIlvQIFBQWwEHuAlxczyb.jpg",
     "displayTitle": "Lokah Chapter 1: Chandra",
@@ -3254,7 +3268,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Lokah.Chapter.1-Chandra.2025.4K-2160p.SDR.HS.WEB-DL.Multi.DDP5.1.ESub.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1tiXI9qZHyYOuS29KVfAjnb-wn-br7tzo",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/nRn6is4m5sikO1rSoCoRT2rYtXB.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tkRZ8BpIlvQIFBQWwEHuAlxczyb.jpg",
     "displayTitle": "Lokah Chapter 1: Chandra",
@@ -3268,7 +3282,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Lokah.Chapter.1-Chandra.2025.4K-2160p.SDR.HS.WEB-DL.Multi.DDP5.1.ESub.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1OtXmYVRxRA1mXFkN2H6U3N7hxkakHYvN/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/nRn6is4m5sikO1rSoCoRT2rYtXB.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tkRZ8BpIlvQIFBQWwEHuAlxczyb.jpg",
     "displayTitle": "Lokah Chapter 1: Chandra",
@@ -3282,7 +3296,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Lokah.Chapter.1-Chandra.2025.1080p.10Bit.HEVC.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1W1KXAZeayfAmJ1g4JZeM4VdRrMFOGQot",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/nRn6is4m5sikO1rSoCoRT2rYtXB.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tkRZ8BpIlvQIFBQWwEHuAlxczyb.jpg",
     "displayTitle": "Lokah Chapter 1: Chandra",
@@ -3296,7 +3310,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Lokah.Chapter.1-Chandra.2025.1080p.10Bit.HEVC.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1czsbCaqmeyjov2mp8w8sWOCq9aKeeGK9/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/nRn6is4m5sikO1rSoCoRT2rYtXB.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tkRZ8BpIlvQIFBQWwEHuAlxczyb.jpg",
     "displayTitle": "Lokah Chapter 1: Chandra",
@@ -3310,7 +3324,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Kurukshetra.S01.PART-2.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1FI95SYUd4s86UyjPgTcXr1SJWGzJF2f0",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": null,
     "backdrop": null,
     "displayTitle": "Kurukshetra S01 Part-2 5 1 Esub -Hdhub4u Ms",
@@ -3324,7 +3338,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Kurukshetra.S01-P1.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1LK-zIKCMrNaerAZVdr87ilPDX60lJakp",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": null,
     "backdrop": null,
     "displayTitle": "Kurukshetra S01-p1 5 1 Esub -Hdhub4u Ms",
@@ -3338,7 +3352,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Kennedy.2023.4K-2160p.SDR.LBXD.WEB-DL.Hindi.AAC5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1OcBJWoaYZOtRwgLStbz4rgSZwBKi6MYb",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/oi8PrMckw1zOrkfVxwo0o6h7I27.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/AspsIxsgWYlV2hL2WD2FHQo9eVe.jpg",
     "displayTitle": "Kennedy",
@@ -3352,7 +3366,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Kennedy.2023.4K-2160p.SDR.LBXD.WEB-DL.Hindi.AAC5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1HhgpIAjgBVN6s1nHXgWmpSRIcQb9cG-J/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/oi8PrMckw1zOrkfVxwo0o6h7I27.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/AspsIxsgWYlV2hL2WD2FHQo9eVe.jpg",
     "displayTitle": "Kennedy",
@@ -3366,7 +3380,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Kalamkaval.2025.1080p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1_oLPlI26jSXgWS-vrha_gNiXMTCUa1He",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/5vdogNH72GrriiZ45H8U7CPWGfO.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iF0gpj1HFRCi7VcWnJTg90ApYBW.jpg",
     "displayTitle": "Kalamkaval",
@@ -3380,7 +3394,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Kalamkaval.2025.1080p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1qtTTZCkGQyHRczgqMJMaTdeCS3_ibt1F/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/5vdogNH72GrriiZ45H8U7CPWGfO.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iF0gpj1HFRCi7VcWnJTg90ApYBW.jpg",
     "displayTitle": "Kalamkaval",
@@ -3394,7 +3408,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Jolly.LLB-3.2025.DS4K.1080p.WEB-DL.DDP5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/17Q7VysJjT9vHiAzxiAltqFqk7ySDqJaV",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/bwRoU9p5GvjxgPfmIgsfcJ4ydng.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/gC1kJpDPtaogbq7N543si20jC0w.jpg",
     "displayTitle": "Jolly LLB 3",
@@ -3408,7 +3422,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Jolly.LLB-3.2025.DS4K.1080p.WEB-DL.DDP5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1GxWE6KWoS1X321ifLx911_1gIJGxLm3q/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/bwRoU9p5GvjxgPfmIgsfcJ4ydng.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/gC1kJpDPtaogbq7N543si20jC0w.jpg",
     "displayTitle": "Jolly LLB 3",
@@ -3422,7 +3436,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Jana.Nayagan.2026.TAMiL.480p.WEB-LEAK.2.0.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1zyKdPixVwd0jDegdE-aZGzGdaav2DofZ",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/jt8pfSIdi47YpFMMWVRr8w5u2S0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "displayTitle": "Jana Nayagan",
@@ -3436,7 +3450,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Jana.Nayagan.2026.TAMiL.480p.WEB-LEAK.2.0.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1HLoQQUboKNy0Z043Dvm8hoqyQXMsWIsP/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/jt8pfSIdi47YpFMMWVRr8w5u2S0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "displayTitle": "Jana Nayagan",
@@ -3450,7 +3464,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Jana.Nayagan.2026.TAMiL.1080p.HQ.WEB-LEAK.DD2.0.x264-HDHub4u.Ms-13GB",
     "url": "https://drive.google.com/drive/folders/1wmaMVSwCyUER0okPlFfRI4iB7LcePW3C",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/jt8pfSIdi47YpFMMWVRr8w5u2S0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "displayTitle": "Jana Nayagan",
@@ -3464,7 +3478,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Jana.Nayagan.2026.TAMiL.1080p.HQ.WEB-LEAK.DD2.0.x264-HDHub4u.Ms-13GB.mkv",
     "url": "https://drive.google.com/file/d/1YF2yxJntK11T7-1K9uyARS97WfHyQDha/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/jt8pfSIdi47YpFMMWVRr8w5u2S0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
     "displayTitle": "Jana Nayagan",
@@ -3478,7 +3492,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT.Welcome.to.Derry.S01E03.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1w1rpDLpf0HjYuQ6q6HG6fKnTQ17UXlsJ",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3492,7 +3506,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT.Welcome.to.Derry.S01E03.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1MjMKMp8sorOmnCXT-rG71TX6g-bPhuoK/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3506,7 +3520,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT Welcome to Derry S01E01 2160p CRAV 10bit WEB-DL SDR HEVC [Hindi DDP 2.0 + English DDPA 5.1] H.265 (PFix-Ionicboy)",
     "url": "https://drive.google.com/drive/folders/1eF9Z2nSD2ggcvMXw_TgRgt9bJngFZGBg",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3520,7 +3534,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT Welcome to Derry S01E01 2160p CRAV 10bit WEB-DL SDR HEVC [Hindi DDP 2.0 + English DDPA 5.1] H.265 (PFix-Ionicboy).mkv",
     "url": "https://drive.google.com/file/d/134H2dlh8vPIMtP7MZ4paC-kh8NIFUvAZ/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3534,7 +3548,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT - Welcome to Derry S01E08 2160p HMAX WEB-DL DV HDR 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (NTb-LUMiX)",
     "url": "https://drive.google.com/drive/folders/12ueF2Dw4fjnX1L_2O3ZyYD-SjVQ_Z5Yl",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3548,7 +3562,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT - Welcome to Derry S01E08 2160p HMAX WEB-DL DV HDR 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (NTb-LUMiX).mkv",
     "url": "https://drive.google.com/file/d/1SFHlxx6wD2YQznvB64JuW0fTUNc-K-4U/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3562,7 +3576,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT - Welcome to Derry S01E07 2160p HMAX WEB-DL DV HDR 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (NTb-LUMiX)",
     "url": "https://drive.google.com/drive/folders/1akEXF4wnxcaAW30BihOrWO7GQc2Gy904",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3576,7 +3590,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT - Welcome to Derry S01E07 2160p HMAX WEB-DL DV HDR 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (NTb-LUMiX).mkv",
     "url": "https://drive.google.com/file/d/1yB9mZVJ96Tb5ICy0dhGuVkm1Sh9SSph1/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3590,7 +3604,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT - Welcome to Derry S01E05 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (PFix-LUMiX)",
     "url": "https://drive.google.com/drive/folders/17EK74Rk1xmnBj_22IWZEVB2GnX8ZKKXE",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3604,7 +3618,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT - Welcome to Derry S01E05 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (PFix-LUMiX).mkv",
     "url": "https://drive.google.com/file/d/1Cd8FIv21rizZxm-rtsSrQcOjxSJixDFj/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3618,7 +3632,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT - Welcome to Derry S01E04 REPACK 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (PFix-LUMiX)",
     "url": "https://drive.google.com/drive/folders/140xy3hCDeitDdSxUQ9fPAyi_L0k3mbGM",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3632,7 +3646,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT - Welcome to Derry S01E04 REPACK 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (PFix-LUMiX).mkv",
     "url": "https://drive.google.com/file/d/11T4k_1SKZIPbf3E6qQ42JQ1EZ5cSCXQ_/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3646,7 +3660,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT - Welcome to Derry S01E03 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (WADU-LUMiX)",
     "url": "https://drive.google.com/drive/folders/16m7wsW1TMBpEd23floL1Q9i1DcNlWym7",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3660,7 +3674,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT - Welcome to Derry S01E03 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (WADU-LUMiX).mkv",
     "url": "https://drive.google.com/file/d/1oNPRhhMxpmjql0rbeA5mD2a6GeRTayjd/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3674,7 +3688,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT - Welcome to Derry S01E02 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (PFix-LUMiX)",
     "url": "https://drive.google.com/drive/folders/1V1yTT49CdZzdVtHnGW35GTQp3Ulh3H3-",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3688,7 +3702,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "IT - Welcome to Derry S01E02 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (PFix-LUMiX).mkv",
     "url": "https://drive.google.com/file/d/1qkIuNJpZV7427YtRul4pXRoGy_0lAH8-/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
     "displayTitle": "IT: Welcome to Derry",
@@ -3702,7 +3716,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Invincible.S04E06.YOU.LOOK.HORRIBLE.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.264-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1QeCp-rgCz5ecP7o07JnsnY6kHavFs-1l",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
     "backdrop": null,
     "displayTitle": "Invincible",
@@ -3716,7 +3730,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Invincible.S04E06.YOU.LOOK.HORRIBLE.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1LfLU7Gnmrm3cbIKq_kvRUPqRHx4kDanH/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
     "backdrop": null,
     "displayTitle": "Invincible",
@@ -3730,7 +3744,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Invincible.S04E04.HURM.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.264-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/19DgpraHHHzlq1TJsftj3FJPRQo0cGl31",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
     "backdrop": null,
     "displayTitle": "Invincible",
@@ -3744,7 +3758,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Invincible.S04E04.HURM.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1pLg4_5H7v6paOQIPKxCf-es700fkSmQk/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
     "backdrop": null,
     "displayTitle": "Invincible",
@@ -3758,7 +3772,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Invincible.S04E03.I.GOTTA.GET.SOME.AIR.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1CwslLelSVcXs9eJE32XrVlTfxq2QDPEe",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
     "backdrop": null,
     "displayTitle": "Invincible",
@@ -3772,7 +3786,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Invincible.S04E03.I.GOTTA.GET.SOME.AIR.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1v2Os7qp1wI93kj4DLVQQTuIy9YcNRf2w/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
     "backdrop": null,
     "displayTitle": "Invincible",
@@ -3786,7 +3800,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Invincible.S04E02.ILL.GIVE.YOU.THE.GRAND.TOUR.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1kIpKAEqNqlIchzrDBEnJxPET6FWbcLNv",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
     "backdrop": null,
     "displayTitle": "Invincible",
@@ -3800,7 +3814,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Invincible.S04E02.ILL.GIVE.YOU.THE.GRAND.TOUR.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1q1plkqAbHQt7x494rqQNTFRVjIVnSLJh/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
     "backdrop": null,
     "displayTitle": "Invincible",
@@ -3814,7 +3828,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Invincible.S04E01.MAKING.THE.WORLD.A.BETTER.PLACE.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1TxosnCyukV4WtnNoc0Ld0dYPst6R2YY6",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
     "backdrop": null,
     "displayTitle": "Invincible",
@@ -3828,7 +3842,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Invincible.S04E01.MAKING.THE.WORLD.A.BETTER.PLACE.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1c1iiGb17jCX1hh2oVX0YXY7WNDTo_I9l/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
     "backdrop": null,
     "displayTitle": "Invincible",
@@ -3842,7 +3856,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Ikkis.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1YRDhMnWa0MeJ6eGawiJFGKHuM9NXipeL",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/dtdZ6QhcPyxGhpwamo8W8Yeiguh.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wbhoYwvqgadchfMgUOfOp87QZDS.jpg",
     "displayTitle": "Ikkis",
@@ -3856,7 +3870,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Ikkis.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1naFZI1EUmfE-rPp8eFCRzwNUMv6A_n7d/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/dtdZ6QhcPyxGhpwamo8W8Yeiguh.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wbhoYwvqgadchfMgUOfOp87QZDS.jpg",
     "displayTitle": "Ikkis",
@@ -3870,7 +3884,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Idli.Kadai.2025.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1I8KZntRrMlnQS_bQFomenk7cLvZXGCPg",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/9ViF6UTWMh14gx77RvFALe5R6AL.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/mXRzeWQXDdfPuT9KckNjSdiWo6Z.jpg",
     "displayTitle": "Idli Kadai",
@@ -3884,7 +3898,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Idli.Kadai.2025.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1d7ugi-Xp3KXnVWvdS5mBmHEo9ngmKkwx/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/9ViF6UTWMh14gx77RvFALe5R6AL.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/mXRzeWQXDdfPuT9KckNjSdiWo6Z.jpg",
     "displayTitle": "Idli Kadai",
@@ -3898,7 +3912,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Hridayapoorvam.2025.4K-2160p.SDR.WEB-DL.MULTI.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1SqKfjN10VVjxsGPgWwFcG3s5H9CLwJQd",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/j6M2odS1RqGEUPKirIvB1VZ9i6Y.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7HATFCB88pCbTyFytbUM48aZtpy.jpg",
     "displayTitle": "Hridayapoorvam",
@@ -3912,7 +3926,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Hridayapoorvam.2025.4K-2160p.SDR.WEB-DL.MULTI.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1ceEGAnSC2gT-8tnO-AG6gJYbjVk98tbi/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/j6M2odS1RqGEUPKirIvB1VZ9i6Y.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7HATFCB88pCbTyFytbUM48aZtpy.jpg",
     "displayTitle": "Hridayapoorvam",
@@ -3926,7 +3940,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Homebound.2025.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1X88g9Ga4yag-IVKEAE9QwTWRIayhUQCI",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/vyezjSvSdLO0bvr6jSNuFi6yuiw.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1DBF16ooV12ZjBgy0pNPwyxOOid.jpg",
     "displayTitle": "Homebound",
@@ -3940,7 +3954,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Homebound.2025.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1MTyqcOFg2wkya_A-dBV_e58SkDHXjgh5/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/vyezjSvSdLO0bvr6jSNuFi6yuiw.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1DBF16ooV12ZjBgy0pNPwyxOOid.jpg",
     "displayTitle": "Homebound",
@@ -3954,7 +3968,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Homebound.2025.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1LPJRqK8NPqvzPBHP3Pr9Y4B8FdkZZ4Pr",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/vyezjSvSdLO0bvr6jSNuFi6yuiw.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1DBF16ooV12ZjBgy0pNPwyxOOid.jpg",
     "displayTitle": "Homebound",
@@ -3968,7 +3982,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Homebound.2025.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1c_FCRFgMtZOGRMsYK66NLaTRhjru_28_/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/vyezjSvSdLO0bvr6jSNuFi6yuiw.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1DBF16ooV12ZjBgy0pNPwyxOOid.jpg",
     "displayTitle": "Homebound",
@@ -3982,7 +3996,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Hamnet.2025.1080p.iT.WEB-DL.English.DDP5.1.Atmos.H.265-4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/1c5Ghnrfo3yfMFdDqfRVDsNzgWa3KaDMw",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
     "backdrop": null,
     "displayTitle": "Hamnet",
@@ -3996,7 +4010,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Hamnet.2025.1080p.iT.WEB-DL.English.DDP5.1.Atmos.H.265-4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1VahjeQjLVRQnJONZP8OMs3lw47Ym6rVM/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
     "backdrop": null,
     "displayTitle": "Hamnet",
@@ -4010,7 +4024,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Good.Luck.Have.Fun.Dont.Die.2025.1080p.AMZN.REPACK.WEB-DL.English.DDP.5.1.Atmos.x264-SCOPE",
     "url": "https://drive.google.com/drive/folders/17uJ4s9YYAl-qhFR8Vudmdfxm8wc_JR8g",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/rWcfOdY7TU6lTdazWj0ebDZnAfO.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
     "displayTitle": "Good Luck, Have Fun, Don't Die",
@@ -4024,7 +4038,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Good.Luck.Have.Fun.Dont.Die.2025.1080p.AMZN.REPACK.WEB-DL.English.DDP.5.1.Atmos.x264-SCOPE (1).mkv",
     "url": "https://drive.google.com/file/d/1TjpF8p4CiuctpfsXTyuR1Z8-GdnN17TY/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/rWcfOdY7TU6lTdazWj0ebDZnAfO.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
     "displayTitle": "Good Luck, Have Fun, Don't Die",
@@ -4038,7 +4052,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Good.Luck.Have.Fun.Dont.Die.2025.1080p.AMZN.REPACK.WEB-DL.English.DDP.5.1.Atmos.x264-SCOPE.mkv",
     "url": "https://drive.google.com/file/d/1Tv9MiayJqbr8drWeiONGLPys-Sb1NFhO/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/rWcfOdY7TU6lTdazWj0ebDZnAfO.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
     "displayTitle": "Good Luck, Have Fun, Don't Die",
@@ -4052,7 +4066,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Good.Luck.Have.Fun.Dont.Die.2025.1080p.AMZN.REPACK.WEB-DL.English.DDP.5.1.Atmos.x264-SCOPE (1)",
     "url": "https://drive.google.com/drive/folders/1Gh_aaDxdCXFWTLvxlNW4aAihRDrhvbpx",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/rWcfOdY7TU6lTdazWj0ebDZnAfO.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
     "displayTitle": "Good Luck, Have Fun, Don't Die",
@@ -4066,7 +4080,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Goat (2026) 2160p 10bit SDR iTunes WEB-DL HEVC x265 [Hindi AMZN DDP 5.1 640kbps + English DDP Atmos 5.1] ESub-(CR7-4kHdHub)",
     "url": "https://drive.google.com/drive/folders/16Ug4UKiC0CBbZe4dWEdallYhwuYZPOUr",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg",
     "displayTitle": "GOAT",
@@ -4080,7 +4094,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Goat (2026) 2160p 10bit SDR iTunes WEB-DL HEVC x265 [Hindi AMZN DDP 5.1 640kbps + English DDP Atmos 5.1] ESub-(CR7-4kHdHub).mkv",
     "url": "https://drive.google.com/file/d/18tvztU9HoZa2a0fhRnU_1CHU3PCEtMZx/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg",
     "displayTitle": "GOAT",
@@ -4094,7 +4108,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Gen.V.S02E03.2160p.AMZN.WEB-DL.DDP5.1.H.265-4kHdHub.com",
     "url": "https://drive.google.com/drive/folders/1mBEYz4mPU71YuZW83TNHGC4LLLzJ8osz",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/tEv842Nd5uMSavURG4aQO1pNtst.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tldMHeR7UnihV5ffrxxM8cDhbtT.jpg",
     "displayTitle": "Gen V",
@@ -4108,7 +4122,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Gen.V.S02E03.2160p.AMZN.WEB-DL.DDP5.1.H.265-4kHdHub.com.mkv",
     "url": "https://drive.google.com/file/d/1zpMc1TpUx6P4vaqQ_uJagFmP704Wx38m/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/tEv842Nd5uMSavURG4aQO1pNtst.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tldMHeR7UnihV5ffrxxM8cDhbtT.jpg",
     "displayTitle": "Gen V",
@@ -4122,7 +4136,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Gen.V.S02E02.2160p.AMZN.WEB-DL.DDP5.1.H.265-4kHdHub.com",
     "url": "https://drive.google.com/drive/folders/1gzgO03ki-qHzAUq0J54sc-0Vun5kKo3V",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/tEv842Nd5uMSavURG4aQO1pNtst.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tldMHeR7UnihV5ffrxxM8cDhbtT.jpg",
     "displayTitle": "Gen V",
@@ -4136,7 +4150,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Gen.V.S02E02.2160p.AMZN.WEB-DL.DDP5.1.H.265-4kHdHub.com.mkv",
     "url": "https://drive.google.com/file/d/17ylqjEbJoUQefnZFZnFZkQxB5v9bvR0G/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/tEv842Nd5uMSavURG4aQO1pNtst.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tldMHeR7UnihV5ffrxxM8cDhbtT.jpg",
     "displayTitle": "Gen V",
@@ -4150,7 +4164,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Gen.V.S02E01.2160p.AMZN.WEB-DL.DDP5.1.H.265-4kHdHub.com",
     "url": "https://drive.google.com/drive/folders/1l65LbPVlkRMz3j0cE8H2KRZOgQaIcqv4",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/tEv842Nd5uMSavURG4aQO1pNtst.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tldMHeR7UnihV5ffrxxM8cDhbtT.jpg",
     "displayTitle": "Gen V",
@@ -4164,7 +4178,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Gen.V.S02E01.2160p.AMZN.WEB-DL.DDP5.1.H.265-4kHdHub.com.mkv",
     "url": "https://drive.google.com/file/d/1q8VFcOP9i50Jh7yvgQC2797s-vuQra9P/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/tEv842Nd5uMSavURG4aQO1pNtst.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tldMHeR7UnihV5ffrxxM8cDhbtT.jpg",
     "displayTitle": "Gen V",
@@ -4178,7 +4192,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Frankenstein.2025.1080p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.264-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1WziG-KNBioTo8Gk7CGRdu-I6CAcs9sZq",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
     "backdrop": null,
     "displayTitle": "Frankenstein",
@@ -4192,7 +4206,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Frankenstein.2025.1080p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/14dSCkL4odYZSoQ7BD8mZ2hnm149S56Ja/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
     "backdrop": null,
     "displayTitle": "Frankenstein",
@@ -4206,7 +4220,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout.S02E04.The.Demon.in.the.Snow.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1il85rhhLWSAwAspRuk0QH0M5uYvNmF0L",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4220,7 +4234,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout.S02E04.The.Demon.in.the.Snow.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1tsAKlFRk6Vt45XgC-OMAInLvpWuLC-1s/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4234,7 +4248,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout.S02E03.The.Profligate.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/18BqKuxHB5hu5YCqwy99IIL6jjx2z2XfW",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4248,7 +4262,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout.S02E03.The.Profligate.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1mNAsu9x0pT4He3SWSXeITMrjhrbLZ0d_/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4262,7 +4276,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout.S02E02.The.Golden.Rule.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/13USAmCzWHkJ-kAX3e7H08rUOy4GK1oXj",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4276,7 +4290,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout.S02E02.The.Golden.Rule.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1Aeve_W8IvyGficc0xgP2OPd5n-wOX73L/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4290,7 +4304,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout.S02E01.The.Innovator.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1PumwXFSRazj7exElY8MEZTuzXeIiVOGi",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4304,7 +4318,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout.S02E01.The.Innovator.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1x5rmS6B3wfcsSX9TYpu0TFpy3ufC4O17/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4318,7 +4332,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout S01E08 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/1zbfcOAMusFKE0UdeA6kSbtoaofUbm8Lc",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4332,7 +4346,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout S01E08 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1YHBvv9Qu14dhmgjznYtYPdMiG1Uocb3_/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4346,7 +4360,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout S01E07 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/1hLwhyRuNf3ebT8DtOUX0BaYExl2PLT0f",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4360,7 +4374,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout S01E07 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1dDYgwKCPe5SPg4CiUiuh_73TrQr2z4tT/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4374,7 +4388,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout S01E06 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/1-glFiQZOm3QapFYOPmRlRKEAUH00fxpI",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4388,7 +4402,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout S01E06 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1VwB1QyBilH2sqA5-5js3JeDzNkLXEjfc/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4402,7 +4416,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout S01E05 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/1eaUsONstutRM8ccOSLrkgVcBuKq-itlU",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4416,7 +4430,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout S01E05 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/15h5eJmUiZQAY8MAsyoDRqqjw25DIl5wm/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4430,7 +4444,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout S01E04 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/1o8pVPQIcsjflYOzKjwVXafeBhgfANngk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4444,7 +4458,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout S01E04 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1jYuksihPN7HTwZhDlF_2BY4NxY28iHQC/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4458,7 +4472,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout S01E03 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/1kEpVCy46ieiZmvlDUuta-FfbNI1g-3Hm",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4472,7 +4486,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout S01E03 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1Yo2rLN5tNB_djAFgN-oq6u5LTo9SQ5zx/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4486,7 +4500,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout S01E02 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/1Wzgt9sPMeRpIuU2n8u4WStT2sdvhWJ4r",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4500,7 +4514,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Fallout S01E02 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1zJnbXIuITB1ygPflzvjuVjX2iFMQQQG0/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
     "displayTitle": "Fallout",
@@ -4514,7 +4528,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Eternity.2025.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-4kHDHub.com",
     "url": "https://drive.google.com/drive/folders/1xoZzFAfKurVF0L1SmcPRZvdUIP2L2LH5",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/yiwGcjfDKXD5PqQnyKUU9kspWQQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/fuacZLpnohQtLD0AhtCErcPVL98.jpg",
     "displayTitle": "Eternity",
@@ -4528,7 +4542,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Eternity.2025.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-4kHDHub.com.mkv",
     "url": "https://drive.google.com/file/d/16ASQbAIJkdlq2zvxLPP_FrPIu5mu9V-0/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/yiwGcjfDKXD5PqQnyKUU9kspWQQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/fuacZLpnohQtLD0AhtCErcPVL98.jpg",
     "displayTitle": "Eternity",
@@ -4542,13 +4556,13 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Eko.2025.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1dJ-m2hiKbM9lUR4KJNQ4yA50ulKAToAK",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/tXdFEmtqLm8tewIErDJgnbTS9qs.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1NegG8bZRn3Fc1wluAbMeR19rym.jpg",
     "displayTitle": "Eko",
     "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
     "releaseDate": "2025-11-21",
-    "rating": 7.3,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -4556,13 +4570,13 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Eko.2025.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1u5-Acxx61PeaWOC_cmoAxzZh0jG9WlGC/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/tXdFEmtqLm8tewIErDJgnbTS9qs.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1NegG8bZRn3Fc1wluAbMeR19rym.jpg",
     "displayTitle": "Eko",
     "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
     "releaseDate": "2025-11-21",
-    "rating": 7.3,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -4570,7 +4584,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Dude.2025.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/17RgqHWQlpDMel5zmEUx3_5aPwwQNvZmN",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/oLUbL4RtynlTtKd1byseeOCkIZO.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/kDRkOFPkjYjubhiIcvurBKuLSRI.jpg",
     "displayTitle": "Dude",
@@ -4584,7 +4598,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Dude.2025.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1W7YJvScGqSW7p68ncKhw_yw56P914PFo/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/oLUbL4RtynlTtKd1byseeOCkIZO.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/kDRkOFPkjYjubhiIcvurBKuLSRI.jpg",
     "displayTitle": "Dude",
@@ -4598,7 +4612,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Doraemon the Movie - Nobitas New Dinosaur (2020) 1080p 10bit BluRay HEVC x265 [Hindi-Tamil-Telugu TV-DL DDP 2.0 224kbps + Japanese DDP 7.1] ESub-(TPN-4kHdHub)",
     "url": "https://drive.google.com/drive/folders/1_FaQuSGOcyeLoIvXzChDe05LuxHH1pZg",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/wxCZmXRJa8hSv1Tpih8TBSR4o6b.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9aWXBrBe9ZnejsgGvDuN70prKEG.jpg",
     "displayTitle": "Doraemon: Nobita's New Dinosaur",
@@ -4612,7 +4626,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Doraemon the Movie - Nobitas New Dinosaur (2020) 1080p 10bit BluRay HEVC x265 [Hindi-Tamil-Telugu TV-DL DDP 2.0 224kbps + Japanese DDP 7.1] ESub-(TPN-4kHdHub).mkv",
     "url": "https://drive.google.com/file/d/1dlSWXvw4RP73FodJvmdDI6rr2pkvFgi3/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/wxCZmXRJa8hSv1Tpih8TBSR4o6b.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9aWXBrBe9ZnejsgGvDuN70prKEG.jpg",
     "displayTitle": "Doraemon: Nobita's New Dinosaur",
@@ -4626,7 +4640,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Doraemon Nobita's Earth Symphony (2024) 1080p BluRay [Hindi DD 2.0 + Japanese DD 5.1] x264 (WiKi-4kHdHub.com)",
     "url": "https://drive.google.com/drive/folders/1LC_mF4tFTz278DT9NhQ06bIRGzlasV42",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/1W5Kg4K27U3dx9Kxb8DaE6WFLHI.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/Z3mSxuPRNiFYxf1LBoGz3YrJzC.jpg",
     "displayTitle": "Doraemon: Nobita's Earth Symphony",
@@ -4640,7 +4654,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Doraemon Nobita's Earth Symphony (2024) 1080p BluRay [Hindi DD 2.0 + Japanese DD 5.1] x264 (WiKi-4kHdHub.com).mkv",
     "url": "https://drive.google.com/file/d/1JqNDu04McDvukN-lP2WDl-m8Hb5TG43j/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/1W5Kg4K27U3dx9Kxb8DaE6WFLHI.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/Z3mSxuPRNiFYxf1LBoGz3YrJzC.jpg",
     "displayTitle": "Doraemon: Nobita's Earth Symphony",
@@ -4654,7 +4668,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Dies.Irae.2025.4K-2160p.SDR.JHS.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1P1Mlr71dU4ziYwz4DUqV0PcbZSrO-BmO",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/s3mYEtTVUIU05ampe0rV3lCJ5eQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/96RSnU8iIxB6OSYkN8ZksfQgZns.jpg",
     "displayTitle": "Dies Irae",
@@ -4668,7 +4682,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Dies.Irae.2025.4K-2160p.SDR.JHS.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1ZZHb-cR0R0Jda6OCJfQ4Qoa0bBL6ugNn/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/s3mYEtTVUIU05ampe0rV3lCJ5eQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/96RSnU8iIxB6OSYkN8ZksfQgZns.jpg",
     "displayTitle": "Dies Irae",
@@ -4682,7 +4696,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Dies.Irae.2025.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1wuZKWbL3mZ_pQwwu51YARaJkP41A0j8v",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/s3mYEtTVUIU05ampe0rV3lCJ5eQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/96RSnU8iIxB6OSYkN8ZksfQgZns.jpg",
     "displayTitle": "Dies Irae",
@@ -4696,7 +4710,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Dies.Irae.2025.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1I89OC95IUYcVKe3yn-XAEPozCN0yVXOL/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/s3mYEtTVUIU05ampe0rV3lCJ5eQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/96RSnU8iIxB6OSYkN8ZksfQgZns.jpg",
     "displayTitle": "Dies Irae",
@@ -4710,7 +4724,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Dhurandhar.2025.DS4K.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1OLmhsa1kCeSerlGsJAnuSgBYRGGazG5U",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/ov8vrRLZGoXHpYjSY9Vpv1tHJX7.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/gRoZG3Z0zJxgElmTsVHOl2dNYXe.jpg",
     "displayTitle": "Dhurandhar: The Revenge",
@@ -4724,7 +4738,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Dhurandhar.2025.DS4K.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1znoW4l3cRSXDd5wRLuu1rWQwADSAu9ml/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/ov8vrRLZGoXHpYjSY9Vpv1tHJX7.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/gRoZG3Z0zJxgElmTsVHOl2dNYXe.jpg",
     "displayTitle": "Dhurandhar: The Revenge",
@@ -4738,7 +4752,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Dhadak-2.2025.1080p.Hindi.WEB-DL.5.1.ESubs.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1zx8x06MgmSpd4gHD1w4T0ZL7LSrTVnE2",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/1XoyvBhNNdDlN5HKxWEAzhIOYSU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/t2lCQMpEIpXKRAFksNEQzAPIF4r.jpg",
     "displayTitle": "Dhadak 2",
@@ -4752,7 +4766,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Dhadak-2.2025.1080p.Hindi.WEB-DL.5.1.ESubs.x264-HDHub4u.Ms (1).mkv",
     "url": "https://drive.google.com/file/d/1khdnf3I5WggtZICeyFlpjbRvTZJWO-1s/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/1XoyvBhNNdDlN5HKxWEAzhIOYSU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/t2lCQMpEIpXKRAFksNEQzAPIF4r.jpg",
     "displayTitle": "Dhadak 2",
@@ -4766,7 +4780,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Dhadak-2.2025.1080p.Hindi.WEB-DL.5.1.ESubs.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1pXyfQGhbLX9RuSoikPdC8__PPAsEuJfb/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/1XoyvBhNNdDlN5HKxWEAzhIOYSU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/t2lCQMpEIpXKRAFksNEQzAPIF4r.jpg",
     "displayTitle": "Dhadak 2",
@@ -4780,7 +4794,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Dhadak-2.2025.1080p.Hindi.WEB-DL.5.1.ESubs.x264-HDHub4u.Ms (1)",
     "url": "https://drive.google.com/drive/folders/1TCVUxIvc0NKi6EbFtWMiIc0ClJL3Hjm1",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/1XoyvBhNNdDlN5HKxWEAzhIOYSU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/t2lCQMpEIpXKRAFksNEQzAPIF4r.jpg",
     "displayTitle": "Dhadak 2",
@@ -4794,7 +4808,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Demon.Slayer.Kimetsu.No.Yaiba.Infinity.Castle.2025.1080p.WEB-DL.Japanese.AAC2.0.H.264.ESubs-Cassu (4kHDHub.com)",
     "url": "https://drive.google.com/drive/folders/1ThQAlpCxrpjf1nepBvtY14H4BJtY9Fo_",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
     "displayTitle": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
@@ -4808,7 +4822,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Demon.Slayer.Kimetsu.No.Yaiba.Infinity.Castle.2025.1080p.WEB-DL.Japanese.AAC2.0.H.264.ESubs-Cassu (4kHDHub.com).mkv",
     "url": "https://drive.google.com/file/d/1AXrRVauFvoTcPAkUw30yeAPnRcGVpLtl/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
     "displayTitle": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
@@ -4822,7 +4836,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Daredevil.Born.Again.S02E04.Gloves.Off.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.264-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1vQm1gIUAxYd80TA33Uyw9W8rUFrPIaEI",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
     "backdrop": null,
     "displayTitle": "Daredevil Born Again",
@@ -4836,7 +4850,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Daredevil.Born.Again.S02E04.Gloves.Off.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.264-4kHdHub.Com (1).mkv",
     "url": "https://drive.google.com/file/d/1_Ji4-bX9KhlLLlKrI79hFvpL-1nxrXNU/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
     "backdrop": null,
     "displayTitle": "Daredevil Born Again",
@@ -4850,7 +4864,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Daredevil.Born.Again.S02E04.Gloves.Off.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1xApM-gX87y4wqokeLeo1hV2NChngq2qf/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
     "backdrop": null,
     "displayTitle": "Daredevil Born Again",
@@ -4864,7 +4878,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Daredevil.Born.Again.S02E04.Gloves.Off.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.264-4kHdHub.Com (1)",
     "url": "https://drive.google.com/drive/folders/1aaCM10apIHWGmCJM8FdSniDzZjJxL8zW",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
     "backdrop": null,
     "displayTitle": "Daredevil Born Again",
@@ -4878,7 +4892,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Daredevil.Born.Again.S02E03.The.Scales.and.The.Sword.1080p.DSNP.WEB-DL.Hindi.DDP5.1.Engljsh.DDP5.1.Atmos.H.264-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/16NjZjoE_3FVQBJLOGEZxJni8LWXRhKG8",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
     "backdrop": null,
     "displayTitle": "Daredevil Born Again",
@@ -4892,7 +4906,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Daredevil.Born.Again.S02E03.The.Scales.and.The.Sword.1080p.DSNP.WEB-DL.Hindi.DDP5.1.Engljsh.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1DfBi4qdJxkAIDNt1Swt96aiGhrpOCbNH/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
     "backdrop": null,
     "displayTitle": "Daredevil Born Again",
@@ -4906,7 +4920,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Daredevil.Born.Again.S02E01.The.Northern.Star.2160p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.DV.HDR.H.265-4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/1_IzWGE9-0FpVLfvFMNNmQDe3fnbgtxO_",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
     "backdrop": null,
     "displayTitle": "Daredevil Born Again",
@@ -4920,7 +4934,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Daredevil.Born.Again.S02E01.The.Northern.Star.2160p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.DV.HDR.H.265-4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1EJWgybcM7H_cPJxMNNRv9iHbY3-tIj8w/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
     "backdrop": null,
     "displayTitle": "Daredevil Born Again",
@@ -4934,7 +4948,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Colour.Photo.2020.1080p.WEB-DL.Hindi.ORG.2.0-Telugu.ESub.x264-HDHub4u.Tv",
     "url": "https://drive.google.com/drive/folders/17s36MEjJL79cjtPfmQUyAONuYJji7c-1",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/c6P4zWRUbyoknRSBr1LUR3rzJX9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/nV0LSOcrdjPtTc4NmR1x33Wc64U.jpg",
     "displayTitle": "Colour Photo",
@@ -4948,7 +4962,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Colour.Photo.2020.1080p.WEB-DL.Hindi.ORG.2.0-Telugu.ESub.x264-HDHub4u.Tv.mkv",
     "url": "https://drive.google.com/file/d/1YwsL1Ax1uwnXmcvW8TxhjCJ9-uI1fZ_V/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/c6P4zWRUbyoknRSBr1LUR3rzJX9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/nV0LSOcrdjPtTc4NmR1x33Wc64U.jpg",
     "displayTitle": "Colour Photo",
@@ -4962,7 +4976,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Chatha.Pacha.The.Ring.of.Rowdies.2026.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/13xlF6ZlV8IQeGOVFxqpAWCHrRnhAwLMm",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/wYXy20uC7aW7ArJJDRWR5E8dDL1.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7ocFvtRnNXwrNJLJRWa0kKVPRW0.jpg",
     "displayTitle": "Chatha Pacha: The Ring of Rowdies",
@@ -4976,7 +4990,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Chatha.Pacha.The.Ring.of.Rowdies.2026.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1WLFMY8tTC6Paz1O01UnrhDkTgCWL5SNW/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/wYXy20uC7aW7ArJJDRWR5E8dDL1.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7ocFvtRnNXwrNJLJRWa0kKVPRW0.jpg",
     "displayTitle": "Chatha Pacha: The Ring of Rowdies",
@@ -4990,7 +5004,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Chainsaw.Man.The.Movie.Reze.Arc.2025.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/1XlTIlKyde6o7AOsXzGx0L4dXhUPw0Ego",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/crBfxNvvsQV3rATX12EuX4W9ECo.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/k3QoAzDTRECEqON0835nzl6CKM1.jpg",
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
@@ -5004,7 +5018,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Chainsaw.Man.The.Movie.Reze.Arc.2025.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1POyqg7ItuaVVi1eDiA0udIJmd7itEbhJ/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/crBfxNvvsQV3rATX12EuX4W9ECo.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/k3QoAzDTRECEqON0835nzl6CKM1.jpg",
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
@@ -5018,7 +5032,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Bugonia (2025) 2160p AMZN WEB-DL HEVC [Hindi DDP 5.1 + English DDPA 5.1] x265 (FLUX-LUMiX)",
     "url": "https://drive.google.com/drive/folders/1Wc8xBaaNcUGU5VSc1JvYqgnFbf_Znno1",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/rSdOua3wKMEaFWDcKAYWRjXQWOt.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
     "displayTitle": "Bugonia",
@@ -5032,7 +5046,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Bugonia (2025) 2160p AMZN WEB-DL HEVC [Hindi DDP 5.1 + English DDPA 5.1] x265 (FLUX-LUMiX).mkv",
     "url": "https://drive.google.com/file/d/1AxRyufJIvet7dvL0rSnU2e7BrdbtVmtb/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/rSdOua3wKMEaFWDcKAYWRjXQWOt.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
     "displayTitle": "Bugonia",
@@ -5046,7 +5060,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Bait.S01.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.264-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1eQUo0I1-kVCjR02NriGyxduW8xPYUzO8",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": null,
     "backdrop": null,
     "displayTitle": "Bait S01 1- 1 H 264- Com",
@@ -5060,7 +5074,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "BadAss-RaviKumar.2025.1080p.Hindi.DS4K.WEB-DL.5.1.HC-ESub.x264-HDHub4u.Tv",
     "url": "https://drive.google.com/drive/folders/1ghRevlGesH59bDHhVpBZD3JtZMtY2lRc",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": null,
     "backdrop": null,
     "displayTitle": "Badass-ravikumar",
@@ -5074,7 +5088,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "BadAss-RaviKumar.2025.1080p.Hindi.DS4K.WEB-DL.5.1.HC-ESub.x264-HDHub4u.Tv.mkv",
     "url": "https://drive.google.com/file/d/17r7rjZYw8ladb9g-OFtw05aZcUUSLVHb/view?usp=drivesdk",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": null,
     "backdrop": null,
     "displayTitle": "Badass-ravikumar",
@@ -5088,7 +5102,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Bad.Girl.2025.4K-2160p.SDR.JHS.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/15GWaBW3-OKa-TlTj1-HC04jXyNExuE7G",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/kqXK1EI5G5yVEQNyrbakWeewZ7F.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/dRKSzWHd0llleTD75B9MXU2QraF.jpg",
     "displayTitle": "Bad Girl",
@@ -5102,7 +5116,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Bad.Girl.2025.4K-2160p.SDR.JHS.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1iVqAkkLw8m0kImH-Rdwm1qxrHKMrShdr/view?usp=drivesdk",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/kqXK1EI5G5yVEQNyrbakWeewZ7F.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/dRKSzWHd0llleTD75B9MXU2QraF.jpg",
     "displayTitle": "Bad Girl",
@@ -5116,7 +5130,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Arcane.S02.720p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Tv",
     "url": "https://drive.google.com/drive/folders/11DxE0jNeB5fJfkdiemtHiyQMDSDa_lSl",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": null,
     "backdrop": null,
     "displayTitle": "Arcane S02 5 1 Esub -Hdhub4u Tv",
@@ -5130,7 +5144,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Arcane.S01.720p.English.BluRay.5.1.ESub.x264-HDHub4u.Tv",
     "url": "https://drive.google.com/drive/folders/1dbkgZEoPUgFSlMn2VL0Cr3WBAxjyIwOk",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": null,
     "backdrop": null,
     "displayTitle": "Arcane S01 5 1 Esub -Hdhub4u Tv",
@@ -5144,7 +5158,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Andor.S02.1080p.10Bit.WEB-DL.Hindi.5.1-English.5.1.HEVC.x265-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1YmUxauWnjwB4PXuD0puyyFQFPCq0mx1p",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": null,
     "backdrop": null,
     "displayTitle": "Andor S02 5 1- 5 1 -Hdhub4u Ms",
@@ -5158,7 +5172,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Aaromaley.2025.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1_PLDsOhZ65Ld4mmJ4fTdJlu1gtoAUt2g",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/80YOW8UVr1ublMX2Q638MCdS2Q4.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/sBkt74K37VWbsAyuNe6Rk8PBvLm.jpg",
     "displayTitle": "Aaromaley",
@@ -5172,7 +5186,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "Aaromaley.2025.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1_wAm02ggaIfGpQ8yIwBt40QCiIJuh0Y_/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/80YOW8UVr1ublMX2Q638MCdS2Q4.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/sBkt74K37VWbsAyuNe6Rk8PBvLm.jpg",
     "displayTitle": "Aaromaley",
@@ -5186,7 +5200,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1Ebocv2W7cPTF8zkVWOi6J0HNEAnpZ1Pp",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
     "backdrop": null,
     "displayTitle": "A Knight Of The Seven Kingdoms",
@@ -5200,7 +5214,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/15o1HMwKwe76QBDu6ydMykxgIo8aascbg/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
     "backdrop": null,
     "displayTitle": "A Knight Of The Seven Kingdoms",
@@ -5214,7 +5228,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "A.Knight.of.the.Seven.Kingdoms.S01E05.In.the.Name.of.the.Mother.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/11IQbiKwppfTDlWg5g7Bgum7rAEPB3X_y",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
     "backdrop": null,
     "displayTitle": "A Knight Of The Seven Kingdoms",
@@ -5228,7 +5242,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "A.Knight.of.the.Seven.Kingdoms.S01E05.In.the.Name.of.the.Mother.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/13d8a6ZHjh63-amUNuwR50PBVsGX-K8qK/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
     "backdrop": null,
     "displayTitle": "A Knight Of The Seven Kingdoms",
@@ -5242,7 +5256,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "A.Knight.of.the.Seven.Kingdoms.S01E04.Seven.2160p.MAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1xmnNUpkHHIp39WCffY8FpF_WQSl73T0R",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
     "backdrop": null,
     "displayTitle": "A Knight Of The Seven Kingdoms",
@@ -5256,7 +5270,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "A.Knight.of.the.Seven.Kingdoms.S01E04.Seven.2160p.MAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1bhdBvsXs-p6u_1fdzNnT5k82ijBsCXS5/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
     "backdrop": null,
     "displayTitle": "A Knight Of The Seven Kingdoms",
@@ -5270,7 +5284,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "A.Knight.of.the.Seven.Kingdoms.S01E03.The.Squire.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
     "url": "https://drive.google.com/drive/folders/1Z1-eooT-x6uoUH1XVs-p-M1bFWdnZKhN",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
     "backdrop": null,
     "displayTitle": "A Knight Of The Seven Kingdoms",
@@ -5284,7 +5298,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "A.Knight.of.the.Seven.Kingdoms.S01E03.The.Squire.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1NxEyVkp0ZoNB_7zz8I4iGc3gJLMhAUmQ/view?usp=drivesdk",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "poster": "https://image.tmdb.org/t/p/w500/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
     "backdrop": null,
     "displayTitle": "A Knight Of The Seven Kingdoms",
@@ -5298,7 +5312,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "A.Knight.of.the.Seven.Kingdoms.S01E02.Hard.Salt.Beef.2160p.CRAV.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.H.265-4kHDHub.Com",
     "url": "https://drive.google.com/drive/folders/1lTKLVetmdaGnScVPKPS9qgrak3mW1prc",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
     "backdrop": null,
     "displayTitle": "A Knight Of The Seven Kingdoms",
@@ -5312,7 +5326,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "A.Knight.of.the.Seven.Kingdoms.S01E02.Hard.Salt.Beef.2160p.CRAV.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.H.265-4kHDHub.Com.mkv",
     "url": "https://drive.google.com/file/d/1iz-BXDY8LGceIgtwAigbkH7FtTfJPbuE/view?usp=drivesdk",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "poster": "https://image.tmdb.org/t/p/w500/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
     "backdrop": null,
     "displayTitle": "A Knight Of The Seven Kingdoms",
@@ -5326,7 +5340,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "3BHK.2025.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1pp0Gsr3mgkYZs5s2ANk1OJhwi7ypUXu1",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "poster": "https://image.tmdb.org/t/p/w500/njq3p81KoTVd0lWqGeudId7WwUn.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/kCC8cxu23zctMenwXIS3EC2hJnn.jpg",
     "displayTitle": "3BHK",
@@ -5340,7 +5354,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "3BHK.2025.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1to-mwzFMW9pLcmIySMP9uthFvpk12OmW/view?usp=drivesdk",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "poster": "https://image.tmdb.org/t/p/w500/njq3p81KoTVd0lWqGeudId7WwUn.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/kCC8cxu23zctMenwXIS3EC2hJnn.jpg",
     "displayTitle": "3BHK",
@@ -5354,7 +5368,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "28.Years.Later.The.Bone.Temple.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms",
     "url": "https://drive.google.com/drive/folders/1E2mBt9r-NkD07wcOUL-ghmZnD19sD7fB",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "poster": "https://image.tmdb.org/t/p/w500/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/hHDNOlATHhre4eZ7aYz5cdyJLik.jpg",
     "displayTitle": "28 Years Later: The Bone Temple",
@@ -5368,7 +5382,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "28.Years.Later.The.Bone.Temple.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1P3idnth1b9WCQBUEP16UAqsVJZvBODMQ/view?usp=drivesdk",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "poster": "https://image.tmdb.org/t/p/w500/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/hHDNOlATHhre4eZ7aYz5cdyJLik.jpg",
     "displayTitle": "28 Years Later: The Bone Temple",
@@ -5382,7 +5396,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "type": "file",
     "title": "SAMPLE-Project-Hail.Mary.2026.1080p.V2-iMAX.HDTC.Hindi-Line-English.ORG.x264-HDHub4u.Ms.mkv",
     "url": "https://drive.google.com/file/d/1tIrCNE6Iv7YGpTY94_C1euuPMq4ZI6D-/view?usp=drivesdk",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
     "displayTitle": "Project Hail Mary",
@@ -5399,7 +5413,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "One Piece",
     "displayTitle": "One Piece",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "Anime",
     "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
     "backdrop": null,
@@ -5412,7 +5426,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "ONE.PIECE.S02E04.BIG.TROUBLE.IN.LITTLE.GARDEN.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1HOrDpwsb4RMUM6wrNYl-iH9Jm5_LfCPG",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -5420,7 +5434,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "ONE.PIECE.S02E04.BIG.TROUBLE.IN.LITTLE.GARDEN.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1n9PIqcYkjlUbEfX4mV7ApZqg0Sg3piCD/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -5428,7 +5442,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "ONE.PIECE.S02E05.WAX.ON.WAX.OFF.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1XIAvAzS3VWXgK26DRwefgZbYdfG2Gfp1",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -5436,7 +5450,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "ONE.PIECE.S02E05.WAX.ON.WAX.OFF.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com (1).mkv",
         "url": "https://drive.google.com/file/d/1GRZagfufIqNzlHrE9H3uyrikkhOTAVRU/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -5444,7 +5458,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "ONE.PIECE.S02E05.WAX.ON.WAX.OFF.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1N7zsEWs2JpKMCsGAvla7dUNSLyu93yfO/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -5452,7 +5466,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "ONE.PIECE.S02E05.WAX.ON.WAX.OFF.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com (1)",
         "url": "https://drive.google.com/drive/folders/1uSDJQNMhj5O2MTwG19DEQx9wumbOB-X_",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -5460,7 +5474,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "ONE.PIECE.S02E06.NAMI.DEEREST.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/193Zx-YhWBfPXnIOsRFuWHQl_jycAHjtf",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -5468,7 +5482,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "ONE.PIECE.S02E06.NAMI.DEEREST.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1w0zZAH4TuVFqsJkSK28Moh8b08jG9vN2/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -5476,7 +5490,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "ONE.PIECE.S02E07.REINDEER.SHAMES.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1-p3QohyTPizuhXDRZhNzxhSK6ZyJPHyU",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -5484,7 +5498,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "ONE.PIECE.S02E07.REINDEER.SHAMES.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1V0Xhkd0aOxkBQ_qR76dlQIgviBHUBN-g/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -5492,7 +5506,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "ONE.PIECE.S02E08.DEER.AND.LOATHING.IN.DRUM.KINGDOM.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1YPMm90fv2Vt48MyAVPDRSOknGQY9pBhF",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -5500,7 +5514,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "ONE.PIECE.S02E08.DEER.AND.LOATHING.IN.DRUM.KINGDOM.1080p.NF.WEB-DL.MULTi.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/13badxM69BePNJPJOusfqVtCn9WcGTMA2/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       }
     ]
@@ -5510,7 +5524,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Demon Slayer Kimetsu No Yaiba Infinity Castle",
     "displayTitle": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "genre": "Anime",
     "poster": "https://image.tmdb.org/t/p/w500/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
@@ -5523,7 +5537,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Demon.Slayer.Kimetsu.No.Yaiba.Infinity.Castle.2025.1080p.WEB-DL.Japanese.AAC2.0.H.264.ESubs-Cassu (4kHDHub.com)",
         "url": "https://drive.google.com/drive/folders/1ThQAlpCxrpjf1nepBvtY14H4BJtY9Fo_",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -5531,7 +5545,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Demon.Slayer.Kimetsu.No.Yaiba.Infinity.Castle.2025.1080p.WEB-DL.Japanese.AAC2.0.H.264.ESubs-Cassu (4kHDHub.com).mkv",
         "url": "https://drive.google.com/file/d/1AXrRVauFvoTcPAkUw30yeAPnRcGVpLtl/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -5541,7 +5555,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Chainsaw Man The Movie Reze Arc",
     "displayTitle": "Chainsaw Man - The Movie: Reze Arc",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "genre": "Anime",
     "poster": "https://image.tmdb.org/t/p/w500/crBfxNvvsQV3rATX12EuX4W9ECo.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/k3QoAzDTRECEqON0835nzl6CKM1.jpg",
@@ -5554,7 +5568,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Chainsaw.Man.The.Movie.Reze.Arc.2025.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/1XlTIlKyde6o7AOsXzGx0L4dXhUPw0Ego",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -5562,7 +5576,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Chainsaw.Man.The.Movie.Reze.Arc.2025.1080p.AMZN.WEB-DL.Multi.DDP5.1.H.264-4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1POyqg7ItuaVVi1eDiA0udIJmd7itEbhJ/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -5572,7 +5586,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Harry Potter",
     "displayTitle": "Harry Potter",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
@@ -5585,7 +5599,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Harry Potter S01E01 1080p AMZN WEB-DL [Hindi-Tamil-Telugu JHS AAC 2.0 + English DDPA 5.1] x264 (DEV1L-4kHdHub).mkv",
         "url": "https://drive.google.com/file/d/1lGhLc-2ateSCHM2mRlGeSRTU58-YQ0LN/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -5593,7 +5607,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Harry.Potter.and.the.Philosophers.Stone.S01E01.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1zWRRxTIrq1WP2-9fC9lCF7hoct35AHci/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -5601,7 +5615,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Harry Potter S01E02 1080p AMZN WEB-DL [Hindi-Tamil-Telugu JHS AAC 2.0 + English DDPA 5.1] x264 (DEV1L-4kHdHub).mkv",
         "url": "https://drive.google.com/file/d/1h_kCHVHVlbCpiGaHwWkGr9qMYyC14stw/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -5609,7 +5623,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Harry.Potter.and.the.Philosophers.Stone.S01E02.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1ak9QRrnU2spDvoDnsXorGarol5VYHa0B/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -5619,7 +5633,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Panchayat",
     "displayTitle": "Panchayat",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
@@ -5632,7 +5646,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Panchayat.S05E01.1080p.AMZN.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/152Q74Xkn7dnE9V7P3EV4Y9gxgVr1yOJ_/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -5640,7 +5654,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Panchayat.S05E02.1080p.AMZN.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1gBqrUGZl60IlqWtOdA_kjCA0QI-xnAAc/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -5648,7 +5662,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Panchayat.S05E03.1080p.AMZN.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1-r6wag6g7u4xk4ea_TasJqwmzdQlp9Vd/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       }
     ]
@@ -5658,7 +5672,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Indias Got Latent",
     "displayTitle": "India's Got Latent",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/8jcdd5HqW4nhF2upVGFS0KJ6hdY.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/3qS74RxSO4K9TaxSSHPHc1vCGFW.jpg",
@@ -5671,7 +5685,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Indias.Got.Latent.S02E09.NF.Exclusive.Ep.1080p.NF.WEB-DL.Hindi.AAC2.0.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1EUk1Z2WLPC6pbRIvknkunO79AE2qKyOI/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -5681,7 +5695,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Visionquest",
     "displayTitle": "VisionQuest",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/v50p9hearMiu6BlYfp4O7FACmXl.jpg",
@@ -5694,7 +5708,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "VisionQuest.S01E08.Forever.2160p.DSNP.WEB-DL.Multi.DDP5.1.Atmos.VP9-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1GIwqNG462omTjV_oCNsvY5Aixk1DoCjH/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -5704,7 +5718,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "House Of The Dragon",
     "displayTitle": "House of the Dragon",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/577eXC8wFQT0eUrJcgznSiFPRmk.jpg",
@@ -5717,7 +5731,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "House.of.the.Dragon.S03E02.1080p.CRAV.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.H.265-4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1jrVLIyL675iza7SX0QzIViiBWeyx3M8S/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -5725,7 +5739,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "House.of.the.Dragon.S03E03.1080p.AMZN.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.H.264-4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1g6H-tL_nTnU4hqvkhckGjB4b553ImfnY/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       }
     ]
@@ -5735,7 +5749,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "X-men 97",
     "displayTitle": "X-Men '97",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg",
@@ -5748,7 +5762,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "X-Men.97.S02E01.Days.of.Past.Future.1080p.DSNP.WEB-DL.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1svPOuCgORVUfGKcnyY68kn6iDIxKLzvB/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -5756,7 +5770,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "X-Men.97.S02E02.A.Force.to.Be.Reckoned.With.1080p.DSNP.WEB-DL.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/117bTsx6oNB0AC9fQeDji4q-vzUaa8m9p/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -5764,7 +5778,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "X-Men.97.S02E03.Rise.of.Apocalypse.Part.1.1080p.DSNP.WEB-DL.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1bLC9JvBpQQMwKavy5YRFs-F2dj38DvKv/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -5772,7 +5786,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "X-Men.97.S02E03.Rise.of.Apocalypse.Part.1.1080p.DSNP.WEB-DL.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1HjLnsg9WPz8iaqdug5o8z03YXXt1cGkK/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -5780,7 +5794,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "X-Men.97.S02E03.Rise.of.Apocalypse.Part.1.1080p.DSNP.WEB-DL.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1r_A_HPa8Zokm6kO5C34bESLQsj7vMt7e/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       }
     ]
@@ -5790,7 +5804,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "From",
     "displayTitle": "From",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
     "backdrop": null,
@@ -5803,7 +5817,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "FROM.S04E01.The.Arrival.1080p.MGMP.WEB-DL.English.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1YgyYVoBh41_stK12dWLNdK5fgDSQyKW0/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -5811,7 +5825,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "FROM.S04E04.Of.Myths.and.Monsters.1080p.MGMP.WEB-DL.English.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1XHR7BvuvLfegpfuO5JHU7h6DlPrh-woe/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -5819,7 +5833,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "FROM.S04E05.What.A.Long.Strange.Trip.Its.Been.2160p.MGMP.WEB-DL.English.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1-RNQu9Log50EFq5sL27Jq3FNKezEPJjn/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -5827,7 +5841,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "FROM.S04E06.The.Heart.Is.A.Lonely.Hunter.2160p.MGMP.WEB-DL.English.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1wV9xG4lyQY8S1G45iCCDzuIpUqTO58eW/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -5835,7 +5849,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "FROM.S04E06.The.Heart.Is.A.Lonely.Hunter.2160p.MGMP.WEB-DL.English.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1Oowz_qB_TZDYbsbPN4u3MlzrQrkRHEBM/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -5843,7 +5857,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "FROM.S04E06.The.Heart.Is.A.Lonely.Hunter.2160p.MGMP.WEB-DL.English.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1LHo8z2ZYBcMJcbjbAvRji9dmk5aG7a74/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -5851,7 +5865,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "FROM.S04E06.The.Heart.Is.A.Lonely.Hunter.1080p.MGMP.WEB-DL.English.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/11MEM-2gD1TW8UZhCq_dEMmDqzay4Ohyt/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -5859,7 +5873,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "FROM.S04E10.If.A.Tree.Falls.In.The.Forest.2160p.MGMP.WEB-DL.English.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1pFunAMu4n8hY7b0GGLLNngfJCS87yRqC/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -5869,7 +5883,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Widows Bay",
     "displayTitle": "Widow's Bay",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
@@ -5882,7 +5896,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Widows.Bay.2026.S01E08.Your.Baggage.1080p.ATV.WEB-DL.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1B6XtBBdrvZQig6cUrrme7w5vqEdjfNrx/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       }
     ]
@@ -5892,7 +5906,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Euphoria",
     "displayTitle": "Euphoria",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg",
     "backdrop": null,
@@ -5905,7 +5919,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Euphoria.S03E07.Rain.or.Shine.1080p.CRAV.WEB-DL.DD5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/14gYVSU3Dq5ZFFHn2OAL7WD3_ae2fiGVw/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -5915,7 +5929,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "The Boys",
     "displayTitle": "The Boys",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
     "backdrop": null,
@@ -5928,7 +5942,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Boys.S05E02.Teenage.Kix.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1sj0FEgC5TLSmbhT3O9KdgHuvRK2epGcA",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -5936,7 +5950,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Boys.S05E02.Teenage.Kix.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/17zBkrPgRdg9qDyAn6iIovKM0GRW4eYWO/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -5944,7 +5958,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Boys.S05E03.Every.One.of.You.Sons.of.Bitches.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1baklk6Ma246VGl5n1S_EM76852UXUdmb/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -5952,7 +5966,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Boys.S05E05.One-Shots.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1GRZy4w6LuMfG0KXEdO-s1pKPjlfFKDhe/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -5960,7 +5974,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Boys.S05E05.One-Shots.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1MkCoaxGzTAT1yIHzmleSFHOOhgJzgcF1/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -5968,7 +5982,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Boys.S05E07.The.Frenchman.the.Female.and.the.Man.Called.Mothers.Milk.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/163EYIIzM-at5MpKs_V7nzHiycyEqWLC-/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -5976,7 +5990,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Boys.S05E07.The.Frenchman.the.Female.and.the.Man.Called.Mothers.Milk.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/18bC6Q7knzT2VOXnDbSVzZf6i-eERvBp_/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -5984,7 +5998,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Boys.S05E08.Blood.and.Bone.2160p.AMZN.WEB-DL.DUAL.DDP5.1.Atmos.DV.HDR10+.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/15iINfwHlbXWjnIvQAcYlz04ayzksUpmQ/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       }
     ]
@@ -5994,7 +6008,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Daredevil Born Again",
     "displayTitle": "Daredevil Born Again",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/xDUoAsU8lQHOOoRkFiBuarmACDN.jpg",
     "backdrop": null,
@@ -6007,7 +6021,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Daredevil.Born.Again.S02E01.The.Northern.Star.2160p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.DV.HDR.H.265-4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/1_IzWGE9-0FpVLfvFMNNmQDe3fnbgtxO_",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -6015,7 +6029,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Daredevil.Born.Again.S02E01.The.Northern.Star.2160p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.DV.HDR.H.265-4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1EJWgybcM7H_cPJxMNNRv9iHbY3-tIj8w/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -6023,7 +6037,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Daredevil.Born.Again.S02E03.The.Scales.and.The.Sword.1080p.DSNP.WEB-DL.Hindi.DDP5.1.Engljsh.DDP5.1.Atmos.H.264-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/16NjZjoE_3FVQBJLOGEZxJni8LWXRhKG8",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -6031,7 +6045,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Daredevil.Born.Again.S02E03.The.Scales.and.The.Sword.1080p.DSNP.WEB-DL.Hindi.DDP5.1.Engljsh.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1DfBi4qdJxkAIDNt1Swt96aiGhrpOCbNH/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -6039,7 +6053,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Daredevil.Born.Again.S02E04.Gloves.Off.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.264-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1vQm1gIUAxYd80TA33Uyw9W8rUFrPIaEI",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -6047,7 +6061,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Daredevil.Born.Again.S02E04.Gloves.Off.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.264-4kHdHub.Com (1).mkv",
         "url": "https://drive.google.com/file/d/1_Ji4-bX9KhlLLlKrI79hFvpL-1nxrXNU/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -6055,7 +6069,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Daredevil.Born.Again.S02E04.Gloves.Off.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1xApM-gX87y4wqokeLeo1hV2NChngq2qf/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -6063,7 +6077,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Daredevil.Born.Again.S02E04.Gloves.Off.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.264-4kHdHub.Com (1)",
         "url": "https://drive.google.com/drive/folders/1aaCM10apIHWGmCJM8FdSniDzZjJxL8zW",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -6071,7 +6085,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Daredevil.Born.Again.S02E05.The.Grand.Design.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1hMouvmOWpWNGEmX4NcBGXgBGoBrTic8a/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -6079,7 +6093,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Daredevil.Born.Again.S02E05.The.Grand.Design.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1uiKmOHGq1K5XIVBxLNAzdDP17z6sVKZf/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -6087,7 +6101,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Daredevil.Born.Again.S02E06.Requiem.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1elP6rpt7ajD8UxKS1Qq4Ha6LC3MhNmTp/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -6095,7 +6109,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Daredevil.Born.Again.S02E07.The.Hateful.Darkness.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1h1cja0yMgout2956FpIODjfOOoPPGfHx/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -6105,7 +6119,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Invincible",
     "displayTitle": "Invincible",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
     "backdrop": null,
@@ -6118,7 +6132,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Invincible.S04E01.MAKING.THE.WORLD.A.BETTER.PLACE.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1TxosnCyukV4WtnNoc0Ld0dYPst6R2YY6",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -6126,7 +6140,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Invincible.S04E01.MAKING.THE.WORLD.A.BETTER.PLACE.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1c1iiGb17jCX1hh2oVX0YXY7WNDTo_I9l/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -6134,7 +6148,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Invincible.S04E02.ILL.GIVE.YOU.THE.GRAND.TOUR.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1kIpKAEqNqlIchzrDBEnJxPET6FWbcLNv",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -6142,7 +6156,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Invincible.S04E02.ILL.GIVE.YOU.THE.GRAND.TOUR.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1q1plkqAbHQt7x494rqQNTFRVjIVnSLJh/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -6150,7 +6164,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Invincible.S04E03.I.GOTTA.GET.SOME.AIR.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1CwslLelSVcXs9eJE32XrVlTfxq2QDPEe",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -6158,7 +6172,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Invincible.S04E03.I.GOTTA.GET.SOME.AIR.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1v2Os7qp1wI93kj4DLVQQTuIy9YcNRf2w/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -6166,7 +6180,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Invincible.S04E04.HURM.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.264-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/19DgpraHHHzlq1TJsftj3FJPRQo0cGl31",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -6174,7 +6188,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Invincible.S04E04.HURM.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1pLg4_5H7v6paOQIPKxCf-es700fkSmQk/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -6182,7 +6196,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Invincible.S04E06.YOU.LOOK.HORRIBLE.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.264-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1QeCp-rgCz5ecP7o07JnsnY6kHavFs-1l",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -6190,7 +6204,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Invincible.S04E06.YOU.LOOK.HORRIBLE.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1LfLU7Gnmrm3cbIKq_kvRUPqRHx4kDanH/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -6198,7 +6212,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Invincible.S04E07.DONT.DO.ANYTHING.RASH.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1G-AB-b7nu_c2Mp4zrPeJzaLh3vGc57he/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -6208,7 +6222,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "The Sore A Wife From The Future",
     "displayTitle": "Sore: Istri dari Masa Depan",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/wukOWaIn8VXWywiQjjCHlYhimIv.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/cX0BeteF2eCbvpXwvaXAKdjoD8v.jpg",
@@ -6221,7 +6235,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Sore.A.Wife.From.The.Future.2025.2160p.LBXD.WEB-DL.AAC5.1.H.264-WADU-4kHdHub",
         "url": "https://drive.google.com/drive/folders/1L9Q9XvPd_gtc6jD0ac4Mc_RM58Iq4gJV",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -6229,7 +6243,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Sore.A.Wife.From.The.Future.2025.2160p.LBXD.WEB-DL.AAC5.1.H.264-WADU-4kHdHub.mkv",
         "url": "https://drive.google.com/file/d/1kIq6pxaUFRMp44u150Grlf0LiU13kjxM/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -6239,7 +6253,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "The Pitt",
     "displayTitle": "The Pitt",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
@@ -6252,7 +6266,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Pitt.S02E01.700.A.M.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.DV.HDR.H.265-4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/12x4emO45TIVhZS8gkQE9t9G9HzulEPCi",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -6260,7 +6274,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Pitt.S02E01.700.A.M.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.DV.HDR.H.265-4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1EW7ia9nZkmrwRBQzeM2wfZLY6EAaumvN/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -6270,7 +6284,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "The Family Man",
     "displayTitle": "The Family Man",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eEzKigDI64OomZV6VTJvoPGmVu1.jpg",
@@ -6283,7 +6297,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Family.Man.S03E01.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1ePv9kNnXriBpzIMuZ6kDGEkrUxz3TTJy",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -6291,7 +6305,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Family.Man.S03E01.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1oOooEDGSm7gJINFFpBWkydRKvMQ6OVvg/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -6299,7 +6313,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Family.Man.S03E02.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/10EUBLCp2Nf2SReOOl6VHPuE-ubDAEmZe",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -6307,7 +6321,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Family.Man.S03E02.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1cxa-kxWMcxrrohzbSaR063KFMIoa6SKR/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -6315,7 +6329,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Family.Man.S03E03.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1KY6-bSL9QvvvpdL4-XxYD5MOY0qSJt9w",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -6323,7 +6337,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Family.Man.S03E03.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1Xr9oDDFkhW9BVFY2jOV-RzKzUrGBHYsg/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -6331,7 +6345,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Family.Man.S03E04.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1YA-WXaRei4R86_f3AX1I8ormyaPwckG1",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -6339,7 +6353,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Family.Man.S03E04.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1FVziXks8mfWfXvhhhervHLpuSIVE_G3O/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -6347,7 +6361,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Family.Man.S03E05.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1dylII5JzafZmnOQVsEqsPOZCqoqL7TXk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -6355,7 +6369,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Family.Man.S03E05.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1NeIrjZRT7G-rcLjvcTao1wOkx5msA5rJ/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -6363,7 +6377,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Family.Man.S03E06.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/12xppUmo9wLRCw5PSLkw0VM4jO3jOQX-k",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -6371,7 +6385,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Family.Man.S03E06.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1a_TAwTqoB4VJwWZnnsJ4uIP7oYj0awaZ/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -6379,7 +6393,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Family.Man.S03E07.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1z9ZqXq5YVIv6h9w1ZHK_m9jhfXBJVP23",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -6387,7 +6401,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Family.Man.S03E07.4K-2160p.SDR.AMZN.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1W_ds-yO-QTo_6ut4ZJkiDNXlO6hzcv5q/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -6397,7 +6411,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Stranger Things",
     "displayTitle": "Stranger Things",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
@@ -6410,7 +6424,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Stranger.Things.S05E01.Chapter.One.The.Crawl.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/16eSRsEQHSsodzHHxK9sBgHLO7491lWfk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -6418,7 +6432,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Stranger.Things.S05E01.Chapter.One.The.Crawl.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1jEo5UrNrq955cgsya7NbQbq_Gt1fV9oE/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -6426,7 +6440,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Stranger.Things.S05E02.Chapter.Two.The.Vanishing.of.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1vAVHUpAuwREH70-x-h5dH14NQCZCflQo",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -6434,7 +6448,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Stranger.Things.S05E02.Chapter.Two.The.Vanishing.of.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1VxFD0hco2JnTF7Cyl9JBwvWQgfxRtadY/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -6442,7 +6456,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Stranger.Things.S05E03.Chapter.Three.The.Turnbow.Trap.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1Bay0EWGsMPJ8v2HOwifYXWIYqrg8Hgah",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -6450,7 +6464,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Stranger.Things.S05E03.Chapter.Three.The.Turnbow.Trap.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1418I4xHoOEQ5e0WzXdyTdLrLbUeAjt28/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -6458,7 +6472,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Stranger.Things.S05E04.Chapter.Four.Sorcerer.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1-YXD2ZozeOz2qEb3EsaI3-Tx7xUTg6Pk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -6466,7 +6480,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Stranger.Things.S05E04.Chapter.Four.Sorcerer.2160p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1AwypyBqju0jX6rg8by_2yuSJYfSNzOyh/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -6474,7 +6488,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Stranger.Things.S05E05.Chapter.Five.Shock.Jock.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1-Ei56UnO9W-SMpyQXbJMPi1D8BlD4A6C",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -6482,7 +6496,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Stranger.Things.S05E05.Chapter.Five.Shock.Jock.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1DNnRPzax5i_ahCiTj41iA0yB10GS8iHP/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -6490,7 +6504,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Stranger.Things.S05E06.Chapter.Six.Escape.from.Camazotz.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1-JAHPrT_48mNE4ntgCVfyCT3nu7xQja8",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -6498,7 +6512,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Stranger.Things.S05E06.Chapter.Six.Escape.from.Camazotz.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1iyrllOFADISPoBREkjHQLDT-GxczOA0b/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       }
     ]
@@ -6508,7 +6522,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Sentenced To Be A Hero",
     "displayTitle": "Sentenced to Be a Hero",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/kzyNxTZFcWjkYJU9T9aJ8vXTAFN.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/k8uBEraJWZf9o7oJbaVHrECwvjC.jpg",
@@ -6521,7 +6535,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Sentenced.to.Be.a.Hero.S01E01.Sentence.Support.Retreat.From.Couveunge.Forest.1080p.AMZN.WEB-DL.Multi.DDP2.0.H.264-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1Dbsryto3znx4qZcjLp9dD9vVP8fqjCX5",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -6529,7 +6543,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Sentenced.to.Be.a.Hero.S01E01.Sentence.Support.Retreat.From.Couveunge.Forest.1080p.AMZN.WEB-DL.Multi.DDP2.0.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1P_c-M_e_XfMmMg_E5f-kDM49eCSzCMeb/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       }
     ]
@@ -6539,7 +6553,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Pluribus",
     "displayTitle": "Pluribus",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
@@ -6552,7 +6566,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E01.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1hfwzk1fD1t2HeMvxaLceQFIjEWmpE12S",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -6560,7 +6574,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E01.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/114tTGi4r9v-JGh6LD0NnOfAIxw5ek3OX/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -6568,7 +6582,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E02.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1Yu4eQ2l-vL0Ttf-0fsTw_qDGhAKsDM6W",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -6576,7 +6590,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E02.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1xNxCRD6sc62iw03bCC1DKRgoP_8GKLbD/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -6584,7 +6598,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E03.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1vdKhjxd9ZSs8dysE9tv2fHuFIjXiJaCl",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -6592,7 +6606,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E03.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1pEorJXEvWVsPC_s5eyT9Sspwm-XFX89E/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -6600,7 +6614,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E04.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com",
         "url": "https://drive.google.com/drive/folders/1qdsVahidXKR_ONec8ZRu948qx8uB3XUk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -6608,7 +6622,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E04.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com.mkv",
         "url": "https://drive.google.com/file/d/1vv3bGfYs5jrvl7xRAXelAB3yNqv1QViI/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -6616,7 +6630,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E05.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1Of9nQePeVV2x2vwQgscDL3zOOEl6kU8_",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -6624,7 +6638,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E05.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1yGyENTLVhDkvFAOn56Erg6nLH3Q-Pdc6/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -6632,7 +6646,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E06.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com",
         "url": "https://drive.google.com/drive/folders/1J_FbI9htybvyld80j1juCJGZ9iTRjBug",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -6640,7 +6654,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E06.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com.mkv",
         "url": "https://drive.google.com/file/d/1uX8HOYshJxrGjZCyctspe-vlWatkjOZU/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -6648,7 +6662,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E07.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1CXL3lPVtu4Er7SXdaWQUc7R1lDMjTq72",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -6656,7 +6670,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E07.2160p.ATVP.WEB-DL.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/10snonzKSqWz2aBLNudLxOT_VgTiuX-Sx/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -6664,7 +6678,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E08.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com",
         "url": "https://drive.google.com/drive/folders/1GnPdEDSze6yVDvBSO_wzN-GXwAysSMVN",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -6672,7 +6686,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E08.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com.mkv",
         "url": "https://drive.google.com/file/d/1KrrCCarGgB03CJbc8-v8l2qDCrSUOfCe/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -6680,7 +6694,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E09.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com",
         "url": "https://drive.google.com/drive/folders/1rGXqROx8BTr947sLrhi38vG8goMmLgDv",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -6688,7 +6702,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Pluribus.S01E09.2160p.ATVP.WEB-DL.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.com.mkv",
         "url": "https://drive.google.com/file/d/1e7thzOXSXnf6xXMA_2OjtJQW0-A_LKDI/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       }
     ]
@@ -6698,7 +6712,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Peacemaker",
     "displayTitle": "Peacemaker",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/yb4F1Oocq8GfQt6iIuAgYEBokhG.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/aJcUU3LMlqMKBi8L3eaxGfAbd4G.jpg",
@@ -6711,7 +6725,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Peacemaker S02E04 2160p CRAV WEB-DL SDR 10bit HEVC [Hindi DDP 2.0 + English DDP Atmos 5.1] x265 (WADU-LUMiX)",
         "url": "https://drive.google.com/drive/folders/1FI2MwW18760hnuK_x1Ll5IMDYllN2Rhr",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -6719,7 +6733,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Peacemaker S02E04 2160p CRAV WEB-DL SDR 10bit HEVC [Hindi DDP 2.0 + English DDP Atmos 5.1] x265 (WADU-LUMiX).mkv",
         "url": "https://drive.google.com/file/d/17AKfCMjlIu6MNvhAqfkuynfSwU8u7btm/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -6727,7 +6741,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Peacemaker S02E06 2160p HMAX WEB-DL DV HDR 10bit HEVC [Hindi DDP 2.0 + English DDP Atmos 5.1] x265 (FLUX-LUMiX)",
         "url": "https://drive.google.com/drive/folders/1LdNhE4QSAGIBjNNKLOXIKeloPa4yjO5M",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -6735,7 +6749,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Peacemaker S02E06 2160p HMAX WEB-DL DV HDR 10bit HEVC [Hindi DDP 2.0 + English DDP Atmos 5.1] x265 (FLUX-LUMiX).mkv",
         "url": "https://drive.google.com/file/d/1uctpGcicoV0dB9xp3JZA6c3eh1eQTJjL/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -6743,7 +6757,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Peacemaker S02E08 2160p CRAV WEB-DL SDR 10bit HEVC [Hindi DDP 2.0 + English DDP Atmos 5.1] x265 (PrimeFix-LUMiX)",
         "url": "https://drive.google.com/drive/folders/16fsiK_ujyA7Dx4xyoiPNceMBVHtUK-al",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -6751,7 +6765,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Peacemaker S02E08 2160p CRAV WEB-DL SDR 10bit HEVC [Hindi DDP 2.0 + English DDP Atmos 5.1] x265 (PrimeFix-LUMiX).mkv",
         "url": "https://drive.google.com/file/d/1PH2NsF4iNioR5mKEz6ZImA-elADxpGBL/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       }
     ]
@@ -6761,7 +6775,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Monarch Legacy Of Monsters",
     "displayTitle": "Monarch: Legacy of Monsters",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/7LBbaEaLSbqdviBYaSS1rRPMnrs.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/n5FGEUmId87nZAdFiOFmCKXynmT.jpg",
@@ -6774,7 +6788,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Monarch.Legacy.of.Monsters.S02E01.Cause.and.Effect.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1c88L9fuEZnFWS_ZTYXioT_8VbUrKy55x",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -6782,7 +6796,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Monarch.Legacy.of.Monsters.S02E01.Cause.and.Effect.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1i1rzGCcqAT6CYE-1N8W8_Dz3AnWKm7p6/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -6790,7 +6804,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Monarch.Legacy.of.Monsters.S02E02.Resonance.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/12ApdHeMynDxmqoXTm91fIXLMF3k7Awjl",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -6798,7 +6812,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Monarch.Legacy.of.Monsters.S02E02.Resonance.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1Ix_VwVZ64KSucjbb2Rnmd-HXOIVGf4fO/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       }
     ]
@@ -6808,7 +6822,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "It Welcome To Derry",
     "displayTitle": "IT: Welcome to Derry",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
@@ -6821,7 +6835,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT Welcome to Derry S01E01 2160p CRAV 10bit WEB-DL SDR HEVC [Hindi DDP 2.0 + English DDPA 5.1] H.265 (PFix-Ionicboy)",
         "url": "https://drive.google.com/drive/folders/1eF9Z2nSD2ggcvMXw_TgRgt9bJngFZGBg",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -6829,7 +6843,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT Welcome to Derry S01E01 2160p CRAV 10bit WEB-DL SDR HEVC [Hindi DDP 2.0 + English DDPA 5.1] H.265 (PFix-Ionicboy).mkv",
         "url": "https://drive.google.com/file/d/134H2dlh8vPIMtP7MZ4paC-kh8NIFUvAZ/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -6837,7 +6851,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT - Welcome to Derry S01E02 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (PFix-LUMiX)",
         "url": "https://drive.google.com/drive/folders/1V1yTT49CdZzdVtHnGW35GTQp3Ulh3H3-",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -6845,7 +6859,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT - Welcome to Derry S01E02 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (PFix-LUMiX).mkv",
         "url": "https://drive.google.com/file/d/1qkIuNJpZV7427YtRul4pXRoGy_0lAH8-/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -6853,7 +6867,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT.Welcome.to.Derry.S01E03.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1w1rpDLpf0HjYuQ6q6HG6fKnTQ17UXlsJ",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -6861,7 +6875,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT.Welcome.to.Derry.S01E03.720p.WEB-DL.Hindi.2.0-English.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1MjMKMp8sorOmnCXT-rG71TX6g-bPhuoK/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -6869,7 +6883,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT - Welcome to Derry S01E03 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (WADU-LUMiX)",
         "url": "https://drive.google.com/drive/folders/16m7wsW1TMBpEd23floL1Q9i1DcNlWym7",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -6877,7 +6891,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT - Welcome to Derry S01E03 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (WADU-LUMiX).mkv",
         "url": "https://drive.google.com/file/d/1oNPRhhMxpmjql0rbeA5mD2a6GeRTayjd/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -6885,7 +6899,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT - Welcome to Derry S01E04 REPACK 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (PFix-LUMiX)",
         "url": "https://drive.google.com/drive/folders/140xy3hCDeitDdSxUQ9fPAyi_L0k3mbGM",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -6893,7 +6907,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT - Welcome to Derry S01E04 REPACK 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (PFix-LUMiX).mkv",
         "url": "https://drive.google.com/file/d/11T4k_1SKZIPbf3E6qQ42JQ1EZ5cSCXQ_/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -6901,7 +6915,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT - Welcome to Derry S01E05 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (PFix-LUMiX)",
         "url": "https://drive.google.com/drive/folders/17EK74Rk1xmnBj_22IWZEVB2GnX8ZKKXE",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -6909,7 +6923,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT - Welcome to Derry S01E05 2160p CRAV WEB-DL 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (PFix-LUMiX).mkv",
         "url": "https://drive.google.com/file/d/1Cd8FIv21rizZxm-rtsSrQcOjxSJixDFj/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -6917,7 +6931,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT - Welcome to Derry S01E07 2160p HMAX WEB-DL DV HDR 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (NTb-LUMiX)",
         "url": "https://drive.google.com/drive/folders/1akEXF4wnxcaAW30BihOrWO7GQc2Gy904",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -6925,7 +6939,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT - Welcome to Derry S01E07 2160p HMAX WEB-DL DV HDR 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (NTb-LUMiX).mkv",
         "url": "https://drive.google.com/file/d/1yB9mZVJ96Tb5ICy0dhGuVkm1Sh9SSph1/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -6933,7 +6947,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT - Welcome to Derry S01E08 2160p HMAX WEB-DL DV HDR 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (NTb-LUMiX)",
         "url": "https://drive.google.com/drive/folders/12ueF2Dw4fjnX1L_2O3ZyYD-SjVQ_Z5Yl",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -6941,7 +6955,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "IT - Welcome to Derry S01E08 2160p HMAX WEB-DL DV HDR 10bit HEVC [Hindi AAC 2.0 + English DDPA 5.1] x265 (NTb-LUMiX).mkv",
         "url": "https://drive.google.com/file/d/1SFHlxx6wD2YQznvB64JuW0fTUNc-K-4U/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -6951,7 +6965,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Gen V",
     "displayTitle": "Gen V",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/tEv842Nd5uMSavURG4aQO1pNtst.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tldMHeR7UnihV5ffrxxM8cDhbtT.jpg",
@@ -6964,7 +6978,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Gen.V.S02E01.2160p.AMZN.WEB-DL.DDP5.1.H.265-4kHdHub.com",
         "url": "https://drive.google.com/drive/folders/1l65LbPVlkRMz3j0cE8H2KRZOgQaIcqv4",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -6972,7 +6986,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Gen.V.S02E01.2160p.AMZN.WEB-DL.DDP5.1.H.265-4kHdHub.com.mkv",
         "url": "https://drive.google.com/file/d/1q8VFcOP9i50Jh7yvgQC2797s-vuQra9P/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -6980,7 +6994,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Gen.V.S02E02.2160p.AMZN.WEB-DL.DDP5.1.H.265-4kHdHub.com",
         "url": "https://drive.google.com/drive/folders/1gzgO03ki-qHzAUq0J54sc-0Vun5kKo3V",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -6988,7 +7002,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Gen.V.S02E02.2160p.AMZN.WEB-DL.DDP5.1.H.265-4kHdHub.com.mkv",
         "url": "https://drive.google.com/file/d/17ylqjEbJoUQefnZFZnFZkQxB5v9bvR0G/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -6996,7 +7010,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Gen.V.S02E03.2160p.AMZN.WEB-DL.DDP5.1.H.265-4kHdHub.com",
         "url": "https://drive.google.com/drive/folders/1mBEYz4mPU71YuZW83TNHGC4LLLzJ8osz",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -7004,7 +7018,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Gen.V.S02E03.2160p.AMZN.WEB-DL.DDP5.1.H.265-4kHdHub.com.mkv",
         "url": "https://drive.google.com/file/d/1zpMc1TpUx6P4vaqQ_uJagFmP704Wx38m/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -7014,7 +7028,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Fallout",
     "displayTitle": "Fallout",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
@@ -7027,7 +7041,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout S01E02 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/1Wzgt9sPMeRpIuU2n8u4WStT2sdvhWJ4r",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -7035,7 +7049,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout S01E02 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1zJnbXIuITB1ygPflzvjuVjX2iFMQQQG0/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -7043,7 +7057,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout S01E03 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/1kEpVCy46ieiZmvlDUuta-FfbNI1g-3Hm",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -7051,7 +7065,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout S01E03 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1Yo2rLN5tNB_djAFgN-oq6u5LTo9SQ5zx/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -7059,7 +7073,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout S01E04 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/1o8pVPQIcsjflYOzKjwVXafeBhgfANngk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -7067,7 +7081,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout S01E04 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1jYuksihPN7HTwZhDlF_2BY4NxY28iHQC/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -7075,7 +7089,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout S01E05 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/1eaUsONstutRM8ccOSLrkgVcBuKq-itlU",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -7083,7 +7097,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout S01E05 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/15h5eJmUiZQAY8MAsyoDRqqjw25DIl5wm/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -7091,7 +7105,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout S01E06 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/1-glFiQZOm3QapFYOPmRlRKEAUH00fxpI",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -7099,7 +7113,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout S01E06 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1VwB1QyBilH2sqA5-5js3JeDzNkLXEjfc/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -7107,7 +7121,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout S01E07 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/1hLwhyRuNf3ebT8DtOUX0BaYExl2PLT0f",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -7115,7 +7129,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout S01E07 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1dDYgwKCPe5SPg4CiUiuh_73TrQr2z4tT/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -7123,7 +7137,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout S01E08 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/1zbfcOAMusFKE0UdeA6kSbtoaofUbm8Lc",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -7131,7 +7145,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout S01E08 1080p BluRay [Hindi DDP 5.1 + English DDP 7.1] x264 (BROADCAST-LUMiX) 4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1YHBvv9Qu14dhmgjznYtYPdMiG1Uocb3_/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -7139,7 +7153,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout.S02E01.The.Innovator.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1PumwXFSRazj7exElY8MEZTuzXeIiVOGi",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -7147,7 +7161,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout.S02E01.The.Innovator.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1x5rmS6B3wfcsSX9TYpu0TFpy3ufC4O17/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -7155,7 +7169,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout.S02E02.The.Golden.Rule.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/13USAmCzWHkJ-kAX3e7H08rUOy4GK1oXj",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -7163,7 +7177,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout.S02E02.The.Golden.Rule.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1Aeve_W8IvyGficc0xgP2OPd5n-wOX73L/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -7171,7 +7185,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout.S02E03.The.Profligate.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/18BqKuxHB5hu5YCqwy99IIL6jjx2z2XfW",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -7179,7 +7193,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout.S02E03.The.Profligate.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1mNAsu9x0pT4He3SWSXeITMrjhrbLZ0d_/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -7187,7 +7201,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout.S02E04.The.Demon.in.the.Snow.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1il85rhhLWSAwAspRuk0QH0M5uYvNmF0L",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -7195,7 +7209,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Fallout.S02E04.The.Demon.in.the.Snow.2160p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1tsAKlFRk6Vt45XgC-OMAInLvpWuLC-1s/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -7205,7 +7219,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "A Knight Of The Seven Kingdoms",
     "displayTitle": "A Knight Of The Seven Kingdoms",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "genre": "TV Series",
     "poster": "https://image.tmdb.org/t/p/w500/k8yARbD9iYn2nRX2HvsopfKDN2r.jpg",
     "backdrop": null,
@@ -7218,7 +7232,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "A.Knight.of.the.Seven.Kingdoms.S01E02.Hard.Salt.Beef.2160p.CRAV.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.H.265-4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/1lTKLVetmdaGnScVPKPS9qgrak3mW1prc",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -7226,7 +7240,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "A.Knight.of.the.Seven.Kingdoms.S01E02.Hard.Salt.Beef.2160p.CRAV.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.H.265-4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1iz-BXDY8LGceIgtwAigbkH7FtTfJPbuE/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -7234,7 +7248,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "A.Knight.of.the.Seven.Kingdoms.S01E03.The.Squire.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1Z1-eooT-x6uoUH1XVs-p-M1bFWdnZKhN",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -7242,7 +7256,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "A.Knight.of.the.Seven.Kingdoms.S01E03.The.Squire.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1NxEyVkp0ZoNB_7zz8I4iGc3gJLMhAUmQ/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -7250,7 +7264,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "A.Knight.of.the.Seven.Kingdoms.S01E04.Seven.2160p.MAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1xmnNUpkHHIp39WCffY8FpF_WQSl73T0R",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -7258,7 +7272,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "A.Knight.of.the.Seven.Kingdoms.S01E04.Seven.2160p.MAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1bhdBvsXs-p6u_1fdzNnT5k82ijBsCXS5/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -7266,7 +7280,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "A.Knight.of.the.Seven.Kingdoms.S01E05.In.the.Name.of.the.Mother.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/11IQbiKwppfTDlWg5g7Bgum7rAEPB3X_y",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -7274,7 +7288,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "A.Knight.of.the.Seven.Kingdoms.S01E05.In.the.Name.of.the.Mother.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/13d8a6ZHjh63-amUNuwR50PBVsGX-K8qK/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -7282,7 +7296,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1Ebocv2W7cPTF8zkVWOi6J0HNEAnpZ1Pp",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -7290,7 +7304,30 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "A.Knight.of.the.Seven.Kingdoms.S01E06.The.Morrow.2160p.HMAX.WEB-DL.Hindi.AAC2.0.English.DDP5.1.Atmos.DV.HDR.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/15o1HMwKwe76QBDu6ydMykxgIo8aascbg/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
+        "poster": null
+      }
+    ]
+  },
+  {
+    "id": "series-khiladi-786",
+    "type": "folder",
+    "title": "Khiladi 786",
+    "displayTitle": "Khiladi 786",
+    "color": "bg-[#90f1ef]",
+    "genre": "Movies",
+    "poster": "https://image.tmdb.org/t/p/w500/3chNHVi7j0jmUvJ1k7n2EYPfFmC.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/rhk371OPZApJHQzKfXQBs0twK61.jpg",
+    "overview": "A father who runs a marriage bureau believes that his son is a failure in life. In order to prove him wrong, his son takes on the task of finding a match for a gangster's sister.",
+    "releaseDate": "2012-12-07",
+    "rating": 4.9,
+    "episodes": [
+      {
+        "id": "1lFZmwQFkbVUqI-lxoO3L-dBNjvQ5WCil",
+        "type": "file",
+        "title": "Khiladi.786.2012.1080p.Hindi.BluRay.5.1.ESub.x264-HDHub4u.Tv.mkv",
+        "url": "https://drive.google.com/file/d/1lFZmwQFkbVUqI-lxoO3L-dBNjvQ5WCil/view?usp=drivesdk",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -7300,7 +7337,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Dune-part Three",
     "displayTitle": "Dune: Part Three",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
@@ -7313,7 +7350,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Dune-Part.Three.2026.720p.HDTC.Hindi-CLEAN.x264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/17ppYYn_8LuFWSC_R2lv-8mQVEur64oOe/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       }
     ]
@@ -7323,7 +7360,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Sample-avengers-doomsday",
     "displayTitle": "Sample-avengers-doomsday",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "Movies",
     "poster": null,
     "backdrop": null,
@@ -7336,7 +7373,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "SAMPLE-Avengers-Doomsday.2026.1080p.WEBRip.HI-TA-TE.LiNE-ENG.5.1.ESub.x264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1huhQTCt8Vj0zAbaW4suRaKc-HtXA_Qem/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -7344,7 +7381,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Avengers-Doomsday.2026.1080p.WEBRip.HI-TA-TE.LiNE-ENG.5.1.ESub.x264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1G4NUa8IvKlO0VOAqWEDWFdwW6CHEA-ls/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       }
     ]
@@ -7354,7 +7391,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "La Bola Negra",
     "displayTitle": "LA BOLA NEGRA",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
@@ -7367,7 +7404,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "LA.BOLA.NEGRA.2026.1080p.NF.WEB-DL.Es-Es.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1622e7hLuq2Rsr3E5wiBsYP7zShjttzB3/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -7377,7 +7414,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Ene Repeat",
     "displayTitle": "ENE Repeat",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
@@ -7390,7 +7427,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "ENE.Repeat.2026.1080p.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1Id53Q7IJTQg3merfbyB-Yy7bOnt9NbPs/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       }
     ]
@@ -7400,7 +7437,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Scene",
     "displayTitle": "Scene",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/1vjVJKpdT6gha7cpkmDJODpk8mU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
@@ -7413,7 +7450,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Scene.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1pdg4Hw-BLsyLRq56ATa_JBKeQZZMFiHD/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -7421,7 +7458,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Scene.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1to_XIWXcnhpfGB-Ue7vV8oR_aMc7RgA7/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -7429,7 +7466,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Scene.2026.1080p.HEVC.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x265-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/10gnUCTgQ0GRACGPUxhxRVvMmS6PdZRBh/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -7437,7 +7474,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Scene.2026.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1Gr3ZaMwwkuRN8eP3RxyVeZfnxEmuOMGo/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -7447,7 +7484,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Spider-man Brand New Day",
     "displayTitle": "Spider-Man: Brand New Day",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
@@ -7460,7 +7497,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Spider-Man.Brand.New.Day.Extended.Cut.2026.1080p.NF.WEB-DL.MULTi.DDP5.1-AAC5.1.AV1-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/15GhjTRJ-xsliddnQ78SEfPiv8ChjkFp_/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       }
     ]
@@ -7470,7 +7507,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Dorothy",
     "displayTitle": "Dorothy",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/o3r5DmWhOKdFmeIUoRJj4CvCqOP.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wlJmF47IHYwzVpG1qA6aYA0UHj.jpg",
@@ -7483,7 +7520,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Dorothy.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1QxPyBUqcjcVarhhqIrkZyP7E12bv9GEX/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -7493,7 +7530,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Digger",
     "displayTitle": "Digger",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
@@ -7506,7 +7543,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Digger.2026.1080p.10Bit.English.WEB-DL.5.1.HEVC.ESub.x265-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1J8sHF8zb-2voisu6zKaW0lcGhayOZHQ1/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -7514,7 +7551,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Digger.2026.1080p.AMZN.WEB-DL.English.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1BW0sZHkJRm0AhZU_HUiRlbQwjgcNlnRY/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       }
     ]
@@ -7524,7 +7561,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Aakasam Lo Oka Tara",
     "displayTitle": "Aakasamlo Oka Tara",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
@@ -7537,7 +7574,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Aakasam.Lo.Oka.Tara.2026.1080p.HEVC.WEB-DL.Hindi.5.1-Telugu.5.1.ESub.x265-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1To3q2WoI2nYDswN7wSSNtX_UFubHhru_/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -7545,7 +7582,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Aakasam.Lo.Oka.Tara.2026.1080p.NF.WEB-DL.MULTi.DDP5.1.H.264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1lT7VTK6w7ZxoDfNUZfz2ACZw7dsBNMCn/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       }
     ]
@@ -7555,7 +7592,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Club Kid",
     "displayTitle": "Club Kid",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
@@ -7568,7 +7605,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Club.Kid.2026.1080p.AMZN.WEB-DL.English.DDP.5.1.x264-4kHDHub.com.mkv",
         "url": "https://drive.google.com/file/d/14nh6O8OEv_Hf8599NH3sB1S40yoQQb1f/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -7578,7 +7615,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Ray Gunn",
     "displayTitle": "Ray Gunn",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
@@ -7591,7 +7628,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Ray.Gunn.2026.1080p.NF.WEB-DL.Multi.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1njyhCGCUnsPMCLWgOyMHbd8ljEd9s5y_/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -7601,7 +7638,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Proxies",
     "displayTitle": "Proxies",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
@@ -7614,7 +7651,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Proxies.2027.2160p.NF.WEB-DL.MULTi.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/11ev_Y7rIGP0oTekoPh-27pt1GDYhnfVI/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       }
     ]
@@ -7624,7 +7661,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "O M-operation Mole",
     "displayTitle": "O.M: Operation Mole",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
@@ -7637,7 +7674,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "O.M-Operation.Mole.2026.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1T2zihxrba6x-dcmDsSlV3AxwkWldFzsn/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -7647,11 +7684,11 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "I Play Rocky",
     "displayTitle": "I Play Rocky",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-    "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+    "overview": "An unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, refusing to let anyone else play the lead against seemingly impossible odds. The result is the ultimate underdog story behind the ultimate underdog movie.",
     "releaseDate": "2026-11-06",
     "rating": 8.2,
     "episodes": [
@@ -7660,7 +7697,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "I.Play.Rocky.2026.2160p.iTunes.WEB-DL.DoVi.HDR.English.DDP.5.1.Atmos.x265-4kHDHub.com.mkv",
         "url": "https://drive.google.com/file/d/12337HW3gIFQ9yWpdig_XONpgiwQkPK2j/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       }
     ]
@@ -7670,7 +7707,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Baththa",
     "displayTitle": "Baththa",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/A1lp9gdy1kr3HtmNBUPGxSydiBJ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
@@ -7683,7 +7720,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Baththa.2026.720p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1cWuxXZkNhmdEa8PHGcws1U6RMXjRPwof/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -7691,7 +7728,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Baththa.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1xMxFqncYBm4Adg8ApceMBZlvnVcyYnH1/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       }
     ]
@@ -7701,7 +7738,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Heart Of The Beast",
     "displayTitle": "Heart of the Beast",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
@@ -7714,7 +7751,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Heart.of.the.Beast.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.AV1-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1XCjUFXD7ejVYxoMR4dl-sXgmtNVALeoI/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       }
     ]
@@ -7724,7 +7761,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Wildwood",
     "displayTitle": "Wildwood",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
@@ -7737,7 +7774,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Wildwood.2026.1080p.iT.WEB-DL.DDP5.1.Atmos.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/18IkLWGDVQZ5OftxBSAnuqaMzcXc8QMJw/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -7745,7 +7782,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Wildwood.2026.1080p.iT.WEB-DL.DDP5.1.Atmos.DV.HDR10P.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1ssoMjIsrZXwbRkRDJwFtWLdZkE7Swfrb/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       }
     ]
@@ -7755,7 +7792,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Clayface",
     "displayTitle": "Clayface",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
@@ -7768,7 +7805,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Clayface.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1tzB16KpYK8l4AEo_fNpn_HPMBZC9Tj5w/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -7776,7 +7813,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Clayface.2026.1080p.AMZN.WEB-DL.Hindi.DDP5.1.English.DDP.5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1lrASgVrl2Cnz88S3Wofj34hDR8UEw0d7/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       }
     ]
@@ -7786,7 +7823,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "You Can See Everything",
     "displayTitle": "You Can See Everything",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
@@ -7799,7 +7836,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "You.Can.See.Everything.2026.1080p.AMZN.WEB-DL.English.DDP.5.1.x264-4kHDHub.com.mkv",
         "url": "https://drive.google.com/file/d/1xOPi70WIeKd0I8IuYTbWNT_s9EQcZK8h/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -7809,7 +7846,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Last Man In Tower",
     "displayTitle": "Last Man in Tower",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/8PHu0eeZABZCT0HrX79UoDAHivi.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/A9O4E94jK0vbQne8us5OmoOnelz.jpg",
@@ -7822,7 +7859,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Last.Man.In.Tower.2026.1080p.ZEE5.WEB-DL.Hindi.DDP5.1.H.264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/14AbOde_NGhmorgh7Nb2_XYd6IeUNSBfp/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -7830,7 +7867,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Last.Man.In.Tower.2026.4K.2160p.SDR.ZEE5.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1o-qZd97jLkHa_SWpJ4r8UlD7fUjXla-J/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       }
     ]
@@ -7840,7 +7877,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Vibe",
     "displayTitle": "Vibe",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/y6S1EYJvM8r2kz11RmPa72XLe8S.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/40Ta26H37lc67c5HXjD8TyDo3CM.jpg",
@@ -7853,7 +7890,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Vibe.2026.1080p.Hindi.DS4K.WEB-DL.5.1.ESub.x264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1TO_C5-mCvGwBzWHvHu19Tk4bIZ7RFVrG/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       }
     ]
@@ -7863,7 +7900,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Jailer-2",
     "displayTitle": "Jailer 2",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
@@ -7876,7 +7913,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Jailer-2.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1mFRvBNRGdepi85o2TtEfF7aog1JAH43D/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -7884,7 +7921,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Jailer-2.2026.4K-2160p.SDR.AMZN.WEB-DL.Hindi-Multi.DDP5.1.HEVC.ESub.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1cDYTAwUVgrqPyyCD24LXW1iASWICjq5b/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -7894,7 +7931,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "The Odyssey",
     "displayTitle": "The Odyssey",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
@@ -7907,7 +7944,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Odyssey.2026.iMAX.2160p.UHD.BluRay.REMUX.HDR.HEVC.DTS-HD.MA.5.1-4KHDHub.com.mkv",
         "url": "https://drive.google.com/file/d/1NDxAZwrGzg9zTvP7so4zgQV7BZJp4Y1Q/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -7915,7 +7952,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Odyssey.2026.iMAX.1080p.BluRay.REMUX.AVC.DTS-HD.MA.5.1-4KHDHub.com.mkv",
         "url": "https://drive.google.com/file/d/1A3WtQvuQC_Y97-GcekhAoTjPbcdUQm0C/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -7923,7 +7960,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Odyssey.2026.1080p.iMAX.BluRay.HIN-TAM-TEL-Line-English.5.1.ESubs.x264-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1OeReta4FpalJjSSqCjkokeZ3JjxEWDtm/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       }
     ]
@@ -7933,7 +7970,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Possible Love",
     "displayTitle": "Possible Love",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
@@ -7946,7 +7983,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Possible.Love.2026.1080p.NF.WEB-DL.Multi.DDP5.1.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1rnPYegZ8xI9495td_VMSOcRcfRMvpT9q/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -7956,7 +7993,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Troy",
     "displayTitle": "Troy",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg",
@@ -7969,7 +8006,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Troy (2004) [Directors Cut] 1080p 10bit BluRay HEVC x265 [Hindi VCD DDP 2.0 224Kbps + English DD 5.1] ESub-(z97-4kHdHub).mkv",
         "url": "https://drive.google.com/file/d/1BwqN-X_Af-z3ax6baJLS7ZgJNwuINHG6/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       }
     ]
@@ -7979,7 +8016,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "The Furious",
     "displayTitle": "The Furious",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
@@ -7992,7 +8029,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Furious.2026.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.265-4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1uFamWLXIhH6H7LOTFmjHQ0Bhks1KErwL/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -8002,7 +8039,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Satluj",
     "displayTitle": "Satluj",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/4hBI1IHMVgisZkiBPjIH9MgyNzK.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/lPUgBm8wwxvRA8hRmfQiHfnACTW.jpg",
@@ -8015,7 +8052,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Satluj.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1v_IJT-ukQG2Chq8aTJqxVpNIy6tf8530/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -8025,7 +8062,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Blast",
     "displayTitle": "Blast",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/mZZBUaAXSeEeO3RovqJssBQyxfK.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/xsoKAonKy1zk5XoQoUG1dUXDCKH.jpg",
@@ -8038,7 +8075,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Blast.2026.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1anaLgqBgYmkDw2ss0FU0EgNVxY6Zy2lI/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       }
     ]
@@ -8048,7 +8085,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Mollywood Times",
     "displayTitle": "Mollywood Times",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/zUBCBtMsQ8dxnhJhhng4C8U80IU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wQwbainQ5CtPWbnwXX144rMIS4E.jpg",
@@ -8061,7 +8098,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Mollywood.Times.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Malayam.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/18OtGXIM5xbFzf-uCmQTcdCp3t5E4oArT/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -8071,7 +8108,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Obsession",
     "displayTitle": "Obsession",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
@@ -8084,7 +8121,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Obsession.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264-KyoGo-4kHdHub.mkv",
         "url": "https://drive.google.com/file/d/1ksZC4BjmgWjrJFKHDyh_kOU9MmydJPjk/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -8094,7 +8131,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Hoppers",
     "displayTitle": "Hoppers",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/pBDLAQTS2dvQ2lWMLX1NXXnWU0t.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
@@ -8107,7 +8144,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Hoppers (2026) 1080p BluRay 10bit HEVC [Hindi DDPA 5.1 + English DDP 7.1] x265 (Silence-4kHDHub).mkv",
         "url": "https://drive.google.com/file/d/1n4Qii4q-lzASyFCzsnyO3BJrBwKuP00G/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -8117,7 +8154,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Iron Lung",
     "displayTitle": "Iron Lung",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/sIwakdbMGS1krtgendTWpxTY9Hw.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/seuG9UslSFybML8C4enbrE6Hsyz.jpg",
@@ -8130,7 +8167,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Iron.Lung.2026.1080p.PLAY.WEB-DL.DDP5.1.H.264-4kHDHub.com.mkv",
         "url": "https://drive.google.com/file/d/150ysdPFhrVMPR48IxDszR6sOVXo55k_6/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       }
     ]
@@ -8140,7 +8177,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Star Wars The Clone Wars",
     "displayTitle": "Star Wars: The Clone Wars",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/iJQfixW818LUdSXlCDL3JZm0S0g.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eVA4ztLIuPEsokkgQ3NRt9rTRVh.jpg",
@@ -8153,7 +8190,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1DQy8bbVGVcH98zHt3eCmzxRuU4GjP4rM",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -8161,7 +8198,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E01.Ambush.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1EJKL_ENRux93FNk_Xvc94-AtwxEYIJgU/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -8169,7 +8206,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E02.Rising.Malevolence.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1yEhTAQis43fldGguwT8_nbneIYIhmTfq/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -8177,7 +8214,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E03.Shadow.of.Malevolence.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1-Lg5CMlFvGL65VA1pVVxUx7-E8CRCQQD/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -8185,7 +8222,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E04.Destroy.Malevolence.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/12z3TaCU9_aZ6o2u75uGJG25dPaA-d3X6/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -8193,7 +8230,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E05.Rookies.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1hHjwlaRHVGaEupKRJg0RqRGngBycLj2D/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -8201,7 +8238,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E06.Downfall.of.a.Droid.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1U0XcM8bkjZm0HJlH1Hf2N7aIKzB3fIDn/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -8209,7 +8246,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E07.Duel.of.the.Droids.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1bjwh5lAYZ15rjJ99ZWFCe-kKUW46XIko/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -8217,7 +8254,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E08.Bombad.Jedi.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1GCa0fz_iO8fWWz5g2IDwuJDsCwmTlFeK/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -8225,7 +8262,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E09.Cloak.of.Darkness.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1F2iDsL3KYg1JZV2etLrxaecr1e4tQQpg/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -8233,7 +8270,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E10.Lair.of.Grievous.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1vHcYOj2mR2J9E_FJSsLFNkJMJNrw_88L/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -8241,7 +8278,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E11.Dooku.Captured.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1tWqYIWLLCCHc1qRdB7Mps-ejExOZOZh_/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -8249,7 +8286,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E12.The.Gungan.General.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1kVZS-xUaEKPMvy1lcYzksqU918o-XNN5/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -8257,7 +8294,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E13.Jedi.Crash.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/17c01fDza5HCyZQGsmXSrr-ynXUyvvsEZ/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -8265,7 +8302,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E14.Defenders.of.Peace.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1B5L6Azjmj342bDw7EG5hdtPcuGIeV_Fc/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -8273,7 +8310,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E15.Trespass.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/18Cyn2VvxFIZIYowpVPrCjQzFpcHaNoow/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -8281,7 +8318,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E16.The.Hidden.Enemy.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1UPtF6FBfD34hFZqpQt1oXeTogDgOF82G/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -8289,7 +8326,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E17.Blue.Shadow.Virus.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1hhQQDitDmNN13E_R9iVMVWaWmaDy3CWH/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -8297,7 +8334,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E18.Mystery.of.the.Thousand.Moons.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1qJ2dv1zp2OogFchDANK3N1KmP6_2FmJz/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -8305,7 +8342,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E19.Storm.Over.Ryloth.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1Q3YiBix_bzQhCyL72ggINozri4eVk5ul/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -8313,7 +8350,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E20.Innocents.of.Ryloth.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1XW9VZuuRtAdjeRX4HzFVmIeInU-SOtLg/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -8321,7 +8358,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E21.Liberty.on.Ryloth.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1S4dEzL9DdfUWDekuTHa_Oi6pxcNu0IiD/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -8329,7 +8366,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.The.Clone.Wars.2008.S01E22.Hostage.Crisis.720p.DSNP.WEB-DL.DDP5.1.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1iDfcg5HeMyBou3ISalmfePqWw8ah5swv/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -8339,7 +8376,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Dhurandhar-the Revenge",
     "displayTitle": "Dhurandhar: The Revenge",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/ov8vrRLZGoXHpYjSY9Vpv1tHJX7.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/gRoZG3Z0zJxgElmTsVHOl2dNYXe.jpg",
@@ -8352,7 +8389,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Dhurandhar-The.Revenge.2026.1080p.10Bit.HEVC.Hindi.DS4K.WEB-DL.5.1.ESub.x265-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1N-HZaLYZCZQJrefz8fP4CeVAIoijgC3N/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -8360,7 +8397,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Dhurandhar.2025.DS4K.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1OLmhsa1kCeSerlGsJAnuSgBYRGGazG5U",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -8368,7 +8405,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Dhurandhar.2025.DS4K.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1znoW4l3cRSXDd5wRLuu1rWQwADSAu9ml/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -8378,7 +8415,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "A Marvel Television Special Presentation -- The Punisher One Last Kill",
     "displayTitle": "The Punisher: One Last Kill",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg",
@@ -8391,7 +8428,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "A.Marvel.Television.Special.Presentation.--.The.Punisher.One.Last.Kill.2026.2160p.DSNP.WEB-DL.DDP5.1.Atmos.DV.HDR10P.H.265-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1V5ztPgKyCGjeOVC9tOM3pAOicBdCLlyR/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       }
     ]
@@ -8401,7 +8438,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Project Hail Mary",
     "displayTitle": "Project Hail Mary",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
@@ -8414,7 +8451,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Project Hail Mary (2026) 2160p iT WEB-DL DV HDR 10bit HEVC [Hindi-Tamil-Telugu YTM DDP 5.1 + English DDPA 5.1] x265 (BYNDR-4kHDHub).mkv",
         "url": "https://drive.google.com/file/d/10kdcp1tezwgURhFSxpeElvaqGm5d2Rho/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -8422,7 +8459,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Project.Hail.Mary.2026.iMAX.1080p.10Bit.HEVC.DS4K.WEB-DL.Hindi.5.1-English.5.1.ESub.x265-HDHub4u.Ag.mkv",
         "url": "https://drive.google.com/file/d/1Zo63eYHGLPxz7AYLvw30YuHtG8dmxhKp/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -8430,7 +8467,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "SAMPLE-Project-Hail.Mary.2026.1080p.V2-iMAX.HDTC.Hindi-Line-English.ORG.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1tIrCNE6Iv7YGpTY94_C1euuPMq4ZI6D-/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       }
     ]
@@ -8440,7 +8477,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Love Insurance Kompany",
     "displayTitle": "Love Insurance Kompany",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/pOWlTPQtU7sBHaNyQtQS4pwLGuf.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/woos7rldBAKG99HmcbNZNpMjwNk.jpg",
@@ -8453,7 +8490,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Love.Insurance.Kompany.2026.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1wM52nAg3HZCLrgJHAPp9ox4DJnc-W6v7/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       }
     ]
@@ -8463,7 +8500,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "They Will Kill You",
     "displayTitle": "They Will Kill You",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/6oI4oQKTWMVUlr8Ivqydp28Ruu6.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/qnTdOizsXBzYu3uIbfhHSfE29TE.jpg",
@@ -8476,7 +8513,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "They.will.Kill.You.2026.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.265-4kHDHub.com.mkv",
         "url": "https://drive.google.com/file/d/1tJ6Gi51_g7oYW-Ow67NZx3FEVur09igX/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       }
     ]
@@ -8486,7 +8523,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Nukkad Naatak",
     "displayTitle": "Nukkad Naatak",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/ouT4jOENHVyQ1tvrVK78CP9CBoq.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/mvPs3asYSbVYobQAMw7kDaQQsxO.jpg",
@@ -8499,7 +8536,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Nukkad.Naatak.2026.1080p.NF.WEB-DL.Hindi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1UrrctYBzRnc94iw7Rj-JNcvIY2v07aX0/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -8509,7 +8546,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Tayuan",
     "displayTitle": "Tayuan",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/ovg8gQ0tWA27oO1VRFdfeAcEbhM.jpg",
     "backdrop": null,
@@ -8522,7 +8559,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "TAYUAN.2023.1080p.VMX.WEB-DL.AAC2.0.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1xW3PmQVlk-jv5oVi65YwYqNfenV5V7sU/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -8532,7 +8569,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Wuthering Heights",
     "displayTitle": "Wuthering Heights",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/3YBce6dTh1D5oCMITXk2S5QhPt.jpg",
     "backdrop": null,
@@ -8545,7 +8582,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Wuthering.Heights.2026.1080p.AMZN.WEB-DL.English.DDP5.1.Atmos.H.265-4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/1g4_lK2Qa6Y5NKbTi7q1GA3wV97gyvvtp",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -8553,7 +8590,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Wuthering.Heights.2026.1080p.AMZN.WEB-DL.English.DDP5.1.Atmos.H.265-4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1CxBmFdVepVoZt6jTqXJDTJi1s4_xVXmZ/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       }
     ]
@@ -8563,7 +8600,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Wonder Man",
     "displayTitle": "Wonder Man",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/6yy9nQlFt2l6UVWzrfhszFCaZ5C.jpg",
     "backdrop": null,
@@ -8576,7 +8613,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Wonder.Man.S01.1080p.DSNP.WEB-DL.Hindi.DDP5.1.English.DDP5.1.Atmos.H.264-4kHDHub",
         "url": "https://drive.google.com/drive/folders/1dW1wooUkeT5EwwB0F1LpZARErPf2jbVk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -8586,7 +8623,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "With Love",
     "displayTitle": "From Russia with Love",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/ifOkjnZ9Ggn8ZkintmXs8tJC8Oe.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/y2gAw8N9OnWr0clWFHLBJHEDxxb.jpg",
@@ -8599,7 +8636,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "With.Love.2026.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/10ohmQZYRm_xilYEHyCvMqaCQMvwbr3oo",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -8607,7 +8644,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "With.Love.2026.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1FQzvomdtlbaX7JXKByA2GqHKAWLv3nds/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -8615,7 +8652,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "With.Love.2026.1080p.10Bit.HEVC.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/16yTPKHUTQVgUHz0Cl5wLx7Z4BRlnauYi",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -8623,7 +8660,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "With.Love.2026.1080p.10Bit.HEVC.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1B2iXgPezka65zaAgFO4xEz4FA9NoCU-e/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -8633,7 +8670,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Uncut Gems",
     "displayTitle": "Uncut Gems",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/6XN1vxHc7kUSqNWtaQKN45J5x2v.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/5qTZGBHJNq6riBliYtOnH4yUN6x.jpg",
@@ -8646,7 +8683,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Uncut Gems (2019) 1080p 10bit BluRay HEVC [Hindi DDP 5.1 + English AAC 5.1] H.265 (SkumDog-4kHdHub.com)",
         "url": "https://drive.google.com/drive/folders/17_EB2KVl6NsZ2JmVyt4NOs0O_MBE-u-n",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -8654,7 +8691,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Uncut Gems (2019) 1080p 10bit BluRay HEVC [Hindi DDP 5.1 + English AAC 5.1] H.265 (SkumDog-4kHdHub.com).mkv",
         "url": "https://drive.google.com/file/d/1UnD_o3biX9gVfSswu1VgoRMkNivN5__H/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -8664,7 +8701,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Train Dreams",
     "displayTitle": "Train Dreams",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/jnaOmD9PmAkNjgVtCn17o7clOYe.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/u5NWHVhZ6HWc1fXnqn82cMar5St.jpg",
@@ -8677,7 +8714,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Train Dreams (2025) 2160p NF 10bit WEB-DL SDR HEVC [Hindi DDP 5.1 + English DDPA 5.1] H.265 (CHDWEB-Ionicboy)",
         "url": "https://drive.google.com/drive/folders/1nPyXsELeuW5rVEyZmrPT1oG2RONOv7EE",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -8685,7 +8722,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Train Dreams (2025) 2160p NF 10bit WEB-DL SDR HEVC [Hindi DDP 5.1 + English DDPA 5.1] H.265 (CHDWEB-Ionicboy).mkv",
         "url": "https://drive.google.com/file/d/1oB724nDH4sp0Tw64KtWxslxQmNItzEjz/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -8695,7 +8732,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "The Secret Agent",
     "displayTitle": "The Secret Agent",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/iLE2YOmeboeTDC7GlOp1dzh1VFo.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/eeGRpU64sIrRApjWXvTpK5Lep2K.jpg",
@@ -8708,7 +8745,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Secret.Agent.2025.1080p.AMZN.WEB-DL.DDP5.1.H.264-4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/18dJkOmGdGcTxjTL62Mgk7SSR_Kjr_Ja3",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -8716,7 +8753,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Secret.Agent.2025.1080p.AMZN.WEB-DL.DDP5.1.H.264-4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1MM53H-JiZECm8jXxQkOq-KqdZFOXpCWK/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -8726,7 +8763,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "The Running Man",
     "displayTitle": "The Running Man",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/dKL78O9zxczVgjtNcQ9UkbYLzqX.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/8fMOzkMoTB7IR1z50yeOv40NOUU.jpg",
@@ -8739,7 +8776,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Running.Man.2025.1080p.AMZN.WEB-DL.Hindi.DDP5.1.English.DDP5.1.H.265-4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/1RZaA02qRPJX8JMDwrWhsAwkt8WaZPG8C",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -8747,7 +8784,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Running.Man.2025.1080p.AMZN.WEB-DL.Hindi.DDP5.1.English.DDP5.1.H.265-4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/19iKH_f9o4fCPLYF1FBNLFCrQNqnBbGht/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -8757,7 +8794,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "The Rip",
     "displayTitle": "The Rip",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg",
@@ -8770,7 +8807,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Rip.2026.1080p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.264-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1bQS23JbtkTKFHhNOHpm9F_BF4Q0XwQeQ",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -8778,7 +8815,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Rip.2026.1080p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1Hiq7nigQAQ4bZiNr9a1fwL07brJ_oyLt/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -8788,7 +8825,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "The Bengal Files",
     "displayTitle": "The Bengal Files",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/3gbZh1S735CLz7NwFRb7bycUWkP.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/ncvfuh7OZG46Ohiw73RQfKVNecO.jpg",
@@ -8801,7 +8838,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Bengal.Files.2025.UNCUT.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/119qdq-gK_pBwARkwAYjZ0dh2fzwv6bUI",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -8809,7 +8846,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Bengal.Files.2025.UNCUT.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/17kSDS1vDKrWYQnoekVIRl78oetjyMsnl/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -8819,7 +8856,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "The Ba---ds Of Bollywood S01 Ddpa5 1 Esub -Hdhub4u Ms",
     "displayTitle": "The Ba---ds Of Bollywood S01 Ddpa5 1 Esub -Hdhub4u Ms",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": null,
     "backdrop": null,
@@ -8832,7 +8869,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "The.Ba---ds.of.Bollywood.S01.1080p.NF.WEB-DL.Hindi.DDPA5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1S4eDp0YVibnT5s58z1fA5zpPouKBWVFo",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       }
     ]
@@ -8842,7 +8879,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Star Wars Andor S01 5 1- 5 1 -Hdhub4u Ms",
     "displayTitle": "Star Wars Andor S01 5 1- 5 1 -Hdhub4u Ms",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": null,
     "backdrop": null,
@@ -8855,7 +8892,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Star.Wars.Andor.S01.1080p.10Bit.BluRay.Hindi.5.1-English.5.1.HEVC.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1XMSKxLB4p8NF-d7FUShNHrLvB5zoOF8H",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -8865,7 +8902,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Severance S01 5 1 Esub -Hdhub4u Tv",
     "displayTitle": "Severance S01 5 1 Esub -Hdhub4u Tv",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "genre": "Movies",
     "poster": null,
     "backdrop": null,
@@ -8878,7 +8915,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Severance.S01.1080p.WEB-DL.English.5.1.ESub.x264-HDHub4u.Tv",
         "url": "https://drive.google.com/drive/folders/1TLJwooS8eWF5wZr6R6aTknl0VDI6a4Xz",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       }
     ]
@@ -8888,20 +8925,20 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Sarvam Maya",
     "displayTitle": "Sarvam Maya",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/ntyO3ngllfNxDMkZ2QxHytwFzxT.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7PKHa6bPXTJXcqdMsK4uwV5q96h.jpg",
     "overview": "An atheist priest's life is upended after performing an exorcism, bonding with a charming spirit who helps him pursue music and heal his past.",
     "releaseDate": "2025-12-25",
-    "rating": 7.7,
+    "rating": 7.8,
     "episodes": [
       {
         "id": "1IFqEPOkbkq71uHyYOo1TFc5-v1eMyATJ",
         "type": "file",
         "title": "Sarvam.Maya.2025.DS4K.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1IFqEPOkbkq71uHyYOo1TFc5-v1eMyATJ",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -8909,7 +8946,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Sarvam.Maya.2025.DS4K.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1oRSAnWt8_1zRoqJkcDV299ovgUlV8V75/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       }
     ]
@@ -8919,7 +8956,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Predator - Badlands",
     "displayTitle": "Predator: Badlands",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/pHpq9yNUIo6aDoCXEBzjSolywgz.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/82lM4GJ9uuNvNDOEpxFy77uv4Ak.jpg",
@@ -8932,7 +8969,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Predator - Badlands (2025) 1080p BluRay 10bit HEVC [Hindi-Tamil-Telugu DDP 5.1 + English DDP 7.1] x265 (WiKi-4kHDHub)",
         "url": "https://drive.google.com/drive/folders/106Eo3LQIqlFOpbR5ix2snGxnITDpGtHT",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -8940,7 +8977,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Predator - Badlands (2025) 1080p BluRay 10bit HEVC [Hindi-Tamil-Telugu DDP 5.1 + English DDP 7.1] x265 (WiKi-4kHDHub).mkv",
         "url": "https://drive.google.com/file/d/1taKUaUH0Gx2_kucQPtDuoUWSL1UK43SG/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       }
     ]
@@ -8950,7 +8987,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "One Battle After Another",
     "displayTitle": "One Battle After Another",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/lbBWwxBht4JFP5PsuJ5onpMqugW.jpg",
     "backdrop": null,
@@ -8963,7 +9000,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "One.Battle.After.Another.2025.1080p.AMZN.WEB-DL.English.DDP5.1.H.264-4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/12ZP_t8pd4tB2n2npsDrEstCkdcPXT7iE",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -8971,7 +9008,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "One.Battle.After.Another.2025.1080p.AMZN.WEB-DL.English.DDP5.1.H.264-4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1HLmjB6p4jJ0him8U5ijcyE1uzn9zUaPB/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       }
     ]
@@ -8981,7 +9018,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "No Other Choice",
     "displayTitle": "No Other Choice",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/sBpxTGLzKnvPSVtL5yQYpSxvKEb.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1ktHy4yBupG3JzYoFsQ8DFoqZh4.jpg",
@@ -8994,7 +9031,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "No Other Choice 2025 1080p WEB-DL Korean AAC2.0 x264 - 4kHDHub.com",
         "url": "https://drive.google.com/drive/folders/1zIhH_nziWiBLB5FKRi8tgnYPk3TDuNc6",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -9002,7 +9039,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "No Other Choice 2025 1080p WEB-DL Korean AAC2.0 x264 - 4kHDHub.com (1).mkv",
         "url": "https://drive.google.com/file/d/1hmAkmalBIyxNBzayalZFv7wzPd2WTVmH/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -9010,7 +9047,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "No Other Choice 2025 1080p WEB-DL Korean AAC2.0 x264 - 4kHDHub.com.mkv",
         "url": "https://drive.google.com/file/d/110F12W-zQtqhivTqeKt4Uj34MxsHoTii/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -9018,7 +9055,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "No Other Choice 2025 1080p WEB-DL Korean AAC2.0 x264 - 4kHDHub.com (1)",
         "url": "https://drive.google.com/drive/folders/1LVfqtKKdYAZJeb89-I-iv4s4TqQ5tEZj",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       }
     ]
@@ -9028,7 +9065,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Maranamass",
     "displayTitle": "Maranamass",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/erU6DGyYGEFrnE4reiGX3pytU2e.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/hzUZ7MQjLhI3ucx33gPSgV9mMW1.jpg",
@@ -9041,7 +9078,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Maranamass.2025.1080p.SLiV.WEB-DL.Hindi.DDP5.1-Multi.DDP5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1aiBSMpHGcrL2z0JXDgARQO1P2puIiHli",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -9049,7 +9086,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Maranamass.2025.1080p.SLiV.WEB-DL.Hindi.DDP5.1-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1sdelp7wKkybKzajIeiATSZlzxCKi3aO5/view?usp=drivesdk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       }
     ]
@@ -9059,7 +9096,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Manjummel Boys",
     "displayTitle": "Manjummel Boys",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/bswrtewwthpsh6nABiqKevU4UBI.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/zGsHpuMN412VyzJZZnQeq4lMdjF.jpg",
@@ -9072,7 +9109,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Manjummel.Boys.2024.1080p.WEB-DL.HIN-MAL.DDP5.1.Atmos.H.264-HDHub4u.Tv",
         "url": "https://drive.google.com/drive/folders/1iEf_rnpE1UExP9IERcLIeupAqTcgAgOd",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -9080,7 +9117,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Manjummel.Boys.2024.1080p.WEB-DL.HIN-MAL.DDP5.1.Atmos.H.264-HDHub4u.Tv.mkv",
         "url": "https://drive.google.com/file/d/19rkJW6jekU9y4S5sbYaj-BXhSq5ri0Gh/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       }
     ]
@@ -9090,7 +9127,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Mahavatar Narsimha",
     "displayTitle": "Mahavatar Narsimha",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/wfGTnnP35bWCd8iOtmKa2Hy7MAQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/xFjk2l1SGgvrMYlFIHGiP7BfvEY.jpg",
@@ -9103,7 +9140,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Mahavatar.Narsimha.2025.1080p.NF.WEB-DL.MULTi.DDP5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1psVmh5268suINxdJ66hzcYqTdpRGr-lz",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -9111,7 +9148,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Mahavatar.Narsimha.2025.1080p.NF.WEB-DL.MULTi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1Buu46kkT4XKQbBCOMcVhPDzpIDIWhogc/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       }
     ]
@@ -9121,7 +9158,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Madharaasi",
     "displayTitle": "Madharaasi",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/dw3Dllz1gV7186m7clqNDnI9R28.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/nmPzYjRPAd3iVOgrLXlvh6HuvRN.jpg",
@@ -9134,7 +9171,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Madharaasi.2025.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1A8FkaulQzTyDmectRU3Ih5Ipoi0yjC2Z",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -9142,7 +9179,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Madharaasi.2025.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1cofeI3Iry5Bcxrf1IVSX9OD6lNCMUESS/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       }
     ]
@@ -9152,7 +9189,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Maamla Legal Hai S02 5 1 Esub -Hdhub4u Ms",
     "displayTitle": "Maamla Legal Hai S02 5 1 Esub -Hdhub4u Ms",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "Movies",
     "poster": null,
     "backdrop": null,
@@ -9165,7 +9202,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Maamla.Legal.Hai.S02.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1H13gZcVqUyJXI4R9daHe9JvtZUS9PadK",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -9175,7 +9212,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Lokah Chapter 1-chandra",
     "displayTitle": "Lokah Chapter 1: Chandra",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/nRn6is4m5sikO1rSoCoRT2rYtXB.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tkRZ8BpIlvQIFBQWwEHuAlxczyb.jpg",
@@ -9188,7 +9225,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Lokah.Chapter.1-Chandra.2025.720p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1Q3t88Jqw2kCcKsIJ5gaOZGoO1df7YeCW",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -9196,7 +9233,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Lokah.Chapter.1-Chandra.2025.720p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/18ssUG2e9-sZrNqGI2ICKPI1aFvjy86xo/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -9204,7 +9241,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Lokah.Chapter.1-Chandra.2025.4K-2160p.SDR.HS.WEB-DL.Multi.DDP5.1.ESub.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1tiXI9qZHyYOuS29KVfAjnb-wn-br7tzo",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -9212,7 +9249,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Lokah.Chapter.1-Chandra.2025.4K-2160p.SDR.HS.WEB-DL.Multi.DDP5.1.ESub.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1OtXmYVRxRA1mXFkN2H6U3N7hxkakHYvN/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -9220,7 +9257,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Lokah.Chapter.1-Chandra.2025.1080p.10Bit.HEVC.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1W1KXAZeayfAmJ1g4JZeM4VdRrMFOGQot",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -9228,7 +9265,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Lokah.Chapter.1-Chandra.2025.1080p.10Bit.HEVC.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1czsbCaqmeyjov2mp8w8sWOCq9aKeeGK9/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -9238,7 +9275,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Kurukshetra S01 Part-2 5 1 Esub -Hdhub4u Ms",
     "displayTitle": "Kurukshetra S01 Part-2 5 1 Esub -Hdhub4u Ms",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "genre": "Movies",
     "poster": null,
     "backdrop": null,
@@ -9251,7 +9288,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Kurukshetra.S01.PART-2.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1FI95SYUd4s86UyjPgTcXr1SJWGzJF2f0",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       }
     ]
@@ -9261,7 +9298,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Kurukshetra S01-p1 5 1 Esub -Hdhub4u Ms",
     "displayTitle": "Kurukshetra S01-p1 5 1 Esub -Hdhub4u Ms",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "genre": "Movies",
     "poster": null,
     "backdrop": null,
@@ -9274,7 +9311,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Kurukshetra.S01-P1.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1LK-zIKCMrNaerAZVdr87ilPDX60lJakp",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -9284,7 +9321,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Kennedy",
     "displayTitle": "Kennedy",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/oi8PrMckw1zOrkfVxwo0o6h7I27.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/AspsIxsgWYlV2hL2WD2FHQo9eVe.jpg",
@@ -9297,7 +9334,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Kennedy.2023.4K-2160p.SDR.LBXD.WEB-DL.Hindi.AAC5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1OcBJWoaYZOtRwgLStbz4rgSZwBKi6MYb",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -9305,7 +9342,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Kennedy.2023.4K-2160p.SDR.LBXD.WEB-DL.Hindi.AAC5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1HhgpIAjgBVN6s1nHXgWmpSRIcQb9cG-J/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -9315,7 +9352,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Kalamkaval",
     "displayTitle": "Kalamkaval",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/5vdogNH72GrriiZ45H8U7CPWGfO.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/iF0gpj1HFRCi7VcWnJTg90ApYBW.jpg",
@@ -9328,7 +9365,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Kalamkaval.2025.1080p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1_oLPlI26jSXgWS-vrha_gNiXMTCUa1He",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -9336,7 +9373,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Kalamkaval.2025.1080p.DS4K.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1qtTTZCkGQyHRczgqMJMaTdeCS3_ibt1F/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -9346,7 +9383,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Jolly Llb-3",
     "displayTitle": "Jolly LLB 3",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/bwRoU9p5GvjxgPfmIgsfcJ4ydng.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/gC1kJpDPtaogbq7N543si20jC0w.jpg",
@@ -9359,7 +9396,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Jolly.LLB-3.2025.DS4K.1080p.WEB-DL.DDP5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/17Q7VysJjT9vHiAzxiAltqFqk7ySDqJaV",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -9367,7 +9404,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Jolly.LLB-3.2025.DS4K.1080p.WEB-DL.DDP5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1GxWE6KWoS1X321ifLx911_1gIJGxLm3q/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -9377,7 +9414,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Jana Nayagan",
     "displayTitle": "Jana Nayagan",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/jt8pfSIdi47YpFMMWVRr8w5u2S0.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/v3lNH2gCojWYXVuXcT9FZLBxcSq.jpg",
@@ -9390,7 +9427,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Jana.Nayagan.2026.TAMiL.480p.WEB-LEAK.2.0.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1zyKdPixVwd0jDegdE-aZGzGdaav2DofZ",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -9398,7 +9435,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Jana.Nayagan.2026.TAMiL.480p.WEB-LEAK.2.0.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1HLoQQUboKNy0Z043Dvm8hoqyQXMsWIsP/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -9406,7 +9443,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Jana.Nayagan.2026.TAMiL.1080p.HQ.WEB-LEAK.DD2.0.x264-HDHub4u.Ms-13GB",
         "url": "https://drive.google.com/drive/folders/1wmaMVSwCyUER0okPlFfRI4iB7LcePW3C",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -9414,7 +9451,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Jana.Nayagan.2026.TAMiL.1080p.HQ.WEB-LEAK.DD2.0.x264-HDHub4u.Ms-13GB.mkv",
         "url": "https://drive.google.com/file/d/1YF2yxJntK11T7-1K9uyARS97WfHyQDha/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -9424,7 +9461,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Ikkis",
     "displayTitle": "Ikkis",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/dtdZ6QhcPyxGhpwamo8W8Yeiguh.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/wbhoYwvqgadchfMgUOfOp87QZDS.jpg",
@@ -9437,7 +9474,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Ikkis.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1YRDhMnWa0MeJ6eGawiJFGKHuM9NXipeL",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -9445,7 +9482,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Ikkis.2026.1080p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1naFZI1EUmfE-rPp8eFCRzwNUMv6A_n7d/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -9455,7 +9492,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Idli Kadai",
     "displayTitle": "Idli Kadai",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/9ViF6UTWMh14gx77RvFALe5R6AL.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/mXRzeWQXDdfPuT9KckNjSdiWo6Z.jpg",
@@ -9468,7 +9505,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Idli.Kadai.2025.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1I8KZntRrMlnQS_bQFomenk7cLvZXGCPg",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -9476,7 +9513,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Idli.Kadai.2025.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1d7ugi-Xp3KXnVWvdS5mBmHEo9ngmKkwx/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -9486,7 +9523,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Hridayapoorvam",
     "displayTitle": "Hridayapoorvam",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/j6M2odS1RqGEUPKirIvB1VZ9i6Y.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7HATFCB88pCbTyFytbUM48aZtpy.jpg",
@@ -9499,7 +9536,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Hridayapoorvam.2025.4K-2160p.SDR.WEB-DL.MULTI.DDP5.1.HEVC.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1SqKfjN10VVjxsGPgWwFcG3s5H9CLwJQd",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -9507,7 +9544,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Hridayapoorvam.2025.4K-2160p.SDR.WEB-DL.MULTI.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1ceEGAnSC2gT-8tnO-AG6gJYbjVk98tbi/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -9517,7 +9554,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Homebound",
     "displayTitle": "Homebound",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/vyezjSvSdLO0bvr6jSNuFi6yuiw.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1DBF16ooV12ZjBgy0pNPwyxOOid.jpg",
@@ -9530,7 +9567,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Homebound.2025.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1X88g9Ga4yag-IVKEAE9QwTWRIayhUQCI",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -9538,7 +9575,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Homebound.2025.720p.Hindi.WEB-DL.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1MTyqcOFg2wkya_A-dBV_e58SkDHXjgh5/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -9546,7 +9583,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Homebound.2025.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1LPJRqK8NPqvzPBHP3Pr9Y4B8FdkZZ4Pr",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -9554,7 +9591,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Homebound.2025.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1c_FCRFgMtZOGRMsYK66NLaTRhjru_28_/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -9564,7 +9601,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Hamnet",
     "displayTitle": "Hamnet",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
     "backdrop": null,
@@ -9577,7 +9614,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Hamnet.2025.1080p.iT.WEB-DL.English.DDP5.1.Atmos.H.265-4kHDHub.Com",
         "url": "https://drive.google.com/drive/folders/1c5Ghnrfo3yfMFdDqfRVDsNzgWa3KaDMw",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -9585,7 +9622,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Hamnet.2025.1080p.iT.WEB-DL.English.DDP5.1.Atmos.H.265-4kHDHub.Com.mkv",
         "url": "https://drive.google.com/file/d/1VahjeQjLVRQnJONZP8OMs3lw47Ym6rVM/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -9595,7 +9632,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Good Luck Have Fun Dont Die",
     "displayTitle": "Good Luck, Have Fun, Don't Die",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/rWcfOdY7TU6lTdazWj0ebDZnAfO.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
@@ -9608,7 +9645,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Good.Luck.Have.Fun.Dont.Die.2025.1080p.AMZN.REPACK.WEB-DL.English.DDP.5.1.Atmos.x264-SCOPE",
         "url": "https://drive.google.com/drive/folders/17uJ4s9YYAl-qhFR8Vudmdfxm8wc_JR8g",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -9616,7 +9653,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Good.Luck.Have.Fun.Dont.Die.2025.1080p.AMZN.REPACK.WEB-DL.English.DDP.5.1.Atmos.x264-SCOPE (1).mkv",
         "url": "https://drive.google.com/file/d/1TjpF8p4CiuctpfsXTyuR1Z8-GdnN17TY/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       },
       {
@@ -9624,7 +9661,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Good.Luck.Have.Fun.Dont.Die.2025.1080p.AMZN.REPACK.WEB-DL.English.DDP.5.1.Atmos.x264-SCOPE.mkv",
         "url": "https://drive.google.com/file/d/1Tv9MiayJqbr8drWeiONGLPys-Sb1NFhO/view?usp=drivesdk",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -9632,7 +9669,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Good.Luck.Have.Fun.Dont.Die.2025.1080p.AMZN.REPACK.WEB-DL.English.DDP.5.1.Atmos.x264-SCOPE (1)",
         "url": "https://drive.google.com/drive/folders/1Gh_aaDxdCXFWTLvxlNW4aAihRDrhvbpx",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -9642,7 +9679,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Goat",
     "displayTitle": "GOAT",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg",
@@ -9655,7 +9692,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Goat (2026) 2160p 10bit SDR iTunes WEB-DL HEVC x265 [Hindi AMZN DDP 5.1 640kbps + English DDP Atmos 5.1] ESub-(CR7-4kHdHub)",
         "url": "https://drive.google.com/drive/folders/16Ug4UKiC0CBbZe4dWEdallYhwuYZPOUr",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -9663,7 +9700,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Goat (2026) 2160p 10bit SDR iTunes WEB-DL HEVC x265 [Hindi AMZN DDP 5.1 640kbps + English DDP Atmos 5.1] ESub-(CR7-4kHdHub).mkv",
         "url": "https://drive.google.com/file/d/18tvztU9HoZa2a0fhRnU_1CHU3PCEtMZx/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -9673,7 +9710,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Frankenstein",
     "displayTitle": "Frankenstein",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
     "backdrop": null,
@@ -9686,7 +9723,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Frankenstein.2025.1080p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.264-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1WziG-KNBioTo8Gk7CGRdu-I6CAcs9sZq",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -9694,7 +9731,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Frankenstein.2025.1080p.NF.WEB-DL.Multi.DDP5.1.Atmos.H.264-4kHdHub.Com.mkv",
         "url": "https://drive.google.com/file/d/14dSCkL4odYZSoQ7BD8mZ2hnm149S56Ja/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -9704,7 +9741,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Eternity",
     "displayTitle": "Eternity",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/yiwGcjfDKXD5PqQnyKUU9kspWQQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/fuacZLpnohQtLD0AhtCErcPVL98.jpg",
@@ -9717,7 +9754,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Eternity.2025.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-4kHDHub.com",
         "url": "https://drive.google.com/drive/folders/1xoZzFAfKurVF0L1SmcPRZvdUIP2L2LH5",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -9725,7 +9762,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Eternity.2025.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-4kHDHub.com.mkv",
         "url": "https://drive.google.com/file/d/16ASQbAIJkdlq2zvxLPP_FrPIu5mu9V-0/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -9735,20 +9772,20 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Eko",
     "displayTitle": "Eko",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/tXdFEmtqLm8tewIErDJgnbTS9qs.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/1NegG8bZRn3Fc1wluAbMeR19rym.jpg",
     "overview": "In the misty hills of Kaattukunnu, an aging woman and her servant boy struggle to survive the ghosts of the past, as the hunt for Kuriachan — a legendary dog breeder and outlaw — blurs the line between myth, memory, and vengeance, revealing that even in absence, he still rules the hills.",
     "releaseDate": "2025-11-21",
-    "rating": 7.3,
+    "rating": 7.4,
     "episodes": [
       {
         "id": "1dJ-m2hiKbM9lUR4KJNQ4yA50ulKAToAK",
         "type": "file",
         "title": "Eko.2025.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1dJ-m2hiKbM9lUR4KJNQ4yA50ulKAToAK",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -9756,7 +9793,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Eko.2025.1080p.NF.WEB-DL.Hindi-Multi.DDP5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1u5-Acxx61PeaWOC_cmoAxzZh0jG9WlGC/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -9766,7 +9803,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Dude",
     "displayTitle": "Dude",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/oLUbL4RtynlTtKd1byseeOCkIZO.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/kDRkOFPkjYjubhiIcvurBKuLSRI.jpg",
@@ -9779,7 +9816,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Dude.2025.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/17RgqHWQlpDMel5zmEUx3_5aPwwQNvZmN",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -9787,7 +9824,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Dude.2025.4K-2160p.SDR.10Bit.NF.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1W7YJvScGqSW7p68ncKhw_yw56P914PFo/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -9797,7 +9834,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Doraemon The Movie - Nobitas New Dinosaur",
     "displayTitle": "Doraemon: Nobita's New Dinosaur",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/wxCZmXRJa8hSv1Tpih8TBSR4o6b.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/9aWXBrBe9ZnejsgGvDuN70prKEG.jpg",
@@ -9810,7 +9847,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Doraemon the Movie - Nobitas New Dinosaur (2020) 1080p 10bit BluRay HEVC x265 [Hindi-Tamil-Telugu TV-DL DDP 2.0 224kbps + Japanese DDP 7.1] ESub-(TPN-4kHdHub)",
         "url": "https://drive.google.com/drive/folders/1_FaQuSGOcyeLoIvXzChDe05LuxHH1pZg",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -9818,7 +9855,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Doraemon the Movie - Nobitas New Dinosaur (2020) 1080p 10bit BluRay HEVC x265 [Hindi-Tamil-Telugu TV-DL DDP 2.0 224kbps + Japanese DDP 7.1] ESub-(TPN-4kHdHub).mkv",
         "url": "https://drive.google.com/file/d/1dlSWXvw4RP73FodJvmdDI6rr2pkvFgi3/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -9828,7 +9865,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Doraemon Nobita's Earth Symphony",
     "displayTitle": "Doraemon: Nobita's Earth Symphony",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/1W5Kg4K27U3dx9Kxb8DaE6WFLHI.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/Z3mSxuPRNiFYxf1LBoGz3YrJzC.jpg",
@@ -9841,7 +9878,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Doraemon Nobita's Earth Symphony (2024) 1080p BluRay [Hindi DD 2.0 + Japanese DD 5.1] x264 (WiKi-4kHdHub.com)",
         "url": "https://drive.google.com/drive/folders/1LC_mF4tFTz278DT9NhQ06bIRGzlasV42",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -9849,7 +9886,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Doraemon Nobita's Earth Symphony (2024) 1080p BluRay [Hindi DD 2.0 + Japanese DD 5.1] x264 (WiKi-4kHdHub.com).mkv",
         "url": "https://drive.google.com/file/d/1JqNDu04McDvukN-lP2WDl-m8Hb5TG43j/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -9859,7 +9896,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Dies Irae",
     "displayTitle": "Dies Irae",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/s3mYEtTVUIU05ampe0rV3lCJ5eQ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/96RSnU8iIxB6OSYkN8ZksfQgZns.jpg",
@@ -9872,7 +9909,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Dies.Irae.2025.4K-2160p.SDR.JHS.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1P1Mlr71dU4ziYwz4DUqV0PcbZSrO-BmO",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -9880,7 +9917,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Dies.Irae.2025.4K-2160p.SDR.JHS.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1ZZHb-cR0R0Jda6OCJfQ4Qoa0bBL6ugNn/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       },
       {
@@ -9888,7 +9925,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Dies.Irae.2025.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1wuZKWbL3mZ_pQwwu51YARaJkP41A0j8v",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -9896,7 +9933,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Dies.Irae.2025.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1I89OC95IUYcVKe3yn-XAEPozCN0yVXOL/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -9906,7 +9943,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Dhadak-2",
     "displayTitle": "Dhadak 2",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/1XoyvBhNNdDlN5HKxWEAzhIOYSU.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/t2lCQMpEIpXKRAFksNEQzAPIF4r.jpg",
@@ -9919,7 +9956,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Dhadak-2.2025.1080p.Hindi.WEB-DL.5.1.ESubs.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1zx8x06MgmSpd4gHD1w4T0ZL7LSrTVnE2",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -9927,7 +9964,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Dhadak-2.2025.1080p.Hindi.WEB-DL.5.1.ESubs.x264-HDHub4u.Ms (1).mkv",
         "url": "https://drive.google.com/file/d/1khdnf3I5WggtZICeyFlpjbRvTZJWO-1s/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -9935,7 +9972,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Dhadak-2.2025.1080p.Hindi.WEB-DL.5.1.ESubs.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1pXyfQGhbLX9RuSoikPdC8__PPAsEuJfb/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -9943,7 +9980,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Dhadak-2.2025.1080p.Hindi.WEB-DL.5.1.ESubs.x264-HDHub4u.Ms (1)",
         "url": "https://drive.google.com/drive/folders/1TCVUxIvc0NKi6EbFtWMiIc0ClJL3Hjm1",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -9953,7 +9990,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Colour Photo",
     "displayTitle": "Colour Photo",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/c6P4zWRUbyoknRSBr1LUR3rzJX9.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/nV0LSOcrdjPtTc4NmR1x33Wc64U.jpg",
@@ -9966,7 +10003,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Colour.Photo.2020.1080p.WEB-DL.Hindi.ORG.2.0-Telugu.ESub.x264-HDHub4u.Tv",
         "url": "https://drive.google.com/drive/folders/17s36MEjJL79cjtPfmQUyAONuYJji7c-1",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -9974,7 +10011,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Colour.Photo.2020.1080p.WEB-DL.Hindi.ORG.2.0-Telugu.ESub.x264-HDHub4u.Tv.mkv",
         "url": "https://drive.google.com/file/d/1YwsL1Ax1uwnXmcvW8TxhjCJ9-uI1fZ_V/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -9984,7 +10021,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Chatha Pacha The Ring Of Rowdies",
     "displayTitle": "Chatha Pacha: The Ring of Rowdies",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/wYXy20uC7aW7ArJJDRWR5E8dDL1.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7ocFvtRnNXwrNJLJRWa0kKVPRW0.jpg",
@@ -9997,7 +10034,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Chatha.Pacha.The.Ring.of.Rowdies.2026.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/13xlF6ZlV8IQeGOVFxqpAWCHrRnhAwLMm",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       },
       {
@@ -10005,7 +10042,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Chatha.Pacha.The.Ring.of.Rowdies.2026.1080p.WEB-DL.Hindi.5.1-Malayalam.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1WLFMY8tTC6Paz1O01UnrhDkTgCWL5SNW/view?usp=drivesdk",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       }
     ]
@@ -10015,7 +10052,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Bugonia",
     "displayTitle": "Bugonia",
-    "color": "bg-[#ffc8dd]",
+    "color": "bg-[#90f1ef]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/rSdOua3wKMEaFWDcKAYWRjXQWOt.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
@@ -10028,7 +10065,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Bugonia (2025) 2160p AMZN WEB-DL HEVC [Hindi DDP 5.1 + English DDPA 5.1] x265 (FLUX-LUMiX)",
         "url": "https://drive.google.com/drive/folders/1Wc8xBaaNcUGU5VSc1JvYqgnFbf_Znno1",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -10036,7 +10073,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Bugonia (2025) 2160p AMZN WEB-DL HEVC [Hindi DDP 5.1 + English DDPA 5.1] x265 (FLUX-LUMiX).mkv",
         "url": "https://drive.google.com/file/d/1AxRyufJIvet7dvL0rSnU2e7BrdbtVmtb/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -10046,7 +10083,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Bait S01 1- 1 H 264- Com",
     "displayTitle": "Bait S01 1- 1 H 264- Com",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": null,
     "backdrop": null,
@@ -10059,7 +10096,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Bait.S01.1080p.AMZN.WEB-DL.Hindi.DDP5.1-English.DDP5.1.H.264-4kHdHub.Com",
         "url": "https://drive.google.com/drive/folders/1eQUo0I1-kVCjR02NriGyxduW8xPYUzO8",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       }
     ]
@@ -10069,7 +10106,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Badass-ravikumar",
     "displayTitle": "Badass-ravikumar",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "Movies",
     "poster": null,
     "backdrop": null,
@@ -10082,7 +10119,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "BadAss-RaviKumar.2025.1080p.Hindi.DS4K.WEB-DL.5.1.HC-ESub.x264-HDHub4u.Tv",
         "url": "https://drive.google.com/drive/folders/1ghRevlGesH59bDHhVpBZD3JtZMtY2lRc",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       },
       {
@@ -10090,7 +10127,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "BadAss-RaviKumar.2025.1080p.Hindi.DS4K.WEB-DL.5.1.HC-ESub.x264-HDHub4u.Tv.mkv",
         "url": "https://drive.google.com/file/d/17r7rjZYw8ladb9g-OFtw05aZcUUSLVHb/view?usp=drivesdk",
-        "color": "bg-[#90f1ef]",
+        "color": "bg-[#ff70a6]",
         "poster": null
       }
     ]
@@ -10100,7 +10137,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Bad Girl",
     "displayTitle": "Bad Girl",
-    "color": "bg-[#ffde00]",
+    "color": "bg-[#cdb4db]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/kqXK1EI5G5yVEQNyrbakWeewZ7F.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/dRKSzWHd0llleTD75B9MXU2QraF.jpg",
@@ -10113,7 +10150,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Bad.Girl.2025.4K-2160p.SDR.JHS.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/15GWaBW3-OKa-TlTj1-HC04jXyNExuE7G",
-        "color": "bg-[#ff70a6]",
+        "color": "bg-[#ffde00]",
         "poster": null
       },
       {
@@ -10121,7 +10158,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Bad.Girl.2025.4K-2160p.SDR.JHS.WEB-DL.Hindi-Multi.DDP5.1.HEVC.x265-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1iVqAkkLw8m0kImH-Rdwm1qxrHKMrShdr/view?usp=drivesdk",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       }
     ]
@@ -10131,7 +10168,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Arcane S02 5 1 Esub -Hdhub4u Tv",
     "displayTitle": "Arcane S02 5 1 Esub -Hdhub4u Tv",
-    "color": "bg-[#cdb4db]",
+    "color": "bg-[#a2d2ff]",
     "genre": "Movies",
     "poster": null,
     "backdrop": null,
@@ -10144,7 +10181,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Arcane.S02.720p.English.WEB-DL.5.1.ESub.x264-HDHub4u.Tv",
         "url": "https://drive.google.com/drive/folders/11DxE0jNeB5fJfkdiemtHiyQMDSDa_lSl",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -10154,7 +10191,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Arcane S01 5 1 Esub -Hdhub4u Tv",
     "displayTitle": "Arcane S01 5 1 Esub -Hdhub4u Tv",
-    "color": "bg-[#a2d2ff]",
+    "color": "bg-[#bde0fe]",
     "genre": "Movies",
     "poster": null,
     "backdrop": null,
@@ -10167,7 +10204,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Arcane.S01.720p.English.BluRay.5.1.ESub.x264-HDHub4u.Tv",
         "url": "https://drive.google.com/drive/folders/1dbkgZEoPUgFSlMn2VL0Cr3WBAxjyIwOk",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       }
     ]
@@ -10177,7 +10214,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Andor S02 5 1- 5 1 -Hdhub4u Ms",
     "displayTitle": "Andor S02 5 1- 5 1 -Hdhub4u Ms",
-    "color": "bg-[#bde0fe]",
+    "color": "bg-[#ffafcc]",
     "genre": "Movies",
     "poster": null,
     "backdrop": null,
@@ -10190,7 +10227,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Andor.S02.1080p.10Bit.WEB-DL.Hindi.5.1-English.5.1.HEVC.x265-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1YmUxauWnjwB4PXuD0puyyFQFPCq0mx1p",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
@@ -10200,7 +10237,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "Aaromaley",
     "displayTitle": "Aaromaley",
-    "color": "bg-[#ffafcc]",
+    "color": "bg-[#ffc8dd]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/80YOW8UVr1ublMX2Q638MCdS2Q4.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/sBkt74K37VWbsAyuNe6Rk8PBvLm.jpg",
@@ -10213,7 +10250,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Aaromaley.2025.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1_PLDsOhZ65Ld4mmJ4fTdJlu1gtoAUt2g",
-        "color": "bg-[#ffafcc]",
+        "color": "bg-[#ffc8dd]",
         "poster": null
       },
       {
@@ -10221,7 +10258,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "Aaromaley.2025.1080p.DS4K.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1_wAm02ggaIfGpQ8yIwBt40QCiIJuh0Y_/view?usp=drivesdk",
-        "color": "bg-[#ffc8dd]",
+        "color": "bg-[#90f1ef]",
         "poster": null
       }
     ]
@@ -10231,7 +10268,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "3bhk",
     "displayTitle": "3BHK",
-    "color": "bg-[#90f1ef]",
+    "color": "bg-[#ff70a6]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/njq3p81KoTVd0lWqGeudId7WwUn.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/kCC8cxu23zctMenwXIS3EC2hJnn.jpg",
@@ -10244,7 +10281,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "3BHK.2025.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1pp0Gsr3mgkYZs5s2ANk1OJhwi7ypUXu1",
-        "color": "bg-[#ffde00]",
+        "color": "bg-[#cdb4db]",
         "poster": null
       },
       {
@@ -10252,7 +10289,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "3BHK.2025.1080p.WEB-DL.Hindi.5.1-Tamil.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1to-mwzFMW9pLcmIySMP9uthFvpk12OmW/view?usp=drivesdk",
-        "color": "bg-[#cdb4db]",
+        "color": "bg-[#a2d2ff]",
         "poster": null
       }
     ]
@@ -10262,7 +10299,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "type": "folder",
     "title": "28 Years Later The Bone Temple",
     "displayTitle": "28 Years Later: The Bone Temple",
-    "color": "bg-[#ff70a6]",
+    "color": "bg-[#ffde00]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/hHDNOlATHhre4eZ7aYz5cdyJLik.jpg",
@@ -10275,7 +10312,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "28.Years.Later.The.Bone.Temple.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms",
         "url": "https://drive.google.com/drive/folders/1E2mBt9r-NkD07wcOUL-ghmZnD19sD7fB",
-        "color": "bg-[#a2d2ff]",
+        "color": "bg-[#bde0fe]",
         "poster": null
       },
       {
@@ -10283,7 +10320,7 @@ export const ALL_SERIES: SeriesEntry[] = [
         "type": "file",
         "title": "28.Years.Later.The.Bone.Temple.2026.1080p.WEB-DL.Hindi.5.1-English.5.1.ESub.x264-HDHub4u.Ms.mkv",
         "url": "https://drive.google.com/file/d/1P3idnth1b9WCQBUEP16UAqsVJZvBODMQ/view?usp=drivesdk",
-        "color": "bg-[#bde0fe]",
+        "color": "bg-[#ffafcc]",
         "poster": null
       }
     ]
