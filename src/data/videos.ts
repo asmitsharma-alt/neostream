@@ -38,8 +38,8 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "poster": "https://image.tmdb.org/t/p/w500/7fsi4J7OFpz9PqGU9oYulVeqSNV.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7toYuoqiJ7FAYd0QEKKeMxFa6I1.jpg",
     "displayTitle": "Frankenstein: The Reborn Cut",
-    "overview": "",
-    "releaseDate": "2027-01-01",
+    "overview": "Frankenstein: The Reborn Cut is director Guillermo del Toro's extended version of his 2025 adaptation of *Frankenstein*, centered on a brilliant scientist destroyed by his own creation and on the conflict between creator and creature, father and son.",
+    "releaseDate": "2026-10-27",
     "rating": null,
     "genre": "Movies"
   },
@@ -162,7 +162,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "url": "https://drive.google.com/file/d/1QxPyBUqcjcVarhhqIrkZyP7E12bv9GEX/view?usp=drivesdk",
     "color": "bg-[#ff70a6]",
     "poster": "https://image.tmdb.org/t/p/w500/o3r5DmWhOKdFmeIUoRJj4CvCqOP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/wlJmF47IHYwzVpG1qA6aYA0UHj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/9jAEEcLJNsDd6PM1dD5WFZJeunA.jpg",
     "displayTitle": "Dorothy",
     "overview": "In rural Tamil Nadu, two inseparable childhood friends navigate a world shaped by caste, violence and toxic masculinity, until a compassionate woman enters their lives and quietly challenges the social order around them.",
     "releaseDate": "2026-09-25",
@@ -250,7 +250,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Harry Potter",
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "releaseDate": "2026-12-25",
-    "rating": 7.8,
+    "rating": 7.9,
     "genre": "TV Series"
   },
   {
@@ -264,7 +264,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Harry Potter",
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "releaseDate": "2026-12-25",
-    "rating": 7.8,
+    "rating": 7.9,
     "genre": "TV Series"
   },
   {
@@ -278,7 +278,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Harry Potter",
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "releaseDate": "2026-12-25",
-    "rating": 7.8,
+    "rating": 7.9,
     "genre": "TV Series"
   },
   {
@@ -292,7 +292,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "Harry Potter",
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "releaseDate": "2026-12-25",
-    "rating": 7.8,
+    "rating": 7.9,
     "genre": "TV Series"
   },
   {
@@ -334,7 +334,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "O.M: Operation Mole",
     "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
     "releaseDate": "2026-11-19",
-    "rating": 7.5,
+    "rating": 7.4,
     "genre": "Movies"
   },
   {
@@ -726,7 +726,7 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "displayTitle": "The Furious",
     "overview": "When Wang Wei's daughter is abducted by a criminal organization and law enforcement declines to intervene due to corruption, Wei embarks on a solo mission to find her. His sole ally is Navin, a determined journalist whose wife has also mysteriously disappeared. Together, this improbable pair confronts the kidnappers in a fierce martial arts confrontation, driven by an intense desire for retribution.",
     "releaseDate": "2026-06-10",
-    "rating": 8.2,
+    "rating": 8.1,
     "genre": "Movies"
   },
   {
@@ -4210,8 +4210,8 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "poster": "https://image.tmdb.org/t/p/w500/7fsi4J7OFpz9PqGU9oYulVeqSNV.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7toYuoqiJ7FAYd0QEKKeMxFa6I1.jpg",
     "displayTitle": "Frankenstein: The Reborn Cut",
-    "overview": "",
-    "releaseDate": "2027-01-01",
+    "overview": "Frankenstein: The Reborn Cut is director Guillermo del Toro's extended version of his 2025 adaptation of *Frankenstein*, centered on a brilliant scientist destroyed by his own creation and on the conflict between creator and creature, father and son.",
+    "releaseDate": "2026-10-27",
     "rating": null,
     "genre": "Movies"
   },
@@ -4224,8 +4224,8 @@ export const FLAT_VIDEOS: VideoEntry[] = [
     "poster": "https://image.tmdb.org/t/p/w500/7fsi4J7OFpz9PqGU9oYulVeqSNV.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7toYuoqiJ7FAYd0QEKKeMxFa6I1.jpg",
     "displayTitle": "Frankenstein: The Reborn Cut",
-    "overview": "",
-    "releaseDate": "2027-01-01",
+    "overview": "Frankenstein: The Reborn Cut is director Guillermo del Toro's extended version of his 2025 adaptation of *Frankenstein*, centered on a brilliant scientist destroyed by his own creation and on the conflict between creator and creature, father and son.",
+    "releaseDate": "2026-10-27",
     "rating": null,
     "genre": "Movies"
   },
@@ -5606,7 +5606,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
     "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
     "releaseDate": "2026-12-25",
-    "rating": 7.8,
+    "rating": 7.9,
     "episodes": [
       {
         "id": "1lGhLc-2ateSCHM2mRlGeSRTU58-YQ0LN",
@@ -7332,8 +7332,8 @@ export const ALL_SERIES: SeriesEntry[] = [
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/7fsi4J7OFpz9PqGU9oYulVeqSNV.jpg",
     "backdrop": "https://image.tmdb.org/t/p/w1280/7toYuoqiJ7FAYd0QEKKeMxFa6I1.jpg",
-    "overview": "",
-    "releaseDate": "2027-01-01",
+    "overview": "Frankenstein: The Reborn Cut is director Guillermo del Toro's extended version of his 2025 adaptation of *Frankenstein*, centered on a brilliant scientist destroyed by his own creation and on the conflict between creator and creature, father and son.",
+    "releaseDate": "2026-10-27",
     "rating": null,
     "episodes": [
       {
@@ -7563,7 +7563,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "color": "bg-[#90f1ef]",
     "genre": "Movies",
     "poster": "https://image.tmdb.org/t/p/w500/o3r5DmWhOKdFmeIUoRJj4CvCqOP.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w1280/wlJmF47IHYwzVpG1qA6aYA0UHj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/9jAEEcLJNsDd6PM1dD5WFZJeunA.jpg",
     "overview": "In rural Tamil Nadu, two inseparable childhood friends navigate a world shaped by caste, violence and toxic masculinity, until a compassionate woman enters their lives and quietly challenges the social order around them.",
     "releaseDate": "2026-09-25",
     "rating": 7.9,
@@ -7720,7 +7720,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
     "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
     "releaseDate": "2026-11-19",
-    "rating": 7.5,
+    "rating": 7.4,
     "episodes": [
       {
         "id": "1T2zihxrba6x-dcmDsSlV3AxwkWldFzsn",
@@ -8075,7 +8075,7 @@ export const ALL_SERIES: SeriesEntry[] = [
     "backdrop": "https://image.tmdb.org/t/p/w1280/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
     "overview": "When Wang Wei's daughter is abducted by a criminal organization and law enforcement declines to intervene due to corruption, Wei embarks on a solo mission to find her. His sole ally is Navin, a determined journalist whose wife has also mysteriously disappeared. Together, this improbable pair confronts the kidnappers in a fierce martial arts confrontation, driven by an intense desire for retribution.",
     "releaseDate": "2026-06-10",
-    "rating": 8.2,
+    "rating": 8.1,
     "episodes": [
       {
         "id": "1uFamWLXIhH6H7LOTFmjHQ0Bhks1KErwL",
